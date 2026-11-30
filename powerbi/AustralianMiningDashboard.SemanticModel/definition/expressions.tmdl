@@ -1,0 +1,1 @@
+expression DataRoot = "https://raw.githubusercontent.com/YOUR-GITHUB-NAME/au-mining-dashboard/main/data/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]

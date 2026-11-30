@@ -1,0 +1,10 @@
+source_id,last_attempt_utc,last_success_utc,status,latest_observation,rows_total,rows_added,rows_revised,message
+abs_capex,,,NOT RUN YET,,0,0,0,
+abs_trade,,,NOT RUN YET,,0,0,0,
+aemo,,,NOT RUN YET,,0,0,0,
+disr_projects,,,NOT RUN YET,,0,0,0,
+disr_req,,,NOT RUN YET,2026-06-30,497,0,0,Starting values from the Sep 2026 PDF are loaded.
+ga_mines,,,NOT RUN YET,,0,0,0,
+rba,,,NOT RUN YET,,0,0,0,
+usgs,,,NOT RUN YET,,0,0,0,
+worldbank,,,NOT RUN YET,,0,0,0,

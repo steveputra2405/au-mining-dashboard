@@ -1,0 +1,1042 @@
+{
+  "config": "{\"version\": \"5.43\", \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"themeCollection\": {\"customTheme\": {\"name\": \"MiningTheme.json\", \"version\": \"5.43\", \"type\": 1}}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "RegisteredResources",
+        "type": 1,
+        "disabled": false,
+        "items": [
+          {
+            "type": 202,
+            "name": "MiningTheme.json",
+            "path": "MiningTheme.json"
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "name": "ReportSection0efc2e6be4c2",
+      "displayName": "Overview",
+      "displayOption": 2,
+      "width": 1280,
+      "height": 1040,
+      "ordinal": 0,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 4,
+          "z": 0,
+          "width": 900,
+          "height": 40,
+          "config": "{\"name\": \"a07ea6b08746ce7d1d27\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 4, \"z\": 0, \"width\": 900, \"height\": 40, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Australian mining overview\", \"textStyle\": {\"fontSize\": \"18pt\", \"color\": \"#0B2545\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 44,
+          "z": 100,
+          "width": 920,
+          "height": 32,
+          "config": "{\"name\": \"b548c22ba9d31e524129\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 44, \"z\": 100, \"width\": 920, \"height\": 32, \"tabOrder\": 100}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"DISR export figures are Australian financial years. Prices: World Bank monthly where free, otherwise DISR annual.\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6270\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 944,
+          "y": 8,
+          "z": 200,
+          "width": 320,
+          "height": 64,
+          "config": "{\"name\": \"7866f139b5e89c88e959\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 944, \"y\": 8, \"z\": 200, \"width\": 320, \"height\": 64, \"tabOrder\": 200}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Last Successful Retrieval\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Last Successful Retrieval\"}, \"Name\": \"_Measures.Last Successful Retrieval\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Last data retrieval'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 80,
+          "z": 300,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"632eaaabef9094fda683\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 80, \"z\": 300, \"width\": 201, \"height\": 96, \"tabOrder\": 300}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Resource & Energy Exports A$bn\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Total Resource & Energy Exports A$bn\"}, \"Name\": \"_Measures.Total Resource & Energy Exports A$bn\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Exports A$bn, last FY'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 225,
+          "y": 80,
+          "z": 400,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"4a4dbfbbc14f74871059\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 225, \"y\": 80, \"z\": 400, \"width\": 201, \"height\": 96, \"tabOrder\": 400}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Exports Next FY A$bn (forecast)\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Total Exports Next FY A$bn (forecast)\"}, \"Name\": \"_Measures.Total Exports Next FY A$bn (forecast)\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Next FY forecast, A$bn'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 434,
+          "y": 80,
+          "z": 500,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"a66859290955e06489f4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 434, \"y\": 80, \"z\": 500, \"width\": 201, \"height\": 96, \"tabOrder\": 500}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.AUD/USD\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"AUD/USD\"}, \"Name\": \"_Measures.AUD/USD\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AUD/USD'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 643,
+          "y": 80,
+          "z": 600,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"520dd297313a52630f61\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 643, \"y\": 80, \"z\": 600, \"width\": 201, \"height\": 96, \"tabOrder\": 600}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Cash Rate %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Cash Rate %\"}, \"Name\": \"_Measures.Cash Rate %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'RBA cash rate, %'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 80,
+          "z": 700,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"14df50bf117f5cebc8fc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 852, \"y\": 80, \"z\": 700, \"width\": 201, \"height\": 96, \"tabOrder\": 700}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.CPI YoY %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"CPI YoY %\"}, \"Name\": \"_Measures.CPI YoY %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'CPI inflation, % YoY'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1061,
+          "y": 80,
+          "z": 800,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"1116d109b07d796d0cc7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1061, \"y\": 80, \"z\": 800, \"width\": 201, \"height\": 96, \"tabOrder\": 800}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Mine Count\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Mine Count\"}, \"Name\": \"_Measures.Mine Count\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Mine records (8 commodities)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 184,
+          "z": 900,
+          "width": 1248,
+          "height": 268,
+          "config": "{\"name\": \"93a5b46e7f0e6fe82aaa\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 184, \"z\": 900, \"width\": 1248, \"height\": 268, \"tabOrder\": 900}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}, {\"queryRef\": \"_Measures.Headline Price\", \"active\": true}, {\"queryRef\": \"_Measures.Headline Unit\", \"active\": true}, {\"queryRef\": \"_Measures.Headline Period\", \"active\": true}, {\"queryRef\": \"_Measures.Headline Basis\", \"active\": true}, {\"queryRef\": \"_Measures.Headline YoY %\", \"active\": true}, {\"queryRef\": \"_Measures.Export Value A$m real (latest FY)\", \"active\": true}, {\"queryRef\": \"_Measures.Export Value Growth % (real)\", \"active\": true}, {\"queryRef\": \"_Measures.Production (latest FY)\", \"active\": true}, {\"queryRef\": \"_Measures.Production Unit\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_commodity\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headline Price\"}, \"Name\": \"_Measures.Headline Price\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headline Unit\"}, \"Name\": \"_Measures.Headline Unit\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headline Period\"}, \"Name\": \"_Measures.Headline Period\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headline Basis\"}, \"Name\": \"_Measures.Headline Basis\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Headline YoY %\"}, \"Name\": \"_Measures.Headline YoY %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Export Value A$m real (latest FY)\"}, \"Name\": \"_Measures.Export Value A$m real (latest FY)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Export Value Growth % (real)\"}, \"Name\": \"_Measures.Export Value Growth % (real)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Production (latest FY)\"}, \"Name\": \"_Measures.Production (latest FY)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Production Unit\"}, \"Name\": \"_Measures.Production Unit\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Eight commodities at a glance'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filtera680a69c9cb7ff96\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_commodity\"}}, \"Property\": \"commodity\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Not\": {\"Expression\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"null\"}}]]}}}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 16,
+          "y": 460,
+          "z": 1000,
+          "width": 412,
+          "height": 300,
+          "config": "{\"name\": \"f151797ace9337acb8b6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 460, \"z\": 1000, \"width\": 412, \"height\": 300, \"tabOrder\": 1000}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Export Value A$m real (latest FY)\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_commodity\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Export Value A$m real (latest FY)\"}, \"Name\": \"_Measures.Export Value A$m real (latest FY)\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Export Value A$m real (latest FY)\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Export value by commodity, A$m real, last FY'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filterceb255740f65de7e\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_commodity\"}}, \"Property\": \"commodity\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Not\": {\"Expression\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"null\"}}]]}}}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 436,
+          "y": 460,
+          "z": 1100,
+          "width": 412,
+          "height": 300,
+          "config": "{\"name\": \"f9ea910863e58251b595\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 460, \"z\": 1100, \"width\": 412, \"height\": 300, \"tabOrder\": 1100}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.Date\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Price Index (start = 100)\", \"active\": true}], \"Series\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}, \"Name\": \"dim_date.Date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Price Index (start = 100)\"}, \"Name\": \"_Measures.Price Index (start = 100)\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Monthly price performance (start = 100)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter2c453fc7962c8a40\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'price_m'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 856,
+          "y": 460,
+          "z": 1200,
+          "width": 408,
+          "height": 300,
+          "config": "{\"name\": \"9502a6914c6d3bab02e1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 460, \"z\": 1200, \"width\": 408, \"height\": 300, \"tabOrder\": 1200}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.FinancialYear\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Exports by Year A$bn\", \"active\": true}], \"Series\": [{\"queryRef\": \"fact_series.data_type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"fact_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}, \"Name\": \"dim_date.FinancialYear\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Total Exports by Year A$bn\"}, \"Name\": \"_Measures.Total Exports by Year A$bn\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"data_type\"}, \"Name\": \"fact_series.data_type\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sector export earnings, A$bn nominal'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter9598505fc135d89b\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'au_total_export_value'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 16,
+          "y": 768,
+          "z": 1300,
+          "width": 620,
+          "height": 260,
+          "config": "{\"name\": \"b760fe77a56ac5c181b7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 768, \"z\": 1300, \"width\": 620, \"height\": 260, \"tabOrder\": 1300}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.YearMonth\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.ABS Exports A$m\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"YearMonth\"}, \"Name\": \"dim_date.YearMonth\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"ABS Exports A$m\"}, \"Name\": \"_Measures.ABS Exports A$m\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"YearMonth\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'ABS monthly exports, tracked commodity groups, A$m'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 768,
+          "z": 1400,
+          "width": 620,
+          "height": 260,
+          "config": "{\"name\": \"92f4f3e5c3d5f29e3545\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 768, \"z\": 1400, \"width\": 620, \"height\": 260, \"tabOrder\": 1400}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.YearQuarter\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Macro Value\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"YearQuarter\"}, \"Name\": \"dim_date.YearQuarter\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Macro Value\"}, \"Name\": \"_Measures.Macro Value\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"YearQuarter\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Mining capital expenditure (ABS)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter869ebe7efe8b5f1c\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'capex'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection3f6ef31cfaf2",
+      "displayName": "Prices",
+      "displayOption": 2,
+      "width": 1280,
+      "height": 876,
+      "ordinal": 1,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 4,
+          "z": 0,
+          "width": 900,
+          "height": 40,
+          "config": "{\"name\": \"2fc9846c060b4eeb1146\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 4, \"z\": 0, \"width\": 900, \"height\": 40, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Commodity prices\", \"textStyle\": {\"fontSize\": \"18pt\", \"color\": \"#0B2545\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 44,
+          "z": 100,
+          "width": 920,
+          "height": 32,
+          "config": "{\"name\": \"652b6f491f82efe1d855\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 44, \"z\": 100, \"width\": 920, \"height\": 32, \"tabOrder\": 100}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Monthly series exist for thermal coal, iron ore, gold, copper and nickel. All eight have DISR annual prices below.\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6270\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 944,
+          "y": 8,
+          "z": 200,
+          "width": 320,
+          "height": 64,
+          "config": "{\"name\": \"4efc36135262d3360d6f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 944, \"y\": 8, \"z\": 200, \"width\": 320, \"height\": 64, \"tabOrder\": 200}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Last Successful Retrieval\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Last Successful Retrieval\"}, \"Name\": \"_Measures.Last Successful Retrieval\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Last data retrieval'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 80,
+          "z": 300,
+          "width": 200,
+          "height": 210,
+          "config": "{\"name\": \"a996902aea19a69b28ea\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 80, \"z\": 300, \"width\": 200, \"height\": 210, \"tabOrder\": 300}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Commodity'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filterf44d771c53e720b1\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_commodity\"}}, \"Property\": \"commodity\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Not\": {\"Expression\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"null\"}}]]}}}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 16,
+          "y": 298,
+          "z": 400,
+          "width": 200,
+          "height": 90,
+          "config": "{\"name\": \"246393d338391cf30ebf\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 298, \"z\": 400, \"width\": 200, \"height\": 90, \"tabOrder\": 400}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"dim_date.Date\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}, \"Name\": \"dim_date.Date\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Between'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Date range'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 224,
+          "y": 80,
+          "z": 500,
+          "width": 520,
+          "height": 308,
+          "config": "{\"name\": \"a7af1c0fcc0d2280ae3e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 224, \"y\": 80, \"z\": 500, \"width\": 520, \"height\": 308, \"tabOrder\": 500}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.Date\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Series Value\", \"active\": true}], \"Series\": [{\"queryRef\": \"dim_series.series_name\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}, \"Name\": \"dim_date.Date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Series Value\"}, \"Name\": \"_Measures.Series Value\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"series_name\"}, \"Name\": \"dim_series.series_name\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Monthly benchmark price (units differ: select one)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter46f3fe8ea54c21c1\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'price_m'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 752,
+          "y": 80,
+          "z": 600,
+          "width": 512,
+          "height": 308,
+          "config": "{\"name\": \"b893869c2b0a479f974e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 752, \"y\": 80, \"z\": 600, \"width\": 512, \"height\": 308, \"tabOrder\": 600}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.Date\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Price Index (start = 100)\", \"active\": true}], \"Series\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}, \"Name\": \"dim_date.Date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Price Index (start = 100)\"}, \"Name\": \"_Measures.Price Index (start = 100)\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Comparison, rebased to 100'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter2d255869a5c94dbb\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'price_m'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 16,
+          "y": 396,
+          "z": 700,
+          "width": 1248,
+          "height": 190,
+          "config": "{\"name\": \"b8ed56bbd316b5c20200\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 396, \"z\": 700, \"width\": 1248, \"height\": 190, \"tabOrder\": 700}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}, {\"queryRef\": \"_Measures.Monthly Price\", \"active\": true}, {\"queryRef\": \"_Measures.Monthly Unit\", \"active\": true}, {\"queryRef\": \"_Measures.Monthly Price Date\", \"active\": true}, {\"queryRef\": \"_Measures.Monthly Change %\", \"active\": true}, {\"queryRef\": \"_Measures.Monthly YoY %\", \"active\": true}, {\"queryRef\": \"_Measures.Monthly YTD %\", \"active\": true}, {\"queryRef\": \"_Measures.Monthly High\", \"active\": true}, {\"queryRef\": \"_Measures.Monthly Low\", \"active\": true}, {\"queryRef\": \"_Measures.Monthly Volatility %\", \"active\": true}, {\"queryRef\": \"_Measures.Monthly Price in A$\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_commodity\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Monthly Price\"}, \"Name\": \"_Measures.Monthly Price\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Monthly Unit\"}, \"Name\": \"_Measures.Monthly Unit\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Monthly Price Date\"}, \"Name\": \"_Measures.Monthly Price Date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Monthly Change %\"}, \"Name\": \"_Measures.Monthly Change %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Monthly YoY %\"}, \"Name\": \"_Measures.Monthly YoY %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Monthly YTD %\"}, \"Name\": \"_Measures.Monthly YTD %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Monthly High\"}, \"Name\": \"_Measures.Monthly High\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Monthly Low\"}, \"Name\": \"_Measures.Monthly Low\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Monthly Volatility %\"}, \"Name\": \"_Measures.Monthly Volatility %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Monthly Price in A$\"}, \"Name\": \"_Measures.Monthly Price in A$\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Latest monthly price and changes (high/low within the date range)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter0d08c57efa6c6896\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_commodity\"}}, \"Property\": \"commodity\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Not\": {\"Expression\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"null\"}}]]}}}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 16,
+          "y": 594,
+          "z": 800,
+          "width": 620,
+          "height": 270,
+          "config": "{\"name\": \"e6e09055deb238e59f7d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 594, \"z\": 800, \"width\": 620, \"height\": 270, \"tabOrder\": 800}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Rows\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}], \"Columns\": [{\"queryRef\": \"dim_date.FinancialYear\", \"active\": true}], \"Values\": [{\"queryRef\": \"_Measures.FY Price Label\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_commodity\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"FinancialYear\"}, \"Name\": \"dim_date.FinancialYear\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"FY Price Label\"}, \"Name\": \"_Measures.FY Price Label\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'DISR financial-year price, US$/t, gold US$/oz (f forecast, p projection)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filtereec7e9363b855429\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_commodity\"}}, \"Property\": \"commodity\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Not\": {\"Expression\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"null\"}}]]}}}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}, {\"name\": \"Filter7687951cc1523d3d\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'price_fy'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 644,
+          "y": 594,
+          "z": 900,
+          "width": 620,
+          "height": 270,
+          "config": "{\"name\": \"3f82cf2e483acdc5fd71\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 594, \"z\": 900, \"width\": 620, \"height\": 270, \"tabOrder\": 900}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Rows\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}], \"Columns\": [{\"queryRef\": \"dim_date.Year\", \"active\": true}], \"Values\": [{\"queryRef\": \"_Measures.CY Price Label\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_commodity\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Year\"}, \"Name\": \"dim_date.Year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"CY Price Label\"}, \"Name\": \"_Measures.CY Price Label\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'DISR calendar-year price, US$/t, gold US$/oz (f forecast, p projection)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filterbc04fec6a17e0fcf\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_commodity\"}}, \"Property\": \"commodity\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Not\": {\"Expression\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"null\"}}]]}}}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}, {\"name\": \"Filter321d78d3cdd29065\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'price_cy'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection8e5cf6f7db32",
+      "displayName": "Production & exports",
+      "displayOption": 2,
+      "width": 1280,
+      "height": 966,
+      "ordinal": 2,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 4,
+          "z": 0,
+          "width": 900,
+          "height": 40,
+          "config": "{\"name\": \"2b9f37d7e382b531ef94\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 4, \"z\": 0, \"width\": 900, \"height\": 40, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Australian production & exports\", \"textStyle\": {\"fontSize\": \"18pt\", \"color\": \"#0B2545\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 44,
+          "z": 100,
+          "width": 920,
+          "height": 32,
+          "config": "{\"name\": \"92e06f7090ef5f998ce2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 44, \"z\": 100, \"width\": 920, \"height\": 32, \"tabOrder\": 100}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Columns are DISR financial years; ABS charts are the latest 12 months. State data is exports by origin and mine records, not production.\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6270\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 944,
+          "y": 8,
+          "z": 200,
+          "width": 320,
+          "height": 64,
+          "config": "{\"name\": \"2a23a815a781ce79d90b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 944, \"y\": 8, \"z\": 200, \"width\": 320, \"height\": 64, \"tabOrder\": 200}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Last Successful Retrieval\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Last Successful Retrieval\"}, \"Name\": \"_Measures.Last Successful Retrieval\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Last data retrieval'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 80,
+          "z": 300,
+          "width": 240,
+          "height": 70,
+          "config": "{\"name\": \"f106fd10b21b6cf93df6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 80, \"z\": 300, \"width\": 240, \"height\": 70, \"tabOrder\": 300}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"selection\": [{\"properties\": {\"strictSingleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"general\": [{\"properties\": {\"filter\": {\"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'Iron ore'\"}}]]}}}]}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Commodity'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filterda6e164abecb224a\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_commodity\"}}, \"Property\": \"commodity\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Not\": {\"Expression\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"null\"}}]]}}}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 264,
+          "y": 80,
+          "z": 400,
+          "width": 240,
+          "height": 70,
+          "config": "{\"name\": \"ded2d18dc79c68c26520\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 264, \"y\": 80, \"z\": 400, \"width\": 240, \"height\": 70, \"tabOrder\": 400}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"fact_trade_state.state\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"fact_trade_state\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"state\"}, \"Name\": \"fact_trade_state.state\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'State of origin (ABS)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 512,
+          "y": 80,
+          "z": 500,
+          "width": 752,
+          "height": 70,
+          "config": "{\"name\": \"93fb7f6ba976b851c5b6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 512, \"y\": 80, \"z\": 500, \"width\": 752, \"height\": 70, \"tabOrder\": 500}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Trade Scope Note\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Trade Scope Note\"}, \"Name\": \"_Measures.Trade Scope Note\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'ABS coverage'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 158,
+          "z": 600,
+          "width": 412,
+          "height": 260,
+          "config": "{\"name\": \"3eb30908f289f3af6b47\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 158, \"z\": 600, \"width\": 412, \"height\": 260, \"tabOrder\": 600}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.FinancialYear\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Production by Year\", \"active\": true}], \"Series\": [{\"queryRef\": \"fact_series.data_type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"fact_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}, \"Name\": \"dim_date.FinancialYear\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Production by Year\"}, \"Name\": \"_Measures.Production by Year\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"data_type\"}, \"Name\": \"fact_series.data_type\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Production'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 434,
+          "y": 158,
+          "z": 700,
+          "width": 412,
+          "height": 260,
+          "config": "{\"name\": \"e6fa04c99bbcaeedd1a2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 434, \"y\": 158, \"z\": 700, \"width\": 412, \"height\": 260, \"tabOrder\": 700}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.FinancialYear\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Export Volume by Year\", \"active\": true}], \"Series\": [{\"queryRef\": \"fact_series.data_type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"fact_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}, \"Name\": \"dim_date.FinancialYear\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Export Volume by Year\"}, \"Name\": \"_Measures.Export Volume by Year\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"data_type\"}, \"Name\": \"fact_series.data_type\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Export volume'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 158,
+          "z": 800,
+          "width": 412,
+          "height": 260,
+          "config": "{\"name\": \"265dcd64629b5589cd5c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 852, \"y\": 158, \"z\": 800, \"width\": 412, \"height\": 260, \"tabOrder\": 800}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.FinancialYear\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Export Value A$m by Year\", \"active\": true}], \"Series\": [{\"queryRef\": \"fact_series.data_type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"fact_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}, \"Name\": \"dim_date.FinancialYear\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Export Value A$m by Year\"}, \"Name\": \"_Measures.Export Value A$m by Year\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"data_type\"}, \"Name\": \"fact_series.data_type\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Export value, A$m nominal'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 426,
+          "z": 900,
+          "width": 1248,
+          "height": 220,
+          "config": "{\"name\": \"96f8231e4aaa0d187585\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 426, \"z\": 900, \"width\": 1248, \"height\": 220, \"tabOrder\": 900}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.YearMonth\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.ABS Exports A$m\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"YearMonth\"}, \"Name\": \"dim_date.YearMonth\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"ABS Exports A$m\"}, \"Name\": \"_Measures.ABS Exports A$m\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"YearMonth\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Monthly export value (ABS), A$m'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 654,
+          "z": 1000,
+          "width": 412,
+          "height": 300,
+          "config": "{\"name\": \"8cba420a031f74b74abc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 654, \"z\": 1000, \"width\": 412, \"height\": 300, \"tabOrder\": 1000}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"fact_trade_state.state\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.ABS State Exports 12M A$m\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"fact_trade_state\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"state\"}, \"Name\": \"fact_trade_state.state\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"ABS State Exports 12M A$m\"}, \"Name\": \"_Measures.ABS State Exports 12M A$m\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"ABS State Exports 12M A$m\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Exports by state of origin, 12 months, A$m'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 436,
+          "y": 654,
+          "z": 1100,
+          "width": 412,
+          "height": 300,
+          "config": "{\"name\": \"9ff4ad288be333b2df5e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 654, \"z\": 1100, \"width\": 412, \"height\": 300, \"tabOrder\": 1100}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"fact_trade_country.country\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.ABS Exports 12M A$m\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"fact_trade_country\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"country\"}, \"Name\": \"fact_trade_country.country\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"ABS Exports 12M A$m\"}, \"Name\": \"_Measures.ABS Exports 12M A$m\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"ABS Exports 12M A$m\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Export destinations, 12 months, A$m'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 856,
+          "y": 654,
+          "z": 1200,
+          "width": 408,
+          "height": 300,
+          "config": "{\"name\": \"2e8b3d682e730f360bfe\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 654, \"z\": 1200, \"width\": 408, \"height\": 300, \"tabOrder\": 1200}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"mines.state\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Mine Count\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"mines\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"state\"}, \"Name\": \"mines.state\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Mine Count\"}, \"Name\": \"_Measures.Mine Count\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Mine Count\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Mine records by state (Geoscience Australia)'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection63754b173ca5",
+      "displayName": "Global market",
+      "displayOption": 2,
+      "width": 1280,
+      "height": 1012,
+      "ordinal": 3,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 4,
+          "z": 0,
+          "width": 900,
+          "height": 40,
+          "config": "{\"name\": \"7a23a7ab7b5817aed9b8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 4, \"z\": 0, \"width\": 900, \"height\": 40, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Global supply & demand\", \"textStyle\": {\"fontSize\": \"18pt\", \"color\": \"#0B2545\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 44,
+          "z": 100,
+          "width": 920,
+          "height": 32,
+          "config": "{\"name\": \"f9a043e1c51a568c4eae\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 44, \"z\": 100, \"width\": 920, \"height\": 32, \"tabOrder\": 100}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Country production and reserves: USGS (no coal). Trade and demand: DISR, where published. Blank means no free data.\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6270\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 944,
+          "y": 8,
+          "z": 200,
+          "width": 320,
+          "height": 64,
+          "config": "{\"name\": \"746fc337bef46e061642\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 944, \"y\": 8, \"z\": 200, \"width\": 320, \"height\": 64, \"tabOrder\": 200}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Last Successful Retrieval\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Last Successful Retrieval\"}, \"Name\": \"_Measures.Last Successful Retrieval\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Last data retrieval'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 80,
+          "z": 300,
+          "width": 240,
+          "height": 96,
+          "config": "{\"name\": \"afe56ad7a93846b10089\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 80, \"z\": 300, \"width\": 240, \"height\": 96, \"tabOrder\": 300}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"selection\": [{\"properties\": {\"strictSingleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"general\": [{\"properties\": {\"filter\": {\"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'Iron ore'\"}}]]}}}]}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Commodity'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter5dd5e8a199ff7edf\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_commodity\"}}, \"Property\": \"commodity\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Not\": {\"Expression\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"null\"}}]]}}}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 264,
+          "y": 80,
+          "z": 400,
+          "width": 320,
+          "height": 96,
+          "config": "{\"name\": \"84bb22abbc07536ea36e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 264, \"y\": 80, \"z\": 400, \"width\": 320, \"height\": 96, \"tabOrder\": 400}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"usgs_product.product\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"usgs_product\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"product\"}, \"Name\": \"usgs_product.product\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'USGS product'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 592,
+          "y": 80,
+          "z": 500,
+          "width": 220,
+          "height": 96,
+          "config": "{\"name\": \"002d41f3d6ddf08de568\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 592, \"y\": 80, \"z\": 500, \"width\": 220, \"height\": 96, \"tabOrder\": 500}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.USGS Product\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"USGS Product\"}, \"Name\": \"_Measures.USGS Product\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Product shown'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 820,
+          "y": 80,
+          "z": 600,
+          "width": 220,
+          "height": 96,
+          "config": "{\"name\": \"a80c882b7b1cb0d79632\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 820, \"y\": 80, \"z\": 600, \"width\": 220, \"height\": 96, \"tabOrder\": 600}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Australia Share of World Production %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Australia Share of World Production %\"}, \"Name\": \"_Measures.Australia Share of World Production %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Australia share of world output'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1048,
+          "y": 80,
+          "z": 700,
+          "width": 216,
+          "height": 96,
+          "config": "{\"name\": \"2ab80fd20a86353d275f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1048, \"y\": 80, \"z\": 700, \"width\": 216, \"height\": 96, \"tabOrder\": 700}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Australia Share of World Trade %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Australia Share of World Trade %\"}, \"Name\": \"_Measures.Australia Share of World Trade %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Australia share of world trade'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 184,
+          "z": 800,
+          "width": 620,
+          "height": 300,
+          "config": "{\"name\": \"1d5bfc74c34a9ffb28f4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 184, \"z\": 800, \"width\": 620, \"height\": 300, \"tabOrder\": 800}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_series.geography\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.USGS Output by Country\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_series\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"geography\"}, \"Name\": \"dim_series.geography\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"USGS Output by Country\"}, \"Name\": \"_Measures.USGS Output by Country\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"USGS Output by Country\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Production by country, latest year (USGS)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 184,
+          "z": 900,
+          "width": 620,
+          "height": 300,
+          "config": "{\"name\": \"6b1b9cfc792881e0fe30\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 184, \"z\": 900, \"width\": 620, \"height\": 300, \"tabOrder\": 900}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_series.geography\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.USGS Reserves by Country\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_series\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"geography\"}, \"Name\": \"dim_series.geography\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"USGS Reserves by Country\"}, \"Name\": \"_Measures.USGS Reserves by Country\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"USGS Reserves by Country\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Reserves by country (USGS)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 492,
+          "z": 1000,
+          "width": 412,
+          "height": 280,
+          "config": "{\"name\": \"8e74b317d6b2fd071d4e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 492, \"z\": 1000, \"width\": 412, \"height\": 280, \"tabOrder\": 1000}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_series.geography\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Importer Volume Mt\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_series\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"geography\"}, \"Name\": \"dim_series.geography\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Importer Volume Mt\"}, \"Name\": \"_Measures.Importer Volume Mt\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Importer Volume Mt\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Major importers, last actual year, Mt'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter1053b0f990f9c474\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'imports_country'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 436,
+          "y": 492,
+          "z": 1100,
+          "width": 412,
+          "height": 280,
+          "config": "{\"name\": \"3d94b0837411ce6daadc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 492, \"z\": 1100, \"width\": 412, \"height\": 280, \"tabOrder\": 1100}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_series.geography\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Exporter Volume Mt\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_series\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"geography\"}, \"Name\": \"dim_series.geography\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Exporter Volume Mt\"}, \"Name\": \"_Measures.Exporter Volume Mt\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Exporter Volume Mt\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Major exporters, last actual year, Mt'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter56eabaccdecc4fc2\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'exports_country'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 856,
+          "y": 492,
+          "z": 1200,
+          "width": 408,
+          "height": 280,
+          "config": "{\"name\": \"3d518454c2a0023dd756\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 492, \"z\": 1200, \"width\": 408, \"height\": 280, \"tabOrder\": 1200}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.Year\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Imports by Year Mt\", \"active\": true}], \"Series\": [{\"queryRef\": \"dim_series.geography\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Year\"}, \"Name\": \"dim_date.Year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Imports by Year Mt\"}, \"Name\": \"_Measures.Imports by Year Mt\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"geography\"}, \"Name\": \"dim_series.geography\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Year\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Import outlook by country, Mt'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter6ee71885c2182d07\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'imports_country'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 16,
+          "y": 780,
+          "z": 1300,
+          "width": 1248,
+          "height": 220,
+          "config": "{\"name\": \"0bc0ad6c4b95c1d824ad\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 780, \"z\": 1300, \"width\": 1248, \"height\": 220, \"tabOrder\": 1300}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Rows\": [{\"queryRef\": \"dim_series.series_name\", \"active\": true}, {\"queryRef\": \"dim_series.unit\", \"active\": true}], \"Columns\": [{\"queryRef\": \"dim_date.Year\", \"active\": true}], \"Values\": [{\"queryRef\": \"_Measures.Labelled Value\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_series\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"series_name\"}, \"Name\": \"dim_series.series_name\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"unit\"}, \"Name\": \"dim_series.unit\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Year\"}, \"Name\": \"dim_date.Year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Labelled Value\"}, \"Name\": \"_Measures.Labelled Value\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'World demand, supply and trade, DISR (f forecast, p projection)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filtera32c29578b960a06\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'world_supply'\"}}], [{\"Literal\": {\"Value\": \"'world_demand'\"}}], [{\"Literal\": {\"Value\": \"'world_consumption'\"}}], [{\"Literal\": {\"Value\": \"'world_trade'\"}}], [{\"Literal\": {\"Value\": \"'steel_demand_world'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSectione8386d115d36",
+      "displayName": "Macro & outlook",
+      "displayOption": 2,
+      "width": 1280,
+      "height": 1290,
+      "ordinal": 4,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 4,
+          "z": 0,
+          "width": 900,
+          "height": 40,
+          "config": "{\"name\": \"7fbe076f74fa77f6d7b7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 4, \"z\": 0, \"width\": 900, \"height\": 40, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Macroeconomic & industry outlook\", \"textStyle\": {\"fontSize\": \"18pt\", \"color\": \"#0B2545\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 44,
+          "z": 100,
+          "width": 920,
+          "height": 32,
+          "config": "{\"name\": \"59b4ffad70a6fc3f65a5\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 44, \"z\": 100, \"width\": 920, \"height\": 32, \"tabOrder\": 100}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"RBA, ABS, AEMO, DISR and Geoscience Australia. Electricity covers the eastern market only (not WA or NT).\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6270\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 944,
+          "y": 8,
+          "z": 200,
+          "width": 320,
+          "height": 64,
+          "config": "{\"name\": \"442f6657536856e82908\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 944, \"y\": 8, \"z\": 200, \"width\": 320, \"height\": 64, \"tabOrder\": 200}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Last Successful Retrieval\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Last Successful Retrieval\"}, \"Name\": \"_Measures.Last Successful Retrieval\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Last data retrieval'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 80,
+          "z": 300,
+          "width": 171,
+          "height": 96,
+          "config": "{\"name\": \"51f3ed99920c9dacdefc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 80, \"z\": 300, \"width\": 171, \"height\": 96, \"tabOrder\": 300}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.AUD/USD\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"AUD/USD\"}, \"Name\": \"_Measures.AUD/USD\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AUD/USD'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 195,
+          "y": 80,
+          "z": 400,
+          "width": 171,
+          "height": 96,
+          "config": "{\"name\": \"9f4e427bea44887867ab\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 195, \"y\": 80, \"z\": 400, \"width\": 171, \"height\": 96, \"tabOrder\": 400}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Cash Rate %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Cash Rate %\"}, \"Name\": \"_Measures.Cash Rate %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cash rate %'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 374,
+          "y": 80,
+          "z": 500,
+          "width": 171,
+          "height": 96,
+          "config": "{\"name\": \"a722fbc9146f7a6ce896\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 374, \"y\": 80, \"z\": 500, \"width\": 171, \"height\": 96, \"tabOrder\": 500}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.10Y Bond Yield %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"10Y Bond Yield %\"}, \"Name\": \"_Measures.10Y Bond Yield %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'10Y yield %'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 553,
+          "y": 80,
+          "z": 600,
+          "width": 171,
+          "height": 96,
+          "config": "{\"name\": \"f8faf2ea7e86c99f1a0e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 553, \"y\": 80, \"z\": 600, \"width\": 171, \"height\": 96, \"tabOrder\": 600}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.CPI YoY %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"CPI YoY %\"}, \"Name\": \"_Measures.CPI YoY %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'CPI % YoY'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 732,
+          "y": 80,
+          "z": 700,
+          "width": 171,
+          "height": 96,
+          "config": "{\"name\": \"aa4d0b80f7f05b9ebc9f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 732, \"y\": 80, \"z\": 700, \"width\": 171, \"height\": 96, \"tabOrder\": 700}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.GDP YoY %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"GDP YoY %\"}, \"Name\": \"_Measures.GDP YoY %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'GDP % YoY'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 911,
+          "y": 80,
+          "z": 800,
+          "width": 171,
+          "height": 96,
+          "config": "{\"name\": \"29ec52a6c26257e2eef9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 911, \"y\": 80, \"z\": 800, \"width\": 171, \"height\": 96, \"tabOrder\": 800}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Unemployment %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Unemployment %\"}, \"Name\": \"_Measures.Unemployment %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Unemployment %'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1090,
+          "y": 80,
+          "z": 900,
+          "width": 171,
+          "height": 96,
+          "config": "{\"name\": \"8f194cca655af025097e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1090, \"y\": 80, \"z\": 900, \"width\": 171, \"height\": 96, \"tabOrder\": 900}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Wage Growth YoY %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Wage Growth YoY %\"}, \"Name\": \"_Measures.Wage Growth YoY %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Wages % YoY'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 184,
+          "z": 1000,
+          "width": 412,
+          "height": 250,
+          "config": "{\"name\": \"551538c37ba77ffc4c08\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 184, \"z\": 1000, \"width\": 412, \"height\": 250, \"tabOrder\": 1000}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.Date\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Macro Value\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}, \"Name\": \"dim_date.Date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Macro Value\"}, \"Name\": \"_Measures.Macro Value\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'AUD/USD, monthly'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filterdfbe413292f988f5\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"series_id\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"series_id\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'rba_audusd_m'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 436,
+          "y": 184,
+          "z": 1100,
+          "width": 412,
+          "height": 250,
+          "config": "{\"name\": \"820af4ad56cd813c63d4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 184, \"z\": 1100, \"width\": 412, \"height\": 250, \"tabOrder\": 1100}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.Date\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Macro Value\", \"active\": true}], \"Series\": [{\"queryRef\": \"dim_series.series_name\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}, \"Name\": \"dim_date.Date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Macro Value\"}, \"Name\": \"_Measures.Macro Value\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"series_name\"}, \"Name\": \"dim_series.series_name\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cash rate and 10-year yield, %'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filtera45fc28ab8b621ab\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"series_id\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"series_id\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'rba_cash_rate'\"}}], [{\"Literal\": {\"Value\": \"'rba_bond_10y'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 856,
+          "y": 184,
+          "z": 1200,
+          "width": 408,
+          "height": 250,
+          "config": "{\"name\": \"2eec2ef70d44960bf7d7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 184, \"z\": 1200, \"width\": 408, \"height\": 250, \"tabOrder\": 1200}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.Date\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Macro Value\", \"active\": true}], \"Series\": [{\"queryRef\": \"dim_series.series_name\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}, \"Name\": \"dim_date.Date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Macro Value\"}, \"Name\": \"_Measures.Macro Value\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"series_name\"}, \"Name\": \"dim_series.series_name\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Inflation, GDP and wages, % YoY'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter6c4849913c45c796\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"series_id\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"series_id\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'rba_cpi_yoy'\"}}], [{\"Literal\": {\"Value\": \"'rba_gdp_yoy'\"}}], [{\"Literal\": {\"Value\": \"'rba_wpi_yoy'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 16,
+          "y": 442,
+          "z": 1300,
+          "width": 620,
+          "height": 250,
+          "config": "{\"name\": \"4e2af0e335675afd8fdd\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 442, \"z\": 1300, \"width\": 620, \"height\": 250, \"tabOrder\": 1300}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.YearMonth\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Macro Value\", \"active\": true}], \"Series\": [{\"queryRef\": \"dim_series.geography\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"YearMonth\"}, \"Name\": \"dim_date.YearMonth\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Macro Value\"}, \"Name\": \"_Measures.Macro Value\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"geography\"}, \"Name\": \"dim_series.geography\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"YearMonth\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Wholesale electricity, monthly average A$/MWh'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filtera765474d9304c65d\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'electricity'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 644,
+          "y": 442,
+          "z": 1400,
+          "width": 620,
+          "height": 250,
+          "config": "{\"name\": \"8b082edb520240867c3b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 442, \"z\": 1400, \"width\": 620, \"height\": 250, \"tabOrder\": 1400}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.YearQuarter\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Macro Value\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"YearQuarter\"}, \"Name\": \"dim_date.YearQuarter\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Macro Value\"}, \"Name\": \"_Measures.Macro Value\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"YearQuarter\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Mining capital expenditure'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter9091a628dbed5943\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'capex'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 16,
+          "y": 700,
+          "z": 1500,
+          "width": 620,
+          "height": 270,
+          "config": "{\"name\": \"bfe702c92bd59178cbae\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 700, \"z\": 1500, \"width\": 620, \"height\": 270, \"tabOrder\": 1500}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Rows\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}], \"Columns\": [{\"queryRef\": \"dim_date.FinancialYear\", \"active\": true}], \"Values\": [{\"queryRef\": \"_Measures.FY Price Label\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_commodity\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"FinancialYear\"}, \"Name\": \"dim_date.FinancialYear\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"FY Price Label\"}, \"Name\": \"_Measures.FY Price Label\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'DISR price forecasts, US$/t, gold US$/oz (f forecast, p projection)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filterd3b6c2148bcaff7c\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_commodity\"}}, \"Property\": \"commodity\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Not\": {\"Expression\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"null\"}}]]}}}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}, {\"name\": \"Filterae7e3fe9b86a74fe\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'price_fy'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 644,
+          "y": 700,
+          "z": 1600,
+          "width": 620,
+          "height": 270,
+          "config": "{\"name\": \"76706c818ed61d15e4f9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 700, \"z\": 1600, \"width\": 620, \"height\": 270, \"tabOrder\": 1600}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Rows\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}], \"Columns\": [{\"queryRef\": \"dim_date.FinancialYear\", \"active\": true}], \"Values\": [{\"queryRef\": \"_Measures.Export Value Label\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_commodity\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"FinancialYear\"}, \"Name\": \"dim_date.FinancialYear\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Export Value Label\"}, \"Name\": \"_Measures.Export Value Label\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Export value outlook, A$m nominal (f forecast, p projection)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filtera5ddf5f36136eb57\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_commodity\"}}, \"Property\": \"commodity\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Not\": {\"Expression\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"null\"}}]]}}}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}, {\"name\": \"Filtered738f577226671d\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'au_export_value'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 16,
+          "y": 978,
+          "z": 1700,
+          "width": 760,
+          "height": 300,
+          "config": "{\"name\": \"27f7c8b41ca0a0eca646\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 978, \"z\": 1700, \"width\": 760, \"height\": 300, \"tabOrder\": 1700}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"projects.project\", \"active\": true}, {\"queryRef\": \"projects.company\", \"active\": true}, {\"queryRef\": \"projects.state\", \"active\": true}, {\"queryRef\": \"projects.commodity\", \"active\": true}, {\"queryRef\": \"projects.status\", \"active\": true}, {\"queryRef\": \"projects.start\", \"active\": true}, {\"queryRef\": \"_Measures.Project Count\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"projects\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"project\"}, \"Name\": \"projects.project\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"company\"}, \"Name\": \"projects.company\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"state\"}, \"Name\": \"projects.state\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"projects.commodity\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"status\"}, \"Name\": \"projects.status\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"start\"}, \"Name\": \"projects.start\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Project Count\"}, \"Name\": \"_Measures.Project Count\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Major projects (DISR list)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 784,
+          "y": 978,
+          "z": 1800,
+          "width": 480,
+          "height": 300,
+          "config": "{\"name\": \"ba55545c7bc16eb79db1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 784, \"y\": 978, \"z\": 1800, \"width\": 480, \"height\": 300, \"tabOrder\": 1800}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"mine_changes.detected_date\", \"active\": true}, {\"queryRef\": \"mine_changes.name\", \"active\": true}, {\"queryRef\": \"mine_changes.state\", \"active\": true}, {\"queryRef\": \"mine_changes.old_status\", \"active\": true}, {\"queryRef\": \"mine_changes.new_status\", \"active\": true}, {\"queryRef\": \"_Measures.Mine Changes\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"mine_changes\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"detected_date\"}, \"Name\": \"mine_changes.detected_date\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"name\"}, \"Name\": \"mine_changes.name\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"state\"}, \"Name\": \"mine_changes.state\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"old_status\"}, \"Name\": \"mine_changes.old_status\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"new_status\"}, \"Name\": \"mine_changes.new_status\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Mine Changes\"}, \"Name\": \"_Measures.Mine Changes\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Mine openings, closures and status changes detected'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection6a5bea724763",
+      "displayName": "Commodity analysis",
+      "displayOption": 2,
+      "width": 1280,
+      "height": 1290,
+      "ordinal": 5,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 4,
+          "z": 0,
+          "width": 900,
+          "height": 40,
+          "config": "{\"name\": \"c5c527ad8d7367638860\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 4, \"z\": 0, \"width\": 900, \"height\": 40, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Individual commodity analysis\", \"textStyle\": {\"fontSize\": \"18pt\", \"color\": \"#0B2545\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 44,
+          "z": 100,
+          "width": 920,
+          "height": 32,
+          "config": "{\"name\": \"2c8224ff596b2c64f6ec\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 44, \"z\": 100, \"width\": 920, \"height\": 32, \"tabOrder\": 100}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Choose one commodity. An empty visual means no free, reliable data for it.\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6270\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 944,
+          "y": 8,
+          "z": 200,
+          "width": 320,
+          "height": 64,
+          "config": "{\"name\": \"d7b9bb98808a0ecf6926\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 944, \"y\": 8, \"z\": 200, \"width\": 320, \"height\": 64, \"tabOrder\": 200}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Last Successful Retrieval\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Last Successful Retrieval\"}, \"Name\": \"_Measures.Last Successful Retrieval\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Last data retrieval'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 80,
+          "z": 300,
+          "width": 220,
+          "height": 90,
+          "config": "{\"name\": \"4b629f6c1633020ef1ee\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 80, \"z\": 300, \"width\": 220, \"height\": 90, \"tabOrder\": 300}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"dim_commodity.commodity\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"dim_commodity.commodity\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"selection\": [{\"properties\": {\"strictSingleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"general\": [{\"properties\": {\"filter\": {\"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'Iron ore'\"}}]]}}}]}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Commodity'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter087d25e98cc1c734\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_commodity\"}}, \"Property\": \"commodity\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_commodity\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Not\": {\"Expression\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"commodity\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"null\"}}]]}}}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 244,
+          "y": 80,
+          "z": 400,
+          "width": 504,
+          "height": 90,
+          "config": "{\"name\": \"3e15fd5b0f608ae610ff\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 244, \"y\": 80, \"z\": 400, \"width\": 504, \"height\": 90, \"tabOrder\": 400}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Benchmark Text\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Benchmark Text\"}, \"Name\": \"_Measures.Benchmark Text\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Benchmark'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 756,
+          "y": 80,
+          "z": 500,
+          "width": 508,
+          "height": 90,
+          "config": "{\"name\": \"6030f3bbe1c6caf27cb1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 756, \"y\": 80, \"z\": 500, \"width\": 508, \"height\": 90, \"tabOrder\": 500}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Data Limitation\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Data Limitation\"}, \"Name\": \"_Measures.Data Limitation\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Data limitation'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 178,
+          "z": 600,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"c7263276c369805feb5e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 178, \"z\": 600, \"width\": 201, \"height\": 96, \"tabOrder\": 600}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Headline Price\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Headline Price\"}, \"Name\": \"_Measures.Headline Price\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Headline price'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 225,
+          "y": 178,
+          "z": 700,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"919aa44e0eaeb74fc0cd\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 225, \"y\": 178, \"z\": 700, \"width\": 201, \"height\": 96, \"tabOrder\": 700}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Headline Unit\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Headline Unit\"}, \"Name\": \"_Measures.Headline Unit\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Unit'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 434,
+          "y": 178,
+          "z": 800,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"dcf5189f86e9926a9545\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 434, \"y\": 178, \"z\": 800, \"width\": 201, \"height\": 96, \"tabOrder\": 800}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Headline YoY %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Headline YoY %\"}, \"Name\": \"_Measures.Headline YoY %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Price change YoY'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 643,
+          "y": 178,
+          "z": 900,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"ff9c6ed3fc7bd5b3be20\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 643, \"y\": 178, \"z\": 900, \"width\": 201, \"height\": 96, \"tabOrder\": 900}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Export Value A$m real (latest FY)\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Export Value A$m real (latest FY)\"}, \"Name\": \"_Measures.Export Value A$m real (latest FY)\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Export value A$m (real)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 178,
+          "z": 1000,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"020ab82ae1dc62bcf888\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 852, \"y\": 178, \"z\": 1000, \"width\": 201, \"height\": 96, \"tabOrder\": 1000}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Australia Share of World Production %\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Australia Share of World Production %\"}, \"Name\": \"_Measures.Australia Share of World Production %\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Share of world output'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1061,
+          "y": 178,
+          "z": 1100,
+          "width": 201,
+          "height": 96,
+          "config": "{\"name\": \"b5d126c50ffb3ba34ab5\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1061, \"y\": 178, \"z\": 1100, \"width\": 201, \"height\": 96, \"tabOrder\": 1100}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.USGS Product\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"USGS Product\"}, \"Name\": \"_Measures.USGS Product\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Output share refers to'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 282,
+          "z": 1200,
+          "width": 620,
+          "height": 250,
+          "config": "{\"name\": \"d4eae894b03e3d924246\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 282, \"z\": 1200, \"width\": 620, \"height\": 250, \"tabOrder\": 1200}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.Date\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Series Value\", \"active\": true}], \"Series\": [{\"queryRef\": \"dim_series.series_name\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}, \"Name\": \"dim_date.Date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Series Value\"}, \"Name\": \"_Measures.Series Value\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"series_name\"}, \"Name\": \"dim_series.series_name\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Date\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Monthly price'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter8cc4594ee3eaf2b7\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'price_m'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 644,
+          "y": 282,
+          "z": 1300,
+          "width": 304,
+          "height": 250,
+          "config": "{\"name\": \"b4d752b9ce0c91843599\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 282, \"z\": 1300, \"width\": 304, \"height\": 250, \"tabOrder\": 1300}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.FinancialYear\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Financial Year Price\", \"active\": true}], \"Series\": [{\"queryRef\": \"fact_series.data_type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"fact_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}, \"Name\": \"dim_date.FinancialYear\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Financial Year Price\"}, \"Name\": \"_Measures.Financial Year Price\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"data_type\"}, \"Name\": \"fact_series.data_type\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Financial-year price (DISR)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 956,
+          "y": 282,
+          "z": 1400,
+          "width": 308,
+          "height": 250,
+          "config": "{\"name\": \"7c657e75c52b4335b593\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 956, \"y\": 282, \"z\": 1400, \"width\": 308, \"height\": 250, \"tabOrder\": 1400}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.Year\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Calendar Year Price\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Year\"}, \"Name\": \"dim_date.Year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Calendar Year Price\"}, \"Name\": \"_Measures.Calendar Year Price\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Year\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Calendar-year price (DISR)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filterc1ea73caabf1eace\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'price_cy'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        },
+        {
+          "x": 16,
+          "y": 540,
+          "z": 1500,
+          "width": 412,
+          "height": 240,
+          "config": "{\"name\": \"194bf0a78a6fd45dac08\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 540, \"z\": 1500, \"width\": 412, \"height\": 240, \"tabOrder\": 1500}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.FinancialYear\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Production by Year\", \"active\": true}], \"Series\": [{\"queryRef\": \"fact_series.data_type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"fact_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}, \"Name\": \"dim_date.FinancialYear\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Production by Year\"}, \"Name\": \"_Measures.Production by Year\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"data_type\"}, \"Name\": \"fact_series.data_type\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Australian production'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 434,
+          "y": 540,
+          "z": 1600,
+          "width": 412,
+          "height": 240,
+          "config": "{\"name\": \"606a14220807646166c5\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 434, \"y\": 540, \"z\": 1600, \"width\": 412, \"height\": 240, \"tabOrder\": 1600}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.FinancialYear\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Export Volume by Year\", \"active\": true}], \"Series\": [{\"queryRef\": \"fact_series.data_type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"fact_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}, \"Name\": \"dim_date.FinancialYear\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Export Volume by Year\"}, \"Name\": \"_Measures.Export Volume by Year\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"data_type\"}, \"Name\": \"fact_series.data_type\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Export volume'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 540,
+          "z": 1700,
+          "width": 412,
+          "height": 240,
+          "config": "{\"name\": \"8e5b326f4a74b4d32a87\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 852, \"y\": 540, \"z\": 1700, \"width\": 412, \"height\": 240, \"tabOrder\": 1700}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.FinancialYear\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Export Value A$m by Year\", \"active\": true}], \"Series\": [{\"queryRef\": \"fact_series.data_type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"fact_series\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}, \"Name\": \"dim_date.FinancialYear\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Export Value A$m by Year\"}, \"Name\": \"_Measures.Export Value A$m by Year\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"data_type\"}, \"Name\": \"fact_series.data_type\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"FinancialYear\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Export value, A$m'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 788,
+          "z": 1800,
+          "width": 412,
+          "height": 280,
+          "config": "{\"name\": \"9933ee6ea7adbe911972\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 788, \"z\": 1800, \"width\": 412, \"height\": 280, \"tabOrder\": 1800}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"fact_trade_country.country\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.ABS Exports 12M A$m\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"fact_trade_country\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"country\"}, \"Name\": \"fact_trade_country.country\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"ABS Exports 12M A$m\"}, \"Name\": \"_Measures.ABS Exports 12M A$m\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"ABS Exports 12M A$m\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Destinations, 12 months, A$m'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 436,
+          "y": 788,
+          "z": 1900,
+          "width": 412,
+          "height": 280,
+          "config": "{\"name\": \"60079bb930118c294768\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 788, \"z\": 1900, \"width\": 412, \"height\": 280, \"tabOrder\": 1900}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"dim_series.geography\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.USGS Output by Country\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_series\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"geography\"}, \"Name\": \"dim_series.geography\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"USGS Output by Country\"}, \"Name\": \"_Measures.USGS Output by Country\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"USGS Output by Country\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'World producers (USGS)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 856,
+          "y": 788,
+          "z": 2000,
+          "width": 408,
+          "height": 280,
+          "config": "{\"name\": \"e38b4f4debe0a4b97b3b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 788, \"z\": 2000, \"width\": 408, \"height\": 280, \"tabOrder\": 2000}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"mines.name\", \"active\": true}, {\"queryRef\": \"mines.state\", \"active\": true}, {\"queryRef\": \"mines.status\", \"active\": true}, {\"queryRef\": \"_Measures.Mine Count\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"mines\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"name\"}, \"Name\": \"mines.name\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"state\"}, \"Name\": \"mines.state\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"status\"}, \"Name\": \"mines.status\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Mine Count\"}, \"Name\": \"_Measures.Mine Count\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Mines (Geoscience Australia)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 1076,
+          "z": 2100,
+          "width": 1248,
+          "height": 200,
+          "config": "{\"name\": \"697f10c314ad89241c21\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 1076, \"z\": 2100, \"width\": 1248, \"height\": 200, \"tabOrder\": 2100}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Rows\": [{\"queryRef\": \"dim_series.series_name\", \"active\": true}, {\"queryRef\": \"dim_series.unit\", \"active\": true}], \"Columns\": [{\"queryRef\": \"dim_date.Year\", \"active\": true}], \"Values\": [{\"queryRef\": \"_Measures.Labelled Value\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_series\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"series_name\"}, \"Name\": \"dim_series.series_name\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"unit\"}, \"Name\": \"dim_series.unit\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Year\"}, \"Name\": \"dim_date.Year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Labelled Value\"}, \"Name\": \"_Measures.Labelled Value\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Supply and demand, DISR (f forecast, p projection)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"Filter4144490aa4c5e20b\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"dim_series\"}}, \"Property\": \"metric\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"dim_series\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"metric\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'world_supply'\"}}], [{\"Literal\": {\"Value\": \"'world_demand'\"}}], [{\"Literal\": {\"Value\": \"'world_consumption'\"}}], [{\"Literal\": {\"Value\": \"'world_trade'\"}}], [{\"Literal\": {\"Value\": \"'steel_demand_world'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection63d4a1b5d42f",
+      "displayName": "Source monitor",
+      "displayOption": 2,
+      "width": 1280,
+      "height": 1290,
+      "ordinal": 6,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 4,
+          "z": 0,
+          "width": 900,
+          "height": 40,
+          "config": "{\"name\": \"3b13566d0aa2d5c558df\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 4, \"z\": 0, \"width\": 900, \"height\": 40, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Data update & source monitor\", \"textStyle\": {\"fontSize\": \"18pt\", \"color\": \"#0B2545\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 44,
+          "z": 100,
+          "width": 920,
+          "height": 32,
+          "config": "{\"name\": \"8a6a63bffedcd1d45342\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 44, \"z\": 100, \"width\": 920, \"height\": 32, \"tabOrder\": 100}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"UPDATED = new or revised rows. NO NEW DATA = checked, nothing changed. PARTIAL or FAILED = read the message; old data is kept.\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#5A6270\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 944,
+          "y": 8,
+          "z": 200,
+          "width": 320,
+          "height": 64,
+          "config": "{\"name\": \"0d8cf6fe1512dc69f159\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 944, \"y\": 8, \"z\": 200, \"width\": 320, \"height\": 64, \"tabOrder\": 200}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Last Successful Retrieval\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Last Successful Retrieval\"}, \"Name\": \"_Measures.Last Successful Retrieval\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Last data retrieval'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 80,
+          "z": 300,
+          "width": 306,
+          "height": 96,
+          "config": "{\"name\": \"8c8a302248fc19d267ca\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 80, \"z\": 300, \"width\": 306, \"height\": 96, \"tabOrder\": 300}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Sources OK\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Sources OK\"}, \"Name\": \"_Measures.Sources OK\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sources OK'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 330,
+          "y": 80,
+          "z": 400,
+          "width": 306,
+          "height": 96,
+          "config": "{\"name\": \"de95597cda42abd7aeda\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 330, \"y\": 80, \"z\": 400, \"width\": 306, \"height\": 96, \"tabOrder\": 400}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Sources Failed or Partial\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Sources Failed or Partial\"}, \"Name\": \"_Measures.Sources Failed or Partial\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Failed or partial'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 80,
+          "z": 500,
+          "width": 306,
+          "height": 96,
+          "config": "{\"name\": \"041bd114771bf9d9782e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 80, \"z\": 500, \"width\": 306, \"height\": 96, \"tabOrder\": 500}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Sources Not Yet Run\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Sources Not Yet Run\"}, \"Name\": \"_Measures.Sources Not Yet Run\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Not run yet'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 958,
+          "y": 80,
+          "z": 600,
+          "width": 306,
+          "height": 96,
+          "config": "{\"name\": \"a08f71f2948681d707ae\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 958, \"y\": 80, \"z\": 600, \"width\": 306, \"height\": 96, \"tabOrder\": 600}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Last Successful Retrieval\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Last Successful Retrieval\"}, \"Name\": \"_Measures.Last Successful Retrieval\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"22D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"wordWrap\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Last successful retrieval'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 184,
+          "z": 700,
+          "width": 1248,
+          "height": 290,
+          "config": "{\"name\": \"dd23827902cffe8ad2e9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 184, \"z\": 700, \"width\": 1248, \"height\": 290, \"tabOrder\": 700}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"dim_source.source_name\", \"active\": true}, {\"queryRef\": \"source_status.status\", \"active\": true}, {\"queryRef\": \"source_status.latest_observation\", \"active\": true}, {\"queryRef\": \"source_status.last_success_utc\", \"active\": true}, {\"queryRef\": \"dim_source.expected_frequency\", \"active\": true}, {\"queryRef\": \"source_status.rows_total\", \"active\": true}, {\"queryRef\": \"source_status.rows_added\", \"active\": true}, {\"queryRef\": \"source_status.rows_revised\", \"active\": true}, {\"queryRef\": \"source_status.message\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_source\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"source_status\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"source_name\"}, \"Name\": \"dim_source.source_name\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"status\"}, \"Name\": \"source_status.status\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"latest_observation\"}, \"Name\": \"source_status.latest_observation\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"last_success_utc\"}, \"Name\": \"source_status.last_success_utc\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"expected_frequency\"}, \"Name\": \"dim_source.expected_frequency\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"rows_total\"}, \"Name\": \"source_status.rows_total\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"rows_added\"}, \"Name\": \"source_status.rows_added\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"rows_revised\"}, \"Name\": \"source_status.rows_revised\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"message\"}, \"Name\": \"source_status.message\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Retrieval status by source'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 482,
+          "z": 800,
+          "width": 1248,
+          "height": 240,
+          "config": "{\"name\": \"ca12ede07dfbcab2e82a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 482, \"z\": 800, \"width\": 1248, \"height\": 240, \"tabOrder\": 800}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"dim_source.source_name\", \"active\": true}, {\"queryRef\": \"dim_source.publisher\", \"active\": true}, {\"queryRef\": \"dim_source.url\", \"active\": true}, {\"queryRef\": \"dim_source.licence\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_source\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"source_name\"}, \"Name\": \"dim_source.source_name\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"publisher\"}, \"Name\": \"dim_source.publisher\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"url\"}, \"Name\": \"dim_source.url\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"licence\"}, \"Name\": \"dim_source.licence\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Original sources'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 730,
+          "z": 900,
+          "width": 1248,
+          "height": 300,
+          "config": "{\"name\": \"a34ab1f2a433beb73535\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 730, \"z\": 900, \"width\": 1248, \"height\": 300, \"tabOrder\": 900}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"gaps.commodity\", \"active\": true}, {\"queryRef\": \"gaps.indicator\", \"active\": true}, {\"queryRef\": \"gaps.reason\", \"active\": true}, {\"queryRef\": \"gaps.substitute\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"gaps\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"commodity\"}, \"Name\": \"gaps.commodity\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"indicator\"}, \"Name\": \"gaps.indicator\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"reason\"}, \"Name\": \"gaps.reason\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"substitute\"}, \"Name\": \"gaps.substitute\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Missing or unavailable datasets'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 1038,
+          "z": 1000,
+          "width": 1248,
+          "height": 240,
+          "config": "{\"name\": \"7f06f161abd8f01db99d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 1038, \"z\": 1000, \"width\": 1248, \"height\": 240, \"tabOrder\": 1000}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"run_log.run_utc\", \"active\": true}, {\"queryRef\": \"run_log.source_id\", \"active\": true}, {\"queryRef\": \"run_log.status\", \"active\": true}, {\"queryRef\": \"run_log.rows_added\", \"active\": true}, {\"queryRef\": \"run_log.rows_revised\", \"active\": true}, {\"queryRef\": \"run_log.message\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"run_log\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"run_utc\"}, \"Name\": \"run_log.run_utc\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"source_id\"}, \"Name\": \"run_log.source_id\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"status\"}, \"Name\": \"run_log.status\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"rows_added\"}, \"Name\": \"run_log.rows_added\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"rows_revised\"}, \"Name\": \"run_log.rows_revised\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"message\"}, \"Name\": \"run_log.message\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"run_utc\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Run history'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ]
+}

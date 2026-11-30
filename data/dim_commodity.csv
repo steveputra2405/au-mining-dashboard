@@ -1,0 +1,9 @@
+commodity_key,commodity,sort_order,trade_key,mine_key,benchmark,price_unit,monthly_series_id,limitation
+thermal_coal,Thermal coal,1,coal,coal,"FOB Newcastle 6,000 kcal (DISR); Australian coal (World Bank)",US$/t,wb_thermal_coal,ABS exports and Geoscience mines do not separate thermal from metallurgical coal.
+met_coal,Metallurgical coal,2,coal,coal,"Premium hard coking coal, FOB East Coast Australia",US$/t,,No free monthly price. Annual figures from DISR. ABS exports are all coal.
+iron_ore,Iron ore,3,iron_ore,iron_ore,DISR: 61% Fe FOB Australia. World Bank: CFR China spot,US$/t,wb_iron_ore,The two benchmarks differ in delivery point. Do not splice them.
+gold,Gold,4,gold,gold,London (LBMA) gold price,US$/oz,wb_gold,
+lithium,Lithium,5,lithium,lithium,6% spodumene concentrate,US$/t,,No free monthly price. ABS has no separate lithium export code. Annual figures from DISR.
+copper,Copper,6,copper,copper,LME cash,US$/t,wb_copper,ABS exports combine ores and refined metal.
+bauxite_alumina,Bauxite / alumina,7,bauxite_alumina,bauxite_alumina,Alumina FOB Australia,US$/t,,No free monthly alumina price and no bauxite benchmark. LME aluminium is a different product.
+nickel,Nickel,8,nickel,nickel,LME cash,US$/t,wb_nickel,ABS exports combine ores and metal.

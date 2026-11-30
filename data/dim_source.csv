@@ -1,0 +1,10 @@
+source_id,source_name,publisher,url,licence,expected_frequency
+rba,RBA statistical tables,Reserve Bank of Australia,https://www.rba.gov.au/statistics/tables/,CC BY 4.0 (see RBA copyright notice),Daily / monthly / quarterly
+worldbank,Commodity Price Data (Pink Sheet),World Bank,https://www.worldbank.org/en/research/commodity-markets,CC BY 4.0,Monthly
+abs_trade,Merchandise exports (MERCH_EXP),Australian Bureau of Statistics,"https://data.api.abs.gov.au/rest/data/ABS,MERCH_EXP,1.1.0",CC BY 4.0,Monthly
+abs_capex,Private new capital expenditure (CAPEX),Australian Bureau of Statistics,"https://data.api.abs.gov.au/rest/data/ABS,CAPEX",CC BY 4.0,Quarterly
+disr_req,Resources and Energy Quarterly,"Dept of Industry, Science and Resources",https://www.industry.gov.au/publications/resources-and-energy-quarterly-september-2026,CC BY 4.0,Quarterly
+disr_projects,Resources and Energy Major Projects,"Dept of Industry, Science and Resources",https://data.gov.au/data/dataset/resources-and-energy-major-projects,CC BY 3.0 AU,Annual
+aemo,Aggregated price and demand,Australian Energy Market Operator,https://aemo.com.au/aemo/data/nem/priceanddemand/,AEMO copyright permissions,Daily
+ga_mines,Australian Operating Mines,Geoscience Australia,https://services.ga.gov.au/gis/rest/services/AustralianOperatingMines/MapServer,CC BY 4.0,Annual
+usgs,Mineral Commodity Summaries data release,US Geological Survey,https://doi.org/10.5066/P1WKQ63T,US public domain,Annual

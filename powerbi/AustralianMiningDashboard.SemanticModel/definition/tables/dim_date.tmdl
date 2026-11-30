@@ -1,0 +1,45 @@
+table dim_date
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isKey
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Year
+
+	column YearMonth
+		dataType: string
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+	column YearQuarter
+		dataType: string
+		summarizeBy: none
+		sourceColumn: YearQuarter
+
+	column FinancialYear
+		dataType: string
+		summarizeBy: none
+		sourceColumn: FinancialYear
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Start = #date(2000, 1, 1),
+				    Stop = #date(2032, 12, 31),
+				    Days = List.Dates(Start, Duration.Days(Stop - Start) + 1, #duration(1, 0, 0, 0)),
+				    AsTable = Table.FromList(Days, Splitter.SplitByNothing(), {"Date"}),
+				    Typed = Table.TransformColumnTypes(AsTable, {{"Date", type date}}),
+				    Y = Table.AddColumn(Typed, "Year", each Date.Year([Date]), Int64.Type),
+				    YM = Table.AddColumn(Y, "YearMonth", each Date.ToText([Date], [Format = "yyyy-MM", Culture = "en-US"]), type text),
+				    YQ = Table.AddColumn(YM, "YearQuarter", each Text.From(Date.Year([Date])) & "-Q" & Text.From(Date.QuarterOfYear([Date])), type text),
+				    FY = Table.AddColumn(YQ, "FinancialYear", each let s = if Date.Month([Date]) >= 7 then Date.Year([Date]) else Date.Year([Date]) - 1 in Text.From(s) & "-" & Text.End(Text.From(s + 1), 2), type text)
+				in
+				    FY

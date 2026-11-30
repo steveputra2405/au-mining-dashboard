@@ -1,0 +1,544 @@
+table _Measures
+
+	measure 'Series Value' = IF(HASONEVALUE(dim_series[series_id]), CALCULATE(AVERAGE(fact_series[value]), fact_series[is_latest] = 1))
+		formatString: #,##0.00
+		displayFolder: Core
+		lineageTag: bd0a9184-48f8-4ed3-5cff-e4bb9a678c18
+
+	measure 'Latest Date' = CALCULATE(MAX(fact_series[date]), fact_series[data_type] IN {"Actual", "Estimate"}, fact_series[is_latest] = 1)
+		formatString: d mmm yyyy
+		displayFolder: Core
+		lineageTag: 8bb386d5-e2c3-ab51-5395-0d50fe0f9aa7
+
+	measure 'Latest Value' =
+			VAR d = [Latest Date]
+			RETURN
+			    IF(NOT ISBLANK(d) && HASONEVALUE(dim_series[series_id]), CALCULATE([Series Value], dim_date[Date] = d))
+		formatString: #,##0.00
+		displayFolder: Core
+		lineageTag: c3855f2e-e5d1-c9ed-257a-b980491ce9d4
+
+	measure 'Value 12M Earlier' =
+			VAR d = [Latest Date]
+			VAR target = IF(NOT ISBLANK(d), EDATE(d, -12))
+			VAR floorDate = IF(NOT ISBLANK(d), EDATE(d, -14))
+			VAR p =
+			    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date),
+			        fact_series[date] <= target, fact_series[date] > floorDate, fact_series[is_latest] = 1)
+			RETURN
+			    IF(NOT ISBLANK(d) && NOT ISBLANK(p), CALCULATE([Series Value], REMOVEFILTERS(dim_date), fact_series[date] = p))
+		formatString: #,##0.00
+		displayFolder: Core
+		lineageTag: 33bb37fc-27cf-af39-f324-b5e90bf2cd43
+
+	measure 'Value Prior Period' =
+			VAR d = [Latest Date]
+			VAR target = IF(NOT ISBLANK(d), EDATE(d, -1))
+			VAR floorDate = IF(NOT ISBLANK(d), EDATE(d, -3))
+			VAR p =
+			    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date),
+			        fact_series[date] <= target, fact_series[date] > floorDate, fact_series[is_latest] = 1)
+			RETURN
+			    IF(NOT ISBLANK(d) && NOT ISBLANK(p), CALCULATE([Series Value], REMOVEFILTERS(dim_date), fact_series[date] = p))
+		formatString: #,##0.00
+		displayFolder: Core
+		lineageTag: 00cf3496-8882-0bff-2525-8eb8f355b0b5
+
+	measure 'YoY %' =
+			VAR cur = [Latest Value]
+			VAR prev = [Value 12M Earlier]
+			RETURN IF(NOT ISBLANK(cur) && NOT ISBLANK(prev), DIVIDE(cur - prev, prev))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Change
+		lineageTag: dfba488d-d6f1-cac5-d790-6f0ce5de167f
+
+	measure 'Change vs Prior Period %' =
+			VAR cur = [Latest Value]
+			VAR prev = [Value Prior Period]
+			RETURN IF(NOT ISBLANK(cur) && NOT ISBLANK(prev), DIVIDE(cur - prev, prev))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Change
+		lineageTag: 1cae5f26-cb54-3518-2cdd-43b81accafe2
+
+	measure 'YTD %' =
+			VAR d = [Latest Date]
+			VAR p =
+			    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date),
+			        fact_series[date] >= DATE(YEAR(d) - 1, 12, 1), fact_series[date] <= DATE(YEAR(d) - 1, 12, 31), fact_series[is_latest] = 1)
+			VAR base = IF(NOT ISBLANK(p), CALCULATE([Series Value], REMOVEFILTERS(dim_date), fact_series[date] = p))
+			RETURN IF(NOT ISBLANK(d) && NOT ISBLANK(base), DIVIDE([Latest Value] - base, base))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Change
+		lineageTag: 21170799-fe65-6e9b-d9c6-a1641ffdec5e
+
+	measure 'CAGR %' =
+			VAR startDate = CALCULATE(MIN(fact_series[date]), fact_series[data_type] IN {"Actual", "Estimate"}, fact_series[is_latest] = 1)
+			VAR endDate = [Latest Date]
+			VAR nYears = DIVIDE(DATEDIFF(startDate, endDate, MONTH), 12)
+			VAR a = CALCULATE([Series Value], dim_date[Date] = startDate)
+			VAR b = [Latest Value]
+			RETURN IF(nYears >= 1 && a > 0 && b > 0, POWER(b / a, 1 / nYears) - 1)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Change
+		lineageTag: cc9db925-071e-b6bc-aa87-d9f4dc779334
+
+	measure 'Period High' = IF(HASONEVALUE(dim_series[series_id]), CALCULATE(MAX(fact_series[value]), fact_series[data_type] IN {"Actual", "Estimate"}, fact_series[is_latest] = 1))
+		formatString: #,##0.00
+		displayFolder: Change
+		lineageTag: 1e09b5a3-6e2b-6f47-3d6f-d924b11bd345
+
+	measure 'Period Low' = IF(HASONEVALUE(dim_series[series_id]), CALCULATE(MIN(fact_series[value]), fact_series[data_type] IN {"Actual", "Estimate"}, fact_series[is_latest] = 1))
+		formatString: #,##0.00
+		displayFolder: Change
+		lineageTag: 1d80fc49-3e5b-7250-bdc3-a604b5ed0bcb
+
+	measure 'Volatility 12M %' =
+			VAR d = [Latest Date]
+			VAR startAt = IF(NOT ISBLANK(d), EDATE(d, -13))
+			VAR obs =
+			    CALCULATETABLE(
+			        ADDCOLUMNS(VALUES(fact_series[date]), "@v", CALCULATE(AVERAGE(fact_series[value]))),
+			        REMOVEFILTERS(dim_date), fact_series[date] > startAt, fact_series[date] <= d, fact_series[is_latest] = 1)
+			VAR rets =
+			    ADDCOLUMNS(
+			        obs,
+			        "@r",
+			            VAR thisDate = fact_series[date]
+			            VAR thisValue = [@v]
+			            VAR prevValue = MAXX(FILTER(obs, fact_series[date] = EDATE(thisDate, -1)), [@v])
+			            RETURN IF(prevValue > 0 && thisValue > 0, LN(thisValue / prevValue)))
+			VAR usable = FILTER(rets, NOT ISBLANK([@r]))
+			RETURN
+			    IF(SELECTEDVALUE(dim_series[frequency]) = "Monthly" && COUNTROWS(usable) >= 6,
+			        STDEVX.S(usable, [@r]) * SQRT(12))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Change
+		lineageTag: cc84bafb-e32b-ac56-2ee0-82af39ae168b
+
+	measure 'Price Index (start = 100)' =
+			VAR firstDate = CALCULATE(MIN(fact_series[date]), ALLSELECTED(dim_date), fact_series[is_latest] = 1)
+			VAR base = CALCULATE([Series Value], dim_date[Date] = firstDate)
+			VAR cur = [Series Value]
+			RETURN IF(NOT ISBLANK(cur), DIVIDE(cur, base) * 100)
+		formatString: 0.0
+		displayFolder: Change
+		lineageTag: 46ceb8f1-277c-7f78-5d07-667c65c5e2c8
+
+	measure 'AUD Value' =
+			VAR u = SELECTEDVALUE(dim_series[unit])
+			VAR fx =
+			    CALCULATE(AVERAGE(fact_series[value]),
+			        REMOVEFILTERS(dim_series), REMOVEFILTERS(dim_commodity), REMOVEFILTERS(dim_source),
+			        dim_series[series_id] = "rba_audusd_m", fact_series[is_latest] = 1)
+			RETURN IF(LEFT(u, 3) = "US$", DIVIDE([Series Value], fx))
+		formatString: #,##0.00
+		displayFolder: Core
+		lineageTag: b68528f8-7abc-a630-3c35-5a62be815b1b
+
+	measure 'Monthly Price' = CALCULATE([Latest Value], dim_series[metric] = "price_m")
+		formatString: #,##0.00
+		displayFolder: Prices
+		lineageTag: c5d9c672-6486-140e-c6c7-1cb28037473d
+
+	measure 'Monthly Price Date' = CALCULATE([Latest Date], dim_series[metric] = "price_m")
+		formatString: mmm yyyy
+		displayFolder: Prices
+		lineageTag: 050f6203-9819-9b5d-b62d-cbc30ca9f63c
+
+	measure 'Monthly Change %' = CALCULATE([Change vs Prior Period %], dim_series[metric] = "price_m")
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Prices
+		lineageTag: df8a89f5-ddfe-13d8-0bcf-1c7d467b9dbf
+
+	measure 'Monthly YoY %' = CALCULATE([YoY %], dim_series[metric] = "price_m")
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Prices
+		lineageTag: 3c80db8b-c1cf-eb5d-a818-f335d3c0f2fd
+
+	measure 'Monthly YTD %' = CALCULATE([YTD %], dim_series[metric] = "price_m")
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Prices
+		lineageTag: 21135a4f-5b7c-74c7-25c1-75577cf631db
+
+	measure 'Monthly High' = CALCULATE([Period High], dim_series[metric] = "price_m")
+		formatString: #,##0.00
+		displayFolder: Prices
+		lineageTag: c301f496-9d48-1222-193b-2f005fb97e84
+
+	measure 'Monthly Low' = CALCULATE([Period Low], dim_series[metric] = "price_m")
+		formatString: #,##0.00
+		displayFolder: Prices
+		lineageTag: a1d7e9e5-b48c-d51e-116e-3ab4f7a136a5
+
+	measure 'Monthly Volatility %' = CALCULATE([Volatility 12M %], dim_series[metric] = "price_m")
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Prices
+		lineageTag: 003da965-8f1c-b213-6cc1-eca03b92f611
+
+	measure 'Monthly Price in A$' =
+			VAR d = [Monthly Price Date]
+			RETURN IF(NOT ISBLANK(d), CALCULATE([AUD Value], dim_series[metric] = "price_m", dim_date[Date] = d))
+		formatString: #,##0.00
+		displayFolder: Prices
+		lineageTag: 10f68ca3-4c0f-e47f-7369-3bbfa769e1f5
+
+	measure 'Financial Year Price' = CALCULATE([Series Value], dim_series[metric] = "price_fy")
+		formatString: #,##0
+		displayFolder: Prices
+		lineageTag: e662ec29-de83-b643-7644-57bd76515b30
+
+	measure 'Calendar Year Price' = CALCULATE([Series Value], dim_series[metric] = "price_cy")
+		formatString: #,##0
+		displayFolder: Prices
+		lineageTag: ef45e511-51fb-3a01-4083-f0bdfe01c0c2
+
+	measure 'Headline Price' =
+			VAR m = [Monthly Price]
+			RETURN
+			    IF(HASONEVALUE(dim_commodity[commodity]),
+			        IF(ISBLANK(m), CALCULATE([Latest Value], dim_series[metric] = "price_fy"), m))
+		formatString: #,##0
+		displayFolder: Prices
+		lineageTag: fc3c0c52-8a04-4d26-882d-68fd9dbc9f66
+
+	measure 'Headline Basis' =
+			IF(HASONEVALUE(dim_commodity[commodity]),
+			    IF(ISBLANK([Monthly Price]), "DISR financial-year average", "World Bank monthly average"))
+		displayFolder: Prices
+		lineageTag: 307b1113-3820-d2ba-e67c-73595f381f30
+
+	measure 'Headline Period' =
+			IF(HASONEVALUE(dim_commodity[commodity]),
+			    IF(ISBLANK([Monthly Price]),
+			        "FY to " & FORMAT(CALCULATE([Latest Date], dim_series[metric] = "price_fy"), "mmm yyyy"),
+			        FORMAT([Monthly Price Date], "mmm yyyy")))
+		displayFolder: Prices
+		lineageTag: 959f2b88-d47f-4dcc-99a6-642f4210cd00
+
+	measure 'Headline YoY %' =
+			IF(HASONEVALUE(dim_commodity[commodity]),
+			    IF(ISBLANK([Monthly Price]),
+			        CALCULATE([YoY %], dim_series[metric] = "price_fy"),
+			        [Monthly YoY %]))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Prices
+		lineageTag: 16aa62b8-ac62-8478-552f-b70d072dea4f
+
+	measure 'Monthly Unit' = CALCULATE(SELECTEDVALUE(dim_series[unit]), dim_series[metric] = "price_m")
+		displayFolder: Prices
+		lineageTag: 1df4ead8-c2a4-d8e8-3eb5-56141a380547
+
+	measure 'Headline Unit' =
+			IF(HASONEVALUE(dim_commodity[commodity]),
+			    IF(ISBLANK([Monthly Price]),
+			        CALCULATE(SELECTEDVALUE(dim_series[unit]), dim_series[metric] = "price_fy"),
+			        [Monthly Unit]))
+		displayFolder: Prices
+		lineageTag: 35a22b81-9bcf-7c13-fe5e-0fa7f375b2ae
+
+	measure 'Labelled Value' =
+			VAR v = [Series Value]
+			VAR kind = CALCULATE(SELECTEDVALUE(fact_series[data_type]), fact_series[is_latest] = 1)
+			RETURN
+			    IF(NOT ISBLANK(v),
+			        FORMAT(v, IF(ABS(v) < 200, "#,##0.0", "#,##0"))
+			            & SWITCH(kind, "Estimate", " e", "Forecast", " f", "Projection", " p", ""))
+		displayFolder: Core
+		lineageTag: 0297f662-ba97-0a34-a865-2335fcf87076
+
+	measure 'FY Price Label' = CALCULATE([Labelled Value], dim_series[metric] = "price_fy")
+		displayFolder: Labels
+		lineageTag: 03df8a20-64b1-8b96-ff9a-cdb81fe8b02d
+
+	measure 'CY Price Label' = CALCULATE([Labelled Value], dim_series[metric] = "price_cy")
+		displayFolder: Labels
+		lineageTag: 7f68c60f-0bdf-ad6a-f94c-824473388604
+
+	measure 'Export Value Label' = CALCULATE([Labelled Value], dim_series[metric] = "au_export_value")
+		displayFolder: Labels
+		lineageTag: 362622bc-99dc-7643-2582-95dd6da22d0b
+
+	measure 'Production (latest FY)' = CALCULATE([Latest Value], dim_series[metric] = "au_production")
+		formatString: #,##0
+		displayFolder: Australia
+		lineageTag: 63bd0cc2-7af4-cbd2-5079-99a4037d5699
+
+	measure 'Production Growth %' = CALCULATE([YoY %], dim_series[metric] = "au_production")
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Australia
+		lineageTag: 7822ab08-8634-5248-d49a-074fd0730e7b
+
+	measure 'Export Volume (latest FY)' = CALCULATE([Latest Value], dim_series[metric] = "au_export_volume")
+		formatString: #,##0
+		displayFolder: Australia
+		lineageTag: 0097f6f7-b121-9168-f8ec-6cd6556ac5a8
+
+	measure 'Export Value A$m real (latest FY)' = CALCULATE([Latest Value], dim_series[metric] = "au_export_value_real")
+		formatString: #,##0
+		displayFolder: Australia
+		lineageTag: 02f282e5-198a-65f1-9f5e-46d0926af760
+
+	measure 'Export Value Growth % (real)' = CALCULATE([YoY %], dim_series[metric] = "au_export_value_real")
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Australia
+		lineageTag: 37251f66-9307-6edf-361d-65cbb2f3ab04
+
+	measure 'Production by Year' = CALCULATE([Series Value], dim_series[metric] = "au_production")
+		formatString: #,##0
+		displayFolder: Australia
+		lineageTag: bd072803-079c-7362-d3f9-59eb0238c0cb
+
+	measure 'Export Volume by Year' = CALCULATE([Series Value], dim_series[metric] = "au_export_volume")
+		formatString: #,##0
+		displayFolder: Australia
+		lineageTag: 5109e3c6-a6ae-23c7-7573-62fb8f8905cf
+
+	measure 'Export Value A$m by Year' = CALCULATE([Series Value], dim_series[metric] = "au_export_value")
+		formatString: #,##0
+		displayFolder: Australia
+		lineageTag: 5735c06c-20fa-c937-f2fa-c8d8b8da5154
+
+	measure 'Production Unit' = CALCULATE(SELECTEDVALUE(dim_series[unit]), dim_series[metric] = "au_production")
+		displayFolder: Australia
+		lineageTag: a2e8aa7f-e9ab-86ce-15c6-58704cf8e153
+
+	measure 'Total Resource & Energy Exports A$bn' = DIVIDE(CALCULATE([Latest Value], dim_series[metric] = "au_total_export_value", REMOVEFILTERS(dim_commodity)), 1000)
+		formatString: #,##0
+		displayFolder: Australia
+		lineageTag: a0fd6b2d-eb23-3637-b4af-99e02a7eee44
+
+	measure 'Total Exports Next FY A$bn (forecast)' =
+			VAR d = CALCULATE([Latest Date], dim_series[metric] = "au_total_export_value", REMOVEFILTERS(dim_commodity))
+			RETURN IF(NOT ISBLANK(d), DIVIDE(CALCULATE([Series Value], dim_series[metric] = "au_total_export_value", REMOVEFILTERS(dim_commodity), dim_date[Date] = EDATE(d, 12)), 1000))
+		formatString: #,##0
+		displayFolder: Australia
+		lineageTag: f201b973-7034-c40b-5bc4-bfee657864ef
+
+	measure 'Total Exports by Year A$bn' = DIVIDE(CALCULATE([Series Value], dim_series[metric] = "au_total_export_value", REMOVEFILTERS(dim_commodity)), 1000)
+		formatString: #,##0
+		displayFolder: Australia
+		lineageTag: dfd55288-a389-ad87-6c00-2d806b2a8f49
+
+	measure 'ABS Exports A$m' =
+			DIVIDE(
+			    CALCULATE(SUM(fact_trade_country[value_aud]), TREATAS(VALUES(dim_commodity[trade_key]), fact_trade_country[trade_key])),
+			    1000000)
+		formatString: #,##0
+		displayFolder: ABS trade
+		lineageTag: a36fcea5-9975-8a75-9811-9b1d36a28004
+
+	measure 'ABS Exports 12M A$m' =
+			VAR endDate = CALCULATE(MAX(fact_trade_country[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(fact_trade_country))
+			RETURN IF(NOT ISBLANK(endDate), CALCULATE([ABS Exports A$m], DATESINPERIOD(dim_date[Date], endDate, -12, MONTH)))
+		formatString: #,##0
+		displayFolder: ABS trade
+		lineageTag: a09f8550-f839-e41a-5130-81e72bc2a4d1
+
+	measure 'ABS State Exports A$m' =
+			DIVIDE(
+			    CALCULATE(SUM(fact_trade_state[value_aud]), TREATAS(VALUES(dim_commodity[trade_key]), fact_trade_state[trade_key])),
+			    1000000)
+		formatString: #,##0
+		displayFolder: ABS trade
+		lineageTag: 5c198867-770d-36bb-290c-f80fc51c4222
+
+	measure 'ABS State Exports 12M A$m' =
+			VAR endDate = CALCULATE(MAX(fact_trade_state[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(fact_trade_state))
+			RETURN IF(NOT ISBLANK(endDate), CALCULATE([ABS State Exports A$m], DATESINPERIOD(dim_date[Date], endDate, -12, MONTH)))
+		formatString: #,##0
+		displayFolder: ABS trade
+		lineageTag: 785cb51d-75c5-78e1-e4d2-f62adebe0c77
+
+	measure 'ABS Exports 12M YoY %' =
+			VAR endDate = CALCULATE(MAX(fact_trade_country[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(fact_trade_country))
+			VAR cur = [ABS Exports 12M A$m]
+			VAR prev = IF(NOT ISBLANK(endDate), CALCULATE([ABS Exports A$m], DATESINPERIOD(dim_date[Date], EDATE(endDate, -12), -12, MONTH)))
+			RETURN IF(NOT ISBLANK(prev), DIVIDE(cur - prev, prev))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: ABS trade
+		lineageTag: aee15f03-5bd8-ca10-e333-f9365539c922
+
+	measure 'Trade Scope Note' =
+			SWITCH(SELECTEDVALUE(dim_commodity[trade_key]),
+			    "coal", "ABS figures here are ALL coal (thermal + metallurgical).",
+			    "lithium", "ABS has no separate lithium export code.",
+			    "copper", "ABS: copper ores plus copper metal.",
+			    "nickel", "ABS: nickel ores plus nickel metal.",
+			    "bauxite_alumina", "ABS: aluminium ores including alumina.",
+			    "gold", "ABS: non-monetary gold.",
+			    "iron_ore", "ABS: iron ore and concentrates.",
+			    "ABS: the commodity groups of this dashboard.")
+		displayFolder: ABS trade
+		lineageTag: e50d3f79-f492-92bc-65a5-e3e823b80b9e
+
+	measure 'USGS Product' = MIN(usgs_product[product])
+		displayFolder: Global
+		lineageTag: 511f3376-92fb-e4c3-a7e7-46c8b4c5cbbd
+
+	measure 'USGS Output by Country' =
+			VAR chosen = [USGS Product]
+			VAR y =
+			    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(dim_series[geography]),
+			        dim_series[metric] = "world_total", dim_series[benchmark] = chosen)
+			RETURN
+			    IF(NOT ISBLANK(chosen),
+			        CALCULATE(SUM(fact_series[value]), dim_series[metric] = "world_production",
+			            KEEPFILTERS(dim_series[benchmark] = chosen), dim_date[Date] = y, fact_series[is_latest] = 1))
+		formatString: #,##0
+		displayFolder: Global
+		lineageTag: 78ca60be-92b0-960b-afdc-914857a7a4ba
+
+	measure 'USGS World Total' =
+			VAR chosen = [USGS Product]
+			VAR y =
+			    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(dim_series[geography]),
+			        dim_series[metric] = "world_total", dim_series[benchmark] = chosen)
+			RETURN
+			    IF(NOT ISBLANK(chosen),
+			        CALCULATE(SUM(fact_series[value]), dim_series[metric] = "world_total",
+			            KEEPFILTERS(dim_series[benchmark] = chosen), dim_date[Date] = y, fact_series[is_latest] = 1, REMOVEFILTERS(dim_series[geography])))
+		formatString: #,##0
+		displayFolder: Global
+		lineageTag: 27359a96-9c0d-69f8-54bf-d9ef7003c796
+
+	measure 'Australia Share of World Production %' = DIVIDE(CALCULATE([USGS Output by Country], dim_series[geography] = "Australia"), [USGS World Total])
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Global
+		lineageTag: 7f2cc2a6-1d6f-d1e7-30b7-6ff0d812e875
+
+	measure 'USGS Reserves by Country' =
+			VAR chosen = [USGS Product]
+			VAR y =
+			    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(dim_series[geography]),
+			        dim_series[metric] = "reserves", dim_series[benchmark] = chosen)
+			RETURN
+			    IF(SELECTEDVALUE(dim_series[geography]) <> "World" && NOT ISBLANK(y),
+			        CALCULATE(SUM(fact_series[value]), dim_series[metric] = "reserves",
+			            KEEPFILTERS(dim_series[benchmark] = chosen), dim_date[Date] = y, fact_series[is_latest] = 1))
+		formatString: #,##0
+		displayFolder: Global
+		lineageTag: e492d075-f274-be98-d547-4a644b892b4b
+
+	measure 'Importer Volume Mt' = CALCULATE([Latest Value], dim_series[metric] = "imports_country")
+		formatString: #,##0
+		displayFolder: Global
+		lineageTag: 024d8fd9-1ddc-50ce-d97d-99029007313a
+
+	measure 'Exporter Volume Mt' = CALCULATE([Latest Value], dim_series[metric] = "exports_country")
+		formatString: #,##0
+		displayFolder: Global
+		lineageTag: 536719ee-36e0-0f4b-d802-cd8a1330de36
+
+	measure 'Imports by Year Mt' = CALCULATE([Series Value], dim_series[metric] = "imports_country")
+		formatString: #,##0
+		displayFolder: Global
+		lineageTag: e7d17505-b942-dd38-6c86-86aa3a5421c5
+
+	measure 'Australia Share of World Trade %' =
+			DIVIDE(
+			    CALCULATE([Latest Value], dim_series[metric] = "exports_country", dim_series[geography] = "Australia"),
+			    CALCULATE([Latest Value], dim_series[metric] = "world_trade"))
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Global
+		lineageTag: 3564a866-d2dc-821b-f9a5-52692c6a8b01
+
+	measure 'AUD/USD' = CALCULATE([Latest Value], dim_series[series_id] = "rba_audusd_d", REMOVEFILTERS(dim_commodity))
+		formatString: 0.0000
+		displayFolder: Macro
+		lineageTag: c6a9edd6-a671-d819-11e1-641ee99c2366
+
+	measure 'Cash Rate %' = CALCULATE([Latest Value], dim_series[series_id] = "rba_cash_rate", REMOVEFILTERS(dim_commodity))
+		formatString: #,##0.00
+		displayFolder: Macro
+		lineageTag: 8659b658-3b9a-c0e6-fd4c-8dc2d747586f
+
+	measure '10Y Bond Yield %' = CALCULATE([Latest Value], dim_series[series_id] = "rba_bond_10y", REMOVEFILTERS(dim_commodity))
+		formatString: #,##0.00
+		displayFolder: Macro
+		lineageTag: b16d4e41-11cd-f584-3c24-046824dff084
+
+	measure 'CPI YoY %' = CALCULATE([Latest Value], dim_series[series_id] = "rba_cpi_yoy", REMOVEFILTERS(dim_commodity))
+		formatString: 0.0
+		displayFolder: Macro
+		lineageTag: 2047fcb1-2e1c-be34-594c-569e784db477
+
+	measure 'GDP YoY %' = CALCULATE([Latest Value], dim_series[series_id] = "rba_gdp_yoy", REMOVEFILTERS(dim_commodity))
+		formatString: 0.0
+		displayFolder: Macro
+		lineageTag: 43ac683a-913a-fce1-d8d6-e34041bd700c
+
+	measure 'Unemployment %' = CALCULATE([Latest Value], dim_series[series_id] = "rba_unemployment", REMOVEFILTERS(dim_commodity))
+		formatString: 0.0
+		displayFolder: Macro
+		lineageTag: 5171bb2a-85c6-865b-05cc-fc2ddc7fdf98
+
+	measure 'Wage Growth YoY %' = CALCULATE([Latest Value], dim_series[series_id] = "rba_wpi_yoy", REMOVEFILTERS(dim_commodity))
+		formatString: 0.0
+		displayFolder: Macro
+		lineageTag: 335cabab-17ad-374f-7975-524db447d3f3
+
+	measure 'Macro Value' = CALCULATE([Series Value], REMOVEFILTERS(dim_commodity))
+		formatString: #,##0.00
+		displayFolder: Macro
+		lineageTag: 8df40cae-0aaf-934c-328c-ff34a9dcc8c5
+
+	measure 'Mine Count' = CALCULATE(COUNTROWS(mines), mines[in_latest] = 1, TREATAS(VALUES(dim_commodity[mine_key]), mines[mine_key]))
+		formatString: #,##0
+		displayFolder: Industry
+		lineageTag: 9ee576c7-c5a1-9bb3-74a1-dcd753b4597d
+
+	measure 'Mine Changes' = CALCULATE(COUNTROWS(mine_changes), TREATAS(VALUES(dim_commodity[mine_key]), mine_changes[mine_key]))
+		formatString: #,##0
+		displayFolder: Industry
+		lineageTag: c4adc4b2-3d1f-3eea-0833-b443605fc1c9
+
+	measure 'Project Count' =
+			VAR v = CALCULATE(MAX(projects[vintage]), REMOVEFILTERS(projects))
+			RETURN CALCULATE(COUNTROWS(projects), KEEPFILTERS(projects[vintage] = v), TREATAS(VALUES(dim_commodity[mine_key]), projects[mine_key]))
+		formatString: #,##0
+		displayFolder: Industry
+		lineageTag: 4d25542c-0b94-ab71-2693-098fc5d16d62
+
+	measure 'Selected Commodity' = SELECTEDVALUE(dim_commodity[commodity], "All commodities")
+		displayFolder: Text
+		lineageTag: 7b6bfcd2-ba04-8a24-6a43-9beb5b83efbf
+
+	measure 'Benchmark Text' = SELECTEDVALUE(dim_commodity[benchmark], "Select one commodity")
+		displayFolder: Text
+		lineageTag: e3fe284c-0434-1218-f627-59dce32108ba
+
+	measure 'Data Limitation' = SELECTEDVALUE(dim_commodity[limitation], "")
+		displayFolder: Text
+		lineageTag: 53492c9d-b862-b99b-4db8-e703a419006d
+
+	measure 'Last Successful Retrieval' =
+			VAR x = MAX(source_status[last_success_utc])
+			RETURN IF(ISBLANK(x), "None yet: starting data only", FORMAT(x, "d mmm yyyy hh:nn") & " UTC")
+		displayFolder: Monitor
+		lineageTag: 951ae33f-013b-7741-236d-8a31a3d97d81
+
+	measure 'Sources OK' = COUNTROWS(FILTER(source_status, source_status[status] IN {"UPDATED", "NO NEW DATA"})) + 0
+		formatString: #,##0
+		displayFolder: Monitor
+		lineageTag: 1fd86f47-68ad-8114-b413-50200049d219
+
+	measure 'Sources Failed or Partial' = COUNTROWS(FILTER(source_status, source_status[status] IN {"FAILED", "PARTIAL"})) + 0
+		formatString: #,##0
+		displayFolder: Monitor
+		lineageTag: 9ef014d5-18a2-fb25-f143-f1d2377118fa
+
+	measure 'Sources Not Yet Run' = COUNTROWS(FILTER(source_status, source_status[status] = "NOT RUN YET")) + 0
+		formatString: #,##0
+		displayFolder: Monitor
+		lineageTag: 86280bc7-e0f3-2834-64b7-308d0eb37f1c
+
+	column Placeholder
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Placeholder
+
+	partition _Measures = m
+		mode: import
+		source =
+				#table(type table [Placeholder = text], {})

@@ -1,0 +1,61 @@
+table projects
+
+	column vintage
+		dataType: string
+		summarizeBy: none
+		sourceColumn: vintage
+
+	column project_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: project_id
+
+	column project
+		dataType: string
+		summarizeBy: none
+		sourceColumn: project
+
+	column company
+		dataType: string
+		summarizeBy: none
+		sourceColumn: company
+
+	column state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
+
+	column commodity
+		dataType: string
+		summarizeBy: none
+		sourceColumn: commodity
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column estimated_cost
+		dataType: string
+		summarizeBy: none
+		sourceColumn: estimated_cost
+
+	column start
+		dataType: string
+		summarizeBy: none
+		sourceColumn: start
+
+	column mine_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: mine_key
+
+	partition projects = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(DataRoot, [RelativePath = "projects.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"vintage", type text}, {"project_id", type text}, {"project", type text}, {"company", type text}, {"state", type text}, {"commodity", type text}, {"status", type text}, {"estimated_cost", type text}, {"start", type text}, {"mine_key", type text}}, "en-US")
+				in
+				    Typed

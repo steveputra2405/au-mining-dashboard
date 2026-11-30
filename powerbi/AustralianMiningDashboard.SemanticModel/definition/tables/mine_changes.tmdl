@@ -1,0 +1,57 @@
+table mine_changes
+
+	column detected_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: detected_date
+
+	column mine_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: mine_id
+
+	column name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: name
+
+	column state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
+
+	column commodity_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: commodity_group
+
+	column mine_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: mine_key
+
+	column change
+		dataType: string
+		summarizeBy: none
+		sourceColumn: change
+
+	column old_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: old_status
+
+	column new_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: new_status
+
+	partition mine_changes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(DataRoot, [RelativePath = "mine_changes.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"detected_date", type date}, {"mine_id", type text}, {"name", type text}, {"state", type text}, {"commodity_group", type text}, {"mine_key", type text}, {"change", type text}, {"old_status", type text}, {"new_status", type text}}, "en-US")
+				in
+				    Typed

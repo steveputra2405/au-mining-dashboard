@@ -1,0 +1,42 @@
+table dim_source
+
+	column source_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_id
+
+	column source_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_name
+
+	column publisher
+		dataType: string
+		summarizeBy: none
+		sourceColumn: publisher
+
+	column url
+		dataType: string
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: url
+
+	column licence
+		dataType: string
+		summarizeBy: none
+		sourceColumn: licence
+
+	column expected_frequency
+		dataType: string
+		summarizeBy: none
+		sourceColumn: expected_frequency
+
+	partition dim_source = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(DataRoot, [RelativePath = "dim_source.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"source_id", type text}, {"source_name", type text}, {"publisher", type text}, {"url", type text}, {"licence", type text}, {"expected_frequency", type text}}, "en-US")
+				in
+				    Typed

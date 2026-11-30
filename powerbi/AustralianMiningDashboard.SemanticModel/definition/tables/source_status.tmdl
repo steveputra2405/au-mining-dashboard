@@ -1,0 +1,59 @@
+table source_status
+
+	column source_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_id
+
+	column last_attempt_utc
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		summarizeBy: none
+		sourceColumn: last_attempt_utc
+
+	column last_success_utc
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		summarizeBy: none
+		sourceColumn: last_success_utc
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column latest_observation
+		dataType: string
+		summarizeBy: none
+		sourceColumn: latest_observation
+
+	column rows_total
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rows_total
+
+	column rows_added
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rows_added
+
+	column rows_revised
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rows_revised
+
+	column message
+		dataType: string
+		summarizeBy: none
+		sourceColumn: message
+
+	partition source_status = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(DataRoot, [RelativePath = "source_status.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"source_id", type text}, {"last_attempt_utc", type text}, {"last_success_utc", type text}, {"status", type text}, {"latest_observation", type text}, {"rows_total", Int64.Type}, {"rows_added", Int64.Type}, {"rows_revised", Int64.Type}, {"message", type text}}, "en-US"),
+				    Stamped = Table.TransformColumns(Typed, {{"last_attempt_utc", each if _ = null or _ = "" then null else DateTime.FromText(Text.Replace(Text.Start(_, 19), "T", " "), [Culture = "en-US"]), type nullable datetime}, {"last_success_utc", each if _ = null or _ = "" then null else DateTime.FromText(Text.Replace(Text.Start(_, 19), "T", " "), [Culture = "en-US"]), type nullable datetime}})
+				in
+				    Stamped

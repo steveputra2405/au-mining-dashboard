@@ -1,0 +1,25 @@
+table usgs_product
+
+	column product
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product
+
+	column commodity_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: commodity_key
+
+	partition usgs_product = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(DataRoot, [RelativePath = "dim_series.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Totals = Table.SelectRows(Promoted, each [metric] = "world_total"),
+				    Kept = Table.SelectColumns(Totals, {"benchmark", "commodity_key"}),
+				    Renamed = Table.RenameColumns(Kept, {{"benchmark", "product"}}),
+				    Unique = Table.Distinct(Renamed),
+				    Typed = Table.TransformColumnTypes(Unique, {{"product", type text}, {"commodity_key", type text}})
+				in
+				    Typed

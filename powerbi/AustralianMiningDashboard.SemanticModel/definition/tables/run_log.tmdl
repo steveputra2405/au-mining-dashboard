@@ -1,0 +1,43 @@
+table run_log
+
+	column run_utc
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		summarizeBy: none
+		sourceColumn: run_utc
+
+	column source_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_id
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column rows_added
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rows_added
+
+	column rows_revised
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rows_revised
+
+	column message
+		dataType: string
+		summarizeBy: none
+		sourceColumn: message
+
+	partition run_log = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(DataRoot, [RelativePath = "run_log.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"run_utc", type text}, {"source_id", type text}, {"status", type text}, {"rows_added", Int64.Type}, {"rows_revised", Int64.Type}, {"message", type text}}, "en-US"),
+				    Stamped = Table.TransformColumns(Typed, {{"run_utc", each if _ = null or _ = "" then null else DateTime.FromText(Text.Replace(Text.Start(_, 19), "T", " "), [Culture = "en-US"]), type nullable datetime}})
+				in
+				    Stamped

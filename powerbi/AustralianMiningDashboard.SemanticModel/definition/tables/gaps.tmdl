@@ -1,0 +1,31 @@
+table gaps
+
+	column commodity
+		dataType: string
+		summarizeBy: none
+		sourceColumn: commodity
+
+	column indicator
+		dataType: string
+		summarizeBy: none
+		sourceColumn: indicator
+
+	column reason
+		dataType: string
+		summarizeBy: none
+		sourceColumn: reason
+
+	column substitute
+		dataType: string
+		summarizeBy: none
+		sourceColumn: substitute
+
+	partition gaps = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(DataRoot, [RelativePath = "gaps.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"commodity", type text}, {"indicator", type text}, {"reason", type text}, {"substitute", type text}}, "en-US")
+				in
+				    Typed

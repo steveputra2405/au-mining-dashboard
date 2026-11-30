@@ -1,0 +1,14 @@
+{
+  "enabled": {
+    "rba": true,
+    "worldbank": true,
+    "abs_trade": true,
+    "abs_capex": true,
+    "disr_req": true,
+    "disr_projects": true,
+    "aemo": true,
+    "ga_mines": true,
+    "usgs": true
+  },
+  "usgs": { "item": "69837e43b66b01367d7ec7c7", "edition": 2026 }
+}

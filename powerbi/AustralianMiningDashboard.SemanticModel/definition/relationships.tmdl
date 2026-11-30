@@ -1,0 +1,31 @@
+relationship 82482486-3edc-9bb2-8a8a-20e6c8a414be
+	fromColumn: fact_series.series_id
+	toColumn: dim_series.series_id
+
+relationship d691a364-e4f5-ccd2-0022-4f801f022b9a
+	fromColumn: fact_series.date
+	toColumn: dim_date.Date
+
+relationship 952fd384-b0d4-cb9b-5279-563ce45ed749
+	fromColumn: dim_series.commodity_key
+	toColumn: dim_commodity.commodity_key
+
+relationship af7927e8-2ef6-1077-696a-31c248e41b1a
+	fromColumn: dim_series.source_id
+	toColumn: dim_source.source_id
+
+relationship 96244e15-184c-5c05-39a2-87c0bcdedfe5
+	fromColumn: fact_trade_country.date
+	toColumn: dim_date.Date
+
+relationship 1ceba6eb-cb8f-aa4a-6d2c-32a8427f9e9a
+	fromColumn: fact_trade_state.date
+	toColumn: dim_date.Date
+
+relationship 8f29aefb-d342-4ba6-bbe3-ef899496218b
+	fromColumn: source_status.source_id
+	toColumn: dim_source.source_id
+
+relationship 64620ca6-a76f-1a75-af4e-b79760dbd8ea
+	fromColumn: usgs_product.commodity_key
+	toColumn: dim_commodity.commodity_key

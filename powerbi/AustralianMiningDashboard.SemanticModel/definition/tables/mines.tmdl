@@ -1,0 +1,70 @@
+table mines
+
+	column mine_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: mine_id
+
+	column name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: name
+
+	column state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
+
+	column latitude
+		dataType: double
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: longitude
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column commodity_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: commodity_group
+
+	column mine_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: mine_key
+
+	column first_seen
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: first_seen
+
+	column last_seen
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: last_seen
+
+	column in_latest
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: in_latest
+
+	partition mines = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(DataRoot, [RelativePath = "mines.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"mine_id", type text}, {"name", type text}, {"state", type text}, {"latitude", type number}, {"longitude", type number}, {"status", type text}, {"commodity_group", type text}, {"mine_key", type text}, {"first_seen", type date}, {"last_seen", type date}, {"in_latest", Int64.Type}}, "en-US")
+				in
+				    Typed

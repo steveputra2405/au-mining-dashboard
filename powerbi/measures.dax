@@ -1,0 +1,436 @@
+-- Core
+Series Value =
+IF(HASONEVALUE(dim_series[series_id]), CALCULATE(AVERAGE(fact_series[value]), fact_series[is_latest] = 1))
+
+-- Core
+Latest Date =
+CALCULATE(MAX(fact_series[date]), fact_series[data_type] IN {"Actual", "Estimate"}, fact_series[is_latest] = 1)
+
+-- Core
+Latest Value =
+VAR d = [Latest Date]
+RETURN
+    IF(NOT ISBLANK(d) && HASONEVALUE(dim_series[series_id]), CALCULATE([Series Value], dim_date[Date] = d))
+
+-- Core
+Value 12M Earlier =
+VAR d = [Latest Date]
+VAR target = IF(NOT ISBLANK(d), EDATE(d, -12))
+VAR floorDate = IF(NOT ISBLANK(d), EDATE(d, -14))
+VAR p =
+    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date),
+        fact_series[date] <= target, fact_series[date] > floorDate, fact_series[is_latest] = 1)
+RETURN
+    IF(NOT ISBLANK(d) && NOT ISBLANK(p), CALCULATE([Series Value], REMOVEFILTERS(dim_date), fact_series[date] = p))
+
+-- Core
+Value Prior Period =
+VAR d = [Latest Date]
+VAR target = IF(NOT ISBLANK(d), EDATE(d, -1))
+VAR floorDate = IF(NOT ISBLANK(d), EDATE(d, -3))
+VAR p =
+    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date),
+        fact_series[date] <= target, fact_series[date] > floorDate, fact_series[is_latest] = 1)
+RETURN
+    IF(NOT ISBLANK(d) && NOT ISBLANK(p), CALCULATE([Series Value], REMOVEFILTERS(dim_date), fact_series[date] = p))
+
+-- Change
+YoY % =
+VAR cur = [Latest Value]
+VAR prev = [Value 12M Earlier]
+RETURN IF(NOT ISBLANK(cur) && NOT ISBLANK(prev), DIVIDE(cur - prev, prev))
+
+-- Change
+Change vs Prior Period % =
+VAR cur = [Latest Value]
+VAR prev = [Value Prior Period]
+RETURN IF(NOT ISBLANK(cur) && NOT ISBLANK(prev), DIVIDE(cur - prev, prev))
+
+-- Change
+YTD % =
+VAR d = [Latest Date]
+VAR p =
+    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date),
+        fact_series[date] >= DATE(YEAR(d) - 1, 12, 1), fact_series[date] <= DATE(YEAR(d) - 1, 12, 31), fact_series[is_latest] = 1)
+VAR base = IF(NOT ISBLANK(p), CALCULATE([Series Value], REMOVEFILTERS(dim_date), fact_series[date] = p))
+RETURN IF(NOT ISBLANK(d) && NOT ISBLANK(base), DIVIDE([Latest Value] - base, base))
+
+-- Change
+CAGR % =
+VAR startDate = CALCULATE(MIN(fact_series[date]), fact_series[data_type] IN {"Actual", "Estimate"}, fact_series[is_latest] = 1)
+VAR endDate = [Latest Date]
+VAR nYears = DIVIDE(DATEDIFF(startDate, endDate, MONTH), 12)
+VAR a = CALCULATE([Series Value], dim_date[Date] = startDate)
+VAR b = [Latest Value]
+RETURN IF(nYears >= 1 && a > 0 && b > 0, POWER(b / a, 1 / nYears) - 1)
+
+-- Change
+Period High =
+IF(HASONEVALUE(dim_series[series_id]), CALCULATE(MAX(fact_series[value]), fact_series[data_type] IN {"Actual", "Estimate"}, fact_series[is_latest] = 1))
+
+-- Change
+Period Low =
+IF(HASONEVALUE(dim_series[series_id]), CALCULATE(MIN(fact_series[value]), fact_series[data_type] IN {"Actual", "Estimate"}, fact_series[is_latest] = 1))
+
+-- Change
+Volatility 12M % =
+VAR d = [Latest Date]
+VAR startAt = IF(NOT ISBLANK(d), EDATE(d, -13))
+VAR obs =
+    CALCULATETABLE(
+        ADDCOLUMNS(VALUES(fact_series[date]), "@v", CALCULATE(AVERAGE(fact_series[value]))),
+        REMOVEFILTERS(dim_date), fact_series[date] > startAt, fact_series[date] <= d, fact_series[is_latest] = 1)
+VAR rets =
+    ADDCOLUMNS(
+        obs,
+        "@r",
+            VAR thisDate = fact_series[date]
+            VAR thisValue = [@v]
+            VAR prevValue = MAXX(FILTER(obs, fact_series[date] = EDATE(thisDate, -1)), [@v])
+            RETURN IF(prevValue > 0 && thisValue > 0, LN(thisValue / prevValue)))
+VAR usable = FILTER(rets, NOT ISBLANK([@r]))
+RETURN
+    IF(SELECTEDVALUE(dim_series[frequency]) = "Monthly" && COUNTROWS(usable) >= 6,
+        STDEVX.S(usable, [@r]) * SQRT(12))
+
+-- Change
+Price Index (start = 100) =
+VAR firstDate = CALCULATE(MIN(fact_series[date]), ALLSELECTED(dim_date), fact_series[is_latest] = 1)
+VAR base = CALCULATE([Series Value], dim_date[Date] = firstDate)
+VAR cur = [Series Value]
+RETURN IF(NOT ISBLANK(cur), DIVIDE(cur, base) * 100)
+
+-- Core
+AUD Value =
+VAR u = SELECTEDVALUE(dim_series[unit])
+VAR fx =
+    CALCULATE(AVERAGE(fact_series[value]),
+        REMOVEFILTERS(dim_series), REMOVEFILTERS(dim_commodity), REMOVEFILTERS(dim_source),
+        dim_series[series_id] = "rba_audusd_m", fact_series[is_latest] = 1)
+RETURN IF(LEFT(u, 3) = "US$", DIVIDE([Series Value], fx))
+
+-- Prices
+Monthly Price =
+CALCULATE([Latest Value], dim_series[metric] = "price_m")
+
+-- Prices
+Monthly Price Date =
+CALCULATE([Latest Date], dim_series[metric] = "price_m")
+
+-- Prices
+Monthly Change % =
+CALCULATE([Change vs Prior Period %], dim_series[metric] = "price_m")
+
+-- Prices
+Monthly YoY % =
+CALCULATE([YoY %], dim_series[metric] = "price_m")
+
+-- Prices
+Monthly YTD % =
+CALCULATE([YTD %], dim_series[metric] = "price_m")
+
+-- Prices
+Monthly High =
+CALCULATE([Period High], dim_series[metric] = "price_m")
+
+-- Prices
+Monthly Low =
+CALCULATE([Period Low], dim_series[metric] = "price_m")
+
+-- Prices
+Monthly Volatility % =
+CALCULATE([Volatility 12M %], dim_series[metric] = "price_m")
+
+-- Prices
+Monthly Price in A$ =
+VAR d = [Monthly Price Date]
+RETURN IF(NOT ISBLANK(d), CALCULATE([AUD Value], dim_series[metric] = "price_m", dim_date[Date] = d))
+
+-- Prices
+Financial Year Price =
+CALCULATE([Series Value], dim_series[metric] = "price_fy")
+
+-- Prices
+Calendar Year Price =
+CALCULATE([Series Value], dim_series[metric] = "price_cy")
+
+-- Prices
+Headline Price =
+VAR m = [Monthly Price]
+RETURN
+    IF(HASONEVALUE(dim_commodity[commodity]),
+        IF(ISBLANK(m), CALCULATE([Latest Value], dim_series[metric] = "price_fy"), m))
+
+-- Prices
+Headline Basis =
+IF(HASONEVALUE(dim_commodity[commodity]),
+    IF(ISBLANK([Monthly Price]), "DISR financial-year average", "World Bank monthly average"))
+
+-- Prices
+Headline Period =
+IF(HASONEVALUE(dim_commodity[commodity]),
+    IF(ISBLANK([Monthly Price]),
+        "FY to " & FORMAT(CALCULATE([Latest Date], dim_series[metric] = "price_fy"), "mmm yyyy"),
+        FORMAT([Monthly Price Date], "mmm yyyy")))
+
+-- Prices
+Headline YoY % =
+IF(HASONEVALUE(dim_commodity[commodity]),
+    IF(ISBLANK([Monthly Price]),
+        CALCULATE([YoY %], dim_series[metric] = "price_fy"),
+        [Monthly YoY %]))
+
+-- Prices
+Monthly Unit =
+CALCULATE(SELECTEDVALUE(dim_series[unit]), dim_series[metric] = "price_m")
+
+-- Prices
+Headline Unit =
+IF(HASONEVALUE(dim_commodity[commodity]),
+    IF(ISBLANK([Monthly Price]),
+        CALCULATE(SELECTEDVALUE(dim_series[unit]), dim_series[metric] = "price_fy"),
+        [Monthly Unit]))
+
+-- Core
+Labelled Value =
+VAR v = [Series Value]
+VAR kind = CALCULATE(SELECTEDVALUE(fact_series[data_type]), fact_series[is_latest] = 1)
+RETURN
+    IF(NOT ISBLANK(v),
+        FORMAT(v, IF(ABS(v) < 200, "#,##0.0", "#,##0"))
+            & SWITCH(kind, "Estimate", " e", "Forecast", " f", "Projection", " p", ""))
+
+-- Labels
+FY Price Label =
+CALCULATE([Labelled Value], dim_series[metric] = "price_fy")
+
+-- Labels
+CY Price Label =
+CALCULATE([Labelled Value], dim_series[metric] = "price_cy")
+
+-- Labels
+Export Value Label =
+CALCULATE([Labelled Value], dim_series[metric] = "au_export_value")
+
+-- Australia
+Production (latest FY) =
+CALCULATE([Latest Value], dim_series[metric] = "au_production")
+
+-- Australia
+Production Growth % =
+CALCULATE([YoY %], dim_series[metric] = "au_production")
+
+-- Australia
+Export Volume (latest FY) =
+CALCULATE([Latest Value], dim_series[metric] = "au_export_volume")
+
+-- Australia
+Export Value A$m real (latest FY) =
+CALCULATE([Latest Value], dim_series[metric] = "au_export_value_real")
+
+-- Australia
+Export Value Growth % (real) =
+CALCULATE([YoY %], dim_series[metric] = "au_export_value_real")
+
+-- Australia
+Production by Year =
+CALCULATE([Series Value], dim_series[metric] = "au_production")
+
+-- Australia
+Export Volume by Year =
+CALCULATE([Series Value], dim_series[metric] = "au_export_volume")
+
+-- Australia
+Export Value A$m by Year =
+CALCULATE([Series Value], dim_series[metric] = "au_export_value")
+
+-- Australia
+Production Unit =
+CALCULATE(SELECTEDVALUE(dim_series[unit]), dim_series[metric] = "au_production")
+
+-- Australia
+Total Resource & Energy Exports A$bn =
+DIVIDE(CALCULATE([Latest Value], dim_series[metric] = "au_total_export_value", REMOVEFILTERS(dim_commodity)), 1000)
+
+-- Australia
+Total Exports Next FY A$bn (forecast) =
+VAR d = CALCULATE([Latest Date], dim_series[metric] = "au_total_export_value", REMOVEFILTERS(dim_commodity))
+RETURN IF(NOT ISBLANK(d), DIVIDE(CALCULATE([Series Value], dim_series[metric] = "au_total_export_value", REMOVEFILTERS(dim_commodity), dim_date[Date] = EDATE(d, 12)), 1000))
+
+-- Australia
+Total Exports by Year A$bn =
+DIVIDE(CALCULATE([Series Value], dim_series[metric] = "au_total_export_value", REMOVEFILTERS(dim_commodity)), 1000)
+
+-- ABS trade
+ABS Exports A$m =
+DIVIDE(
+    CALCULATE(SUM(fact_trade_country[value_aud]), TREATAS(VALUES(dim_commodity[trade_key]), fact_trade_country[trade_key])),
+    1000000)
+
+-- ABS trade
+ABS Exports 12M A$m =
+VAR endDate = CALCULATE(MAX(fact_trade_country[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(fact_trade_country))
+RETURN IF(NOT ISBLANK(endDate), CALCULATE([ABS Exports A$m], DATESINPERIOD(dim_date[Date], endDate, -12, MONTH)))
+
+-- ABS trade
+ABS State Exports A$m =
+DIVIDE(
+    CALCULATE(SUM(fact_trade_state[value_aud]), TREATAS(VALUES(dim_commodity[trade_key]), fact_trade_state[trade_key])),
+    1000000)
+
+-- ABS trade
+ABS State Exports 12M A$m =
+VAR endDate = CALCULATE(MAX(fact_trade_state[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(fact_trade_state))
+RETURN IF(NOT ISBLANK(endDate), CALCULATE([ABS State Exports A$m], DATESINPERIOD(dim_date[Date], endDate, -12, MONTH)))
+
+-- ABS trade
+ABS Exports 12M YoY % =
+VAR endDate = CALCULATE(MAX(fact_trade_country[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(fact_trade_country))
+VAR cur = [ABS Exports 12M A$m]
+VAR prev = IF(NOT ISBLANK(endDate), CALCULATE([ABS Exports A$m], DATESINPERIOD(dim_date[Date], EDATE(endDate, -12), -12, MONTH)))
+RETURN IF(NOT ISBLANK(prev), DIVIDE(cur - prev, prev))
+
+-- ABS trade
+Trade Scope Note =
+SWITCH(SELECTEDVALUE(dim_commodity[trade_key]),
+    "coal", "ABS figures here are ALL coal (thermal + metallurgical).",
+    "lithium", "ABS has no separate lithium export code.",
+    "copper", "ABS: copper ores plus copper metal.",
+    "nickel", "ABS: nickel ores plus nickel metal.",
+    "bauxite_alumina", "ABS: aluminium ores including alumina.",
+    "gold", "ABS: non-monetary gold.",
+    "iron_ore", "ABS: iron ore and concentrates.",
+    "ABS: the commodity groups of this dashboard.")
+
+-- Global
+USGS Product =
+MIN(usgs_product[product])
+
+-- Global
+USGS Output by Country =
+VAR chosen = [USGS Product]
+VAR y =
+    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(dim_series[geography]),
+        dim_series[metric] = "world_total", dim_series[benchmark] = chosen)
+RETURN
+    IF(NOT ISBLANK(chosen),
+        CALCULATE(SUM(fact_series[value]), dim_series[metric] = "world_production",
+            KEEPFILTERS(dim_series[benchmark] = chosen), dim_date[Date] = y, fact_series[is_latest] = 1))
+
+-- Global
+USGS World Total =
+VAR chosen = [USGS Product]
+VAR y =
+    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(dim_series[geography]),
+        dim_series[metric] = "world_total", dim_series[benchmark] = chosen)
+RETURN
+    IF(NOT ISBLANK(chosen),
+        CALCULATE(SUM(fact_series[value]), dim_series[metric] = "world_total",
+            KEEPFILTERS(dim_series[benchmark] = chosen), dim_date[Date] = y, fact_series[is_latest] = 1, REMOVEFILTERS(dim_series[geography])))
+
+-- Global
+Australia Share of World Production % =
+DIVIDE(CALCULATE([USGS Output by Country], dim_series[geography] = "Australia"), [USGS World Total])
+
+-- Global
+USGS Reserves by Country =
+VAR chosen = [USGS Product]
+VAR y =
+    CALCULATE(MAX(fact_series[date]), REMOVEFILTERS(dim_date), REMOVEFILTERS(dim_series[geography]),
+        dim_series[metric] = "reserves", dim_series[benchmark] = chosen)
+RETURN
+    IF(SELECTEDVALUE(dim_series[geography]) <> "World" && NOT ISBLANK(y),
+        CALCULATE(SUM(fact_series[value]), dim_series[metric] = "reserves",
+            KEEPFILTERS(dim_series[benchmark] = chosen), dim_date[Date] = y, fact_series[is_latest] = 1))
+
+-- Global
+Importer Volume Mt =
+CALCULATE([Latest Value], dim_series[metric] = "imports_country")
+
+-- Global
+Exporter Volume Mt =
+CALCULATE([Latest Value], dim_series[metric] = "exports_country")
+
+-- Global
+Imports by Year Mt =
+CALCULATE([Series Value], dim_series[metric] = "imports_country")
+
+-- Global
+Australia Share of World Trade % =
+DIVIDE(
+    CALCULATE([Latest Value], dim_series[metric] = "exports_country", dim_series[geography] = "Australia"),
+    CALCULATE([Latest Value], dim_series[metric] = "world_trade"))
+
+-- Macro
+AUD/USD =
+CALCULATE([Latest Value], dim_series[series_id] = "rba_audusd_d", REMOVEFILTERS(dim_commodity))
+
+-- Macro
+Cash Rate % =
+CALCULATE([Latest Value], dim_series[series_id] = "rba_cash_rate", REMOVEFILTERS(dim_commodity))
+
+-- Macro
+10Y Bond Yield % =
+CALCULATE([Latest Value], dim_series[series_id] = "rba_bond_10y", REMOVEFILTERS(dim_commodity))
+
+-- Macro
+CPI YoY % =
+CALCULATE([Latest Value], dim_series[series_id] = "rba_cpi_yoy", REMOVEFILTERS(dim_commodity))
+
+-- Macro
+GDP YoY % =
+CALCULATE([Latest Value], dim_series[series_id] = "rba_gdp_yoy", REMOVEFILTERS(dim_commodity))
+
+-- Macro
+Unemployment % =
+CALCULATE([Latest Value], dim_series[series_id] = "rba_unemployment", REMOVEFILTERS(dim_commodity))
+
+-- Macro
+Wage Growth YoY % =
+CALCULATE([Latest Value], dim_series[series_id] = "rba_wpi_yoy", REMOVEFILTERS(dim_commodity))
+
+-- Macro
+Macro Value =
+CALCULATE([Series Value], REMOVEFILTERS(dim_commodity))
+
+-- Industry
+Mine Count =
+CALCULATE(COUNTROWS(mines), mines[in_latest] = 1, TREATAS(VALUES(dim_commodity[mine_key]), mines[mine_key]))
+
+-- Industry
+Mine Changes =
+CALCULATE(COUNTROWS(mine_changes), TREATAS(VALUES(dim_commodity[mine_key]), mine_changes[mine_key]))
+
+-- Industry
+Project Count =
+VAR v = CALCULATE(MAX(projects[vintage]), REMOVEFILTERS(projects))
+RETURN CALCULATE(COUNTROWS(projects), KEEPFILTERS(projects[vintage] = v), TREATAS(VALUES(dim_commodity[mine_key]), projects[mine_key]))
+
+-- Text
+Selected Commodity =
+SELECTEDVALUE(dim_commodity[commodity], "All commodities")
+
+-- Text
+Benchmark Text =
+SELECTEDVALUE(dim_commodity[benchmark], "Select one commodity")
+
+-- Text
+Data Limitation =
+SELECTEDVALUE(dim_commodity[limitation], "")
+
+-- Monitor
+Last Successful Retrieval =
+VAR x = MAX(source_status[last_success_utc])
+RETURN IF(ISBLANK(x), "None yet: starting data only", FORMAT(x, "d mmm yyyy hh:nn") & " UTC")
+
+-- Monitor
+Sources OK =
+COUNTROWS(FILTER(source_status, source_status[status] IN {"UPDATED", "NO NEW DATA"})) + 0
+
+-- Monitor
+Sources Failed or Partial =
+COUNTROWS(FILTER(source_status, source_status[status] IN {"FAILED", "PARTIAL"})) + 0
+
+-- Monitor
+Sources Not Yet Run =
+COUNTROWS(FILTER(source_status, source_status[status] = "NOT RUN YET")) + 0

@@ -1,0 +1,47 @@
+table fact_series
+
+	column series_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: series_id
+
+	column date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: date
+
+	column value
+		dataType: double
+		summarizeBy: none
+		sourceColumn: value
+
+	column data_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: data_type
+
+	column vintage
+		dataType: string
+		summarizeBy: none
+		sourceColumn: vintage
+
+	column is_latest
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_latest
+
+	column retrieved_at
+		dataType: string
+		summarizeBy: none
+		sourceColumn: retrieved_at
+
+	partition fact_series = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(DataRoot, [RelativePath = "fact_series.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"series_id", type text}, {"date", type date}, {"value", type number}, {"data_type", type text}, {"vintage", type text}, {"is_latest", Int64.Type}, {"retrieved_at", type text}}, "en-US")
+				in
+				    Typed

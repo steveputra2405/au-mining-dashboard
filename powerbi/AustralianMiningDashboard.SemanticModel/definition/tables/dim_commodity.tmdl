@@ -1,0 +1,57 @@
+table dim_commodity
+
+	column commodity_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: commodity_key
+
+	column commodity
+		dataType: string
+		sortByColumn: sort_order
+		summarizeBy: none
+		sourceColumn: commodity
+
+	column sort_order
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: sort_order
+
+	column trade_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: trade_key
+
+	column mine_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: mine_key
+
+	column benchmark
+		dataType: string
+		summarizeBy: none
+		sourceColumn: benchmark
+
+	column price_unit
+		dataType: string
+		summarizeBy: none
+		sourceColumn: price_unit
+
+	column monthly_series_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: monthly_series_id
+
+	column limitation
+		dataType: string
+		summarizeBy: none
+		sourceColumn: limitation
+
+	partition dim_commodity = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(DataRoot, [RelativePath = "dim_commodity.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"commodity_key", type text}, {"commodity", type text}, {"sort_order", Int64.Type}, {"trade_key", type text}, {"mine_key", type text}, {"benchmark", type text}, {"price_unit", type text}, {"monthly_series_id", type text}, {"limitation", type text}}, "en-US")
+				in
+				    Typed
