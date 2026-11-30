@@ -1,1 +1,10 @@
 run_utc,source_id,status,rows_added,rows_revised,message
+2026-11-30T14:01:08Z,abs_capex,UPDATED,43,0,series chosen: I | Total | Quarterly | Mining | Actual Expenditure | | Current Price | Australia | DATAFLOW | ABS:CAPEX(1.0.0) | Private New Capital Expenditure and Expected Expenditure | Seasonally Adjusted | | A
+2026-11-30T14:01:08Z,abs_trade,UPDATED,18026,0,
+2026-11-30T14:01:08Z,aemo,UPDATED,10800,0,
+2026-11-30T14:01:08Z,disr_projects,FAILED,0,0,"RuntimeError: download failed after 3 tries: https://www.industry.gov.au/sites/default/files/2025-12/resources-and-energy-major-projects-2025-data.xlsx (HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=600))"
+2026-11-30T14:01:08Z,disr_req,FAILED,0,0,"RuntimeError: download failed after 3 tries: https://www.industry.gov.au/publications/resources-and-energy-quarterly-september-2026 (HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=120))"
+2026-11-30T14:01:08Z,ga_mines,UPDATED,347,0,347 mines; 0 changes
+2026-11-30T14:01:08Z,rba,UPDATED,2634,0,
+2026-11-30T14:01:08Z,usgs,FAILED,0,0,RuntimeError: download failed after 3 tries: https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7?format=json (403 Client Error: Forbidden for url: https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7?format=json)
+2026-11-30T14:01:08Z,worldbank,UPDATED,1212,0,
