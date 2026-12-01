@@ -1,1 +1,9 @@
 detected_at,table,key,column,old_value,new_value
+2026-12-01T11:29:26Z,fact_series,rba_commodity_index|2026-03-01|,value,104.8,104.7
+2026-12-01T11:29:26Z,fact_series,rba_commodity_index|2026-04-01|,value,105.9,106.1
+2026-12-01T11:29:26Z,fact_series,rba_commodity_index|2026-05-01|,value,103.7,104
+2026-12-01T11:29:26Z,fact_series,rba_commodity_index|2026-06-01|,value,105.1,105.4
+2026-12-01T11:29:26Z,fact_series,rba_commodity_index|2026-07-01|,value,106.3,106.8
+2026-12-01T11:29:26Z,fact_series,rba_commodity_index|2026-08-01|,value,106.4,107.5
+2026-12-01T11:29:26Z,fact_series,rba_commodity_index|2026-09-01|,value,106.9,107.5
+2026-12-01T11:29:26Z,fact_series,rba_commodity_index|2026-10-01|,value,106.6,108
