@@ -7,3 +7,155 @@ detected_at,table,key,column,old_value,new_value
 2026-12-01T11:29:26Z,fact_series,rba_commodity_index|2026-08-01|,value,106.4,107.5
 2026-12-01T11:29:26Z,fact_series,rba_commodity_index|2026-09-01|,value,106.9,107.5
 2026-12-01T11:29:26Z,fact_series,rba_commodity_index|2026-10-01|,value,106.6,108
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2000-09-01|,value,3.4,3.3
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2001-03-01|,value,1.8,1.7
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2001-12-01|,value,4.2,4.3
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2002-06-01|,value,4.9,5
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2003-03-01|,value,3.1,3
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2003-09-01|,value,3.2,3.1
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2003-12-01|,value,4.1,4
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2004-06-01|,value,5,4.9
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2005-03-01|,value,3,3.1
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2005-06-01|,value,2.7,2.8
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2007-03-01|,value,4.5,4.4
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2007-06-01|,value,4.9,4.8
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2008-03-01|,value,3.3,3.4
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2010-12-01|,value,2.6,2.7
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2012-03-01|,value,4.8,4.9
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2013-03-01|,value,2.3,2.2
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2013-06-01|,value,2,1.9
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2014-09-01|,value,2.5,2.6
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2014-12-01|,value,2.1,2.2
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2015-03-01|,value,2.2,2.3
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2015-06-01|,value,1.9,2
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2016-03-01|,value,2.7,2.6
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2016-06-01|,value,3.2,3.1
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2016-09-01|,value,2.2,2.1
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2016-12-01|,value,2.8,2.6
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2018-09-01|,value,2.6,2.5
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2018-12-01|,value,2.4,2.3
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2019-03-01|,value,2.1,2
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2019-06-01|,value,1.7,1.5
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2019-12-01|,value,2.2,2.3
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2020-03-01|,value,1.3,1.4
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2020-06-01|,value,-5.8,-6
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2020-12-01|,value,-0.4,-0.6
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2021-03-01|,value,2,1.9
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2021-06-01|,value,10.2,10.3
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2021-12-01|,value,4.9,5
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2022-03-01|,value,3.6,3.5
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2022-06-01|,value,3.8,3.7
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2022-09-01|,value,6.1,6
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2022-12-01|,value,3.3,3
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2023-03-01|,value,2.8,2.7
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2023-06-01|,value,2.2,2.3
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2023-09-01|,value,2.2,2
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2024-03-01|,value,1.1,1
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2024-06-01|,value,0.9,0.8
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2024-09-01|,value,0.8,0.9
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2024-12-01|,value,1.2,1.5
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2025-03-01|,value,1.3,1.6
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2025-06-01|,value,1.9,2.3
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2025-09-01|,value,2.1,2.4
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2025-12-01|,value,2.6,2.5
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2026-03-01|,value,2.5,2.3
+2026-12-03T11:42:05Z,fact_series,rba_gdp_yoy|2026-06-01|,value,2.1,2
+2026-12-03T11:42:05Z,fact_trade_country,2026-04-01|281|China (excludes SARs and Taiwan),value_aud,8212834000,8169608000
+2026-12-03T11:42:05Z,fact_trade_country,2026-04-01|281|Japan,value_aud,629811000,631958000
+2026-12-03T11:42:05Z,fact_trade_country,2026-05-01|281|China (excludes SARs and Taiwan),value_aud,8495578000,8482194000
+2026-12-03T11:42:05Z,fact_trade_country,"2026-05-01|281|Korea, Republic of (South)",value_aud,561886000,563990000
+2026-12-03T11:42:05Z,fact_trade_country,2026-05-01|281|Vietnam,value_aud,158729000,158183000
+2026-12-03T11:42:05Z,fact_trade_country,2026-05-01|283|Japan,value_aud,35820000,36858000
+2026-12-03T11:42:05Z,fact_trade_country,2026-06-01|281|China (excludes SARs and Taiwan),value_aud,8473432000,8451440000
+2026-12-03T11:42:05Z,fact_trade_country,"2026-06-01|281|Korea, Republic of (South)",value_aud,565948000,563612000
+2026-12-03T11:42:05Z,fact_trade_country,2026-06-01|321|China (excludes SARs and Taiwan),value_aud,1530037000,1537262000
+2026-12-03T11:42:05Z,fact_trade_country,2026-06-01|321|Japan,value_aud,2165344000,2165282000
+2026-12-03T11:42:05Z,fact_trade_country,"2026-06-01|321|Korea, Republic of (South)",value_aud,698360000,699279000
+2026-12-03T11:42:05Z,fact_trade_country,2026-07-01|281|China (excludes SARs and Taiwan),value_aud,7150492000,7132438000
+2026-12-03T11:42:05Z,fact_trade_country,2026-07-01|281|Japan,value_aud,458098000,458097000
+2026-12-03T11:42:05Z,fact_trade_country,"2026-07-01|281|Korea, Republic of (South)",value_aud,415923000,417914000
+2026-12-03T11:42:05Z,fact_trade_country,2026-07-01|285|China (excludes SARs and Taiwan),value_aud,367248000,367695000
+2026-12-03T11:42:05Z,fact_trade_country,2026-07-01|321|China (excludes SARs and Taiwan),value_aud,1113792000,1112885000
+2026-12-03T11:42:05Z,fact_trade_country,2026-07-01|321|India,value_aud,605180000,605178000
+2026-12-03T11:42:05Z,fact_trade_country,2026-07-01|321|Indonesia,value_aud,93651000,93622000
+2026-12-03T11:42:05Z,fact_trade_country,2026-07-01|321|Japan,value_aud,1925919000,1943795000
+2026-12-03T11:42:05Z,fact_trade_country,2026-07-01|321|Netherlands,value_aud,179231000,182793000
+2026-12-03T11:42:05Z,fact_trade_country,2026-07-01|321|Taiwan,value_aud,392202000,391738000
+2026-12-03T11:42:05Z,fact_trade_country,2026-07-01|321|Vietnam,value_aud,316774000,322113000
+2026-12-03T11:42:05Z,fact_trade_country,2026-07-01|682|Indonesia,value_aud,44539000,44589000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|281|China (excludes SARs and Taiwan),value_aud,7206057000,7201667000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|281|Japan,value_aud,492439000,492437000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|281|Vietnam,value_aud,107569000,98780000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|285|China (excludes SARs and Taiwan),value_aud,294477000,297299000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|321|China (excludes SARs and Taiwan),value_aud,1358648000,1358155000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|321|India,value_aud,1060287000,1071567000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|321|Indonesia,value_aud,100128000,100122000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|321|Japan,value_aud,1905131000,1932238000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|321|Taiwan,value_aud,517495000,517494000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|682|Bangladesh,value_aud,2910000,2907000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|682|Indonesia,value_aud,35913000,36244000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|682|Malaysia,value_aud,50220000,50132000
+2026-12-03T11:42:05Z,fact_trade_country,2026-08-01|682|United States of America,value_aud,273045000,268463000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|281|China (excludes SARs and Taiwan),value_aud,7470016000,7423030000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|281|Indonesia,value_aud,79248000,79358000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|281|Japan,value_aud,506169000,507713000
+2026-12-03T11:42:05Z,fact_trade_country,"2026-09-01|281|Korea, Republic of (South)",value_aud,455183000,459961000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|281|Malaysia,value_aud,60595000,60304000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|281|Vietnam,value_aud,111040000,110491000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|283|Malaysia,value_aud,43619000,46947000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|285|China (excludes SARs and Taiwan),value_aud,375266000,376268000
+2026-12-03T11:42:05Z,fact_trade_country,"2026-09-01|285|Korea, Republic of (South)",value_aud,3359000,3350000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|Brazil,value_aud,90326000,94645000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|China (excludes SARs and Taiwan),value_aud,1720373000,1720133000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|Finland,value_aud,48835000,49287000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|France (includes Andorra and Monaco),value_aud,52113000,54436000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|Germany,value_aud,91817000,82090000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|India,value_aud,661258000,693380000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|Indonesia,value_aud,186597000,191588000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|Japan,value_aud,1651469000,1645992000
+2026-12-03T11:42:05Z,fact_trade_country,"2026-09-01|321|Korea, Republic of (South)",value_aud,707223000,614551000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|Malaysia,value_aud,119710000,119702000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|Netherlands,value_aud,186650000,192510000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|New Zealand,value_aud,4119000,4370000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|Spain,value_aud,19975000,23759000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|Taiwan,value_aud,314667000,329946000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|321|Vietnam,value_aud,187973000,207238000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|682|China (excludes SARs and Taiwan),value_aud,62120000,62220000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|682|Christmas Island,value_aud,50000,48000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|682|Indonesia,value_aud,35950000,36356000
+2026-12-03T11:42:05Z,fact_trade_country,"2026-09-01|682|Korea, Republic of (South)",value_aud,94383000,87207000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|682|New Zealand,value_aud,588000,583000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|682|United States of America,value_aud,377716000,380328000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|971|Hong Kong (SAR of China),value_aud,1723642000,1723405000
+2026-12-03T11:42:05Z,fact_trade_country,2026-09-01|971|United Arab Emirates,value_aud,40319000,40018000
+2026-12-03T11:42:05Z,fact_trade_state,2026-04-01|281|Western Australia,value_aud,9782249000,9741170000
+2026-12-03T11:42:05Z,fact_trade_state,2026-05-01|281|South Australia,value_aud,34400000,34485000
+2026-12-03T11:42:05Z,fact_trade_state,2026-05-01|281|Western Australia,value_aud,9902320000,9890410000
+2026-12-03T11:42:05Z,fact_trade_state,2026-05-01|283|South Australia,value_aud,223448000,224486000
+2026-12-03T11:42:05Z,fact_trade_state,2026-06-01|281|South Australia,value_aud,31335000,33127000
+2026-12-03T11:42:05Z,fact_trade_state,2026-06-01|281|Western Australia,value_aud,9882419000,9856299000
+2026-12-03T11:42:05Z,fact_trade_state,2026-06-01|321|New South Wales,value_aud,2775945000,2786360000
+2026-12-03T11:42:05Z,fact_trade_state,2026-06-01|321|Queensland,value_aud,4549620000,4547287000
+2026-12-03T11:42:05Z,fact_trade_state,2026-07-01|281|South Australia,value_aud,49153000,50161000
+2026-12-03T11:42:05Z,fact_trade_state,2026-07-01|281|Western Australia,value_aud,8221282000,8204210000
+2026-12-03T11:42:05Z,fact_trade_state,2026-07-01|285|New South Wales,value_aud,3805000,7639000
+2026-12-03T11:42:05Z,fact_trade_state,2026-07-01|285|Queensland,value_aud,324388000,321001000
+2026-12-03T11:42:05Z,fact_trade_state,2026-07-01|321|New South Wales,value_aud,2353404000,2369878000
+2026-12-03T11:42:05Z,fact_trade_state,2026-07-01|321|Queensland,value_aud,3653908000,3662809000
+2026-12-03T11:42:05Z,fact_trade_state,2026-07-01|682|Queensland,value_aud,28396000,28446000
+2026-12-03T11:42:05Z,fact_trade_state,2026-08-01|281|Western Australia,value_aud,8565027000,8551846000
+2026-12-03T11:42:05Z,fact_trade_state,2026-08-01|285|Queensland,value_aud,307291000,310113000
+2026-12-03T11:42:05Z,fact_trade_state,2026-08-01|321|New South Wales,value_aud,2320245000,2346851000
+2026-12-03T11:42:05Z,fact_trade_state,2026-08-01|321|Queensland,value_aud,4155204000,4166484000
+2026-12-03T11:42:05Z,fact_trade_state,2026-08-01|682|Queensland,value_aud,224916000,220576000
+2026-12-03T11:42:05Z,fact_trade_state,2026-09-01|281|Western Australia,value_aud,8839116000,8797722000
+2026-12-03T11:42:05Z,fact_trade_state,2026-09-01|283|South Australia,value_aud,148568000,151895000
+2026-12-03T11:42:05Z,fact_trade_state,2026-09-01|285|Queensland,value_aud,329297000,330299000
+2026-12-03T11:42:05Z,fact_trade_state,2026-09-01|321|New South Wales,value_aud,2027167000,2037485000
+2026-12-03T11:42:05Z,fact_trade_state,2026-09-01|321|Queensland,value_aud,4283380000,4245895000
+2026-12-03T11:42:05Z,fact_trade_state,2026-09-01|682|Queensland,value_aud,302451000,308418000
+2026-12-03T11:42:05Z,fact_trade_state,2026-09-01|682|Re-exports,value_aud,169000,165000
+2026-12-03T11:42:05Z,fact_trade_state,2026-09-01|682|South Australia,value_aud,317975000,307950000
+2026-12-03T11:42:05Z,fact_trade_state,2026-09-01|682|Victoria,value_aud,1375000,1370000
+2026-12-03T11:42:05Z,fact_trade_state,2026-09-01|971|New South Wales,value_aud,2991196000,2990894000
+2026-12-03T11:42:05Z,fact_trade_state,2026-09-01|971|Victoria,value_aud,12043000,11807000

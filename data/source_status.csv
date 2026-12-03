@@ -1,10 +1,10 @@
 source_id,last_attempt_utc,last_success_utc,status,latest_observation,rows_total,rows_added,rows_revised,message
-abs_capex,2026-12-02T11:31:51Z,2026-12-02T11:31:51Z,NO NEW DATA,2026-09-01,43,0,0,series chosen: I | Total | Quarterly | Mining | Actual Expenditure | | Current Price | Australia | DATAFLOW | ABS:CAPEX(1.0.0) | Private New Capital Expenditure and Expected Expenditure | Seasonally Adjusted | | A
-abs_trade,2026-12-02T11:31:51Z,2026-12-02T11:31:51Z,NO NEW DATA,2026-09-01,18026,0,0,
-aemo,2026-12-02T11:31:51Z,2026-12-02T11:31:51Z,UPDATED,2026-12-01,10805,5,0,
-disr_projects,2026-12-02T11:31:51Z,,FAILED,,0,0,0,"RuntimeError: download failed after 3 tries: https://www.industry.gov.au/sites/default/files/2025-12/resources-and-energy-major-projects-2025-data.xlsx (HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=600))"
-disr_req,2026-12-02T11:31:51Z,,FAILED,2026-06-30,497,0,0,"RuntimeError: download failed after 3 tries: https://www.industry.gov.au/publications/resources-and-energy-quarterly-december-2026 (HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=120))"
-ga_mines,2026-12-02T11:31:51Z,2026-12-02T11:31:51Z,NO NEW DATA,2026-12-02,347,0,0,347 mines; 0 changes
-rba,2026-12-02T11:31:51Z,2026-12-02T11:31:51Z,UPDATED,2026-12-02,2638,1,0,
-usgs,2026-12-02T11:31:51Z,,FAILED,,0,0,0,"RuntimeError: no usable CSV in the data release. MCS2026_Commodities_Data.csv: no PROD_/RESERVES_ columns, columns: ['MCS CHAPTER', 'SECTION', 'COMMODITY', 'COUNTRY', 'STATISTICS', 'STATISTICS_DETAIL', 'UNIT', 'YEAR', 'VALUE', 'NOTES', 'IS CRITICAL MINERAL 2025', 'OTHER NOTES']"
-worldbank,2026-12-02T11:31:51Z,2026-12-02T11:31:51Z,NO NEW DATA,2026-10-01,1212,0,0,
+abs_capex,2026-12-03T11:42:05Z,2026-12-03T11:42:05Z,NO NEW DATA,2026-09-01,43,0,0,series chosen: I | Total | Quarterly | Mining | Actual Expenditure | | Current Price | Australia | DATAFLOW | ABS:CAPEX(1.0.0) | Private New Capital Expenditure and Expected Expenditure | Seasonally Adjusted | | A
+abs_trade,2026-12-03T11:42:05Z,2026-12-03T11:42:05Z,UPDATED,2026-10-01,18187,161,99,
+aemo,2026-12-03T11:42:05Z,2026-12-03T11:42:05Z,UPDATED,2026-12-02,10810,5,0,
+disr_projects,2026-12-03T11:42:05Z,,FAILED,,0,0,0,"RuntimeError: download failed after 3 tries: https://www.industry.gov.au/sites/default/files/2025-12/resources-and-energy-major-projects-2025-data.xlsx (HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=600))"
+disr_req,2026-12-03T11:42:05Z,,FAILED,2026-06-30,497,0,0,"RuntimeError: download failed after 3 tries: https://www.industry.gov.au/publications/resources-and-energy-quarterly-december-2026 (HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=120))"
+ga_mines,2026-12-03T11:42:05Z,2026-12-03T11:42:05Z,NO NEW DATA,2026-12-03,347,0,0,347 mines; 0 changes
+rba,2026-12-03T11:42:05Z,2026-12-03T11:42:05Z,UPDATED,2026-12-03,2640,2,53,
+usgs,2026-12-03T11:42:05Z,,FAILED,,0,0,0,"RuntimeError: no usable CSV in the data release. MCS2026_Commodities_Data.csv: no PROD_/RESERVES_ columns, columns: ['MCS CHAPTER', 'SECTION', 'COMMODITY', 'COUNTRY', 'STATISTICS', 'STATISTICS_DETAIL', 'UNIT', 'YEAR', 'VALUE', 'NOTES', 'IS CRITICAL MINERAL 2025', 'OTHER NOTES']"
+worldbank,2026-12-03T11:42:05Z,2026-12-03T11:42:05Z,UPDATED,2026-11-01,1218,6,0,
