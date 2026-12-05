@@ -44,3 +44,12 @@ run_utc,source_id,status,rows_added,rows_revised,message
 2026-12-04T10:24:33Z,rba,UPDATED,2,0,
 2026-12-04T10:24:33Z,usgs,FAILED,0,0,"RuntimeError: no usable CSV in the data release. MCS2026_Commodities_Data.csv: no PROD_/RESERVES_ columns, columns: ['MCS CHAPTER', 'SECTION', 'COMMODITY', 'COUNTRY', 'STATISTICS', 'STATISTICS_DETAIL', 'UNIT', 'YEAR', 'VALUE', 'NOTES', 'IS CRITICAL MINERAL 2025', 'OTHER NOTES']"
 2026-12-04T10:24:33Z,worldbank,NO NEW DATA,0,0,
+2026-12-05T10:13:27Z,abs_capex,NO NEW DATA,0,0,series chosen: I | Total | Quarterly | Mining | Actual Expenditure | | Current Price | Australia | DATAFLOW | ABS:CAPEX(1.0.0) | Private New Capital Expenditure and Expected Expenditure | Seasonally Adjusted | | A
+2026-12-05T10:13:27Z,abs_trade,NO NEW DATA,0,0,
+2026-12-05T10:13:27Z,aemo,UPDATED,5,0,
+2026-12-05T10:13:27Z,disr_projects,FAILED,0,0,"RuntimeError: download failed after 3 tries: https://www.industry.gov.au/sites/default/files/2025-12/resources-and-energy-major-projects-2025-data.xlsx (HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=600))"
+2026-12-05T10:13:27Z,disr_req,FAILED,0,0,"RuntimeError: download failed after 3 tries: https://www.industry.gov.au/publications/resources-and-energy-quarterly-december-2026 (HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=120))"
+2026-12-05T10:13:27Z,ga_mines,NO NEW DATA,0,0,347 mines; 0 changes
+2026-12-05T10:13:27Z,rba,NO NEW DATA,0,0,
+2026-12-05T10:13:27Z,usgs,FAILED,0,0,"RuntimeError: no usable CSV in the data release. MCS2026_Commodities_Data.csv: no PROD_/RESERVES_ columns, columns: ['MCS CHAPTER', 'SECTION', 'COMMODITY', 'COUNTRY', 'STATISTICS', 'STATISTICS_DETAIL', 'UNIT', 'YEAR', 'VALUE', 'NOTES', 'IS CRITICAL MINERAL 2025', 'OTHER NOTES']"
+2026-12-05T10:13:27Z,worldbank,NO NEW DATA,0,0,
