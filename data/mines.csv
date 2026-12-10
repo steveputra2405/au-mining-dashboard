@@ -1,348 +1,348 @@
 mine_id,name,state,latitude,longitude,status,commodity_group,mine_key,first_seen,last_seen,in_latest
-abra-wa-base-metals-cu-zn-pb-mo-ag-au,Abra,WA,-24.643101,118.587279,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-achilles-wa-precious-metals-au-ag,Achilles,WA,-31.3009,119.3908,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-admiral-wa-precious-metals-au-ag,Admiral,WA,-29.2001,121.367,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-agate-creek-qld-precious-metals-au-ag,Agate Creek,QLD,-18.9942,143.5486,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-agnew-wa-precious-metals-au-ag,Agnew,WA,-28.00071,120.5081,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-agricola-sa-magnesium,Agricola,SA,-36.1867,139.6796,Operating mine,Magnesium,other,2026-11-30,2026-12-09,1
-airly-nsw-coal,Airly,NSW,-33.112,150.0144,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-amrun-qld-bauxite,Amrun,QLD,-12.9472,141.6805667,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-09,1
-andoom-qld-bauxite,Andoom,QLD,-12.538352,141.832296,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-09,1
-andy-well-wa-precious-metals-au-ag,Andy Well,WA,-26.2278,118.6766,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-anthill-qld-base-metals-cu-zn-pb-mo-ag-au,Anthill,QLD,-20.2505,139.1151,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-appin-nsw-coal,Appin,NSW,-34.2113,150.7932,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-aquila-capcoal-qld-coal,Aquila-Capcoal,QLD,-22.9285,148.5555458,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-ardlethan-nsw-tin-tungsten,Ardlethan,NSW,-34.3314,146.8515,Operating mine,"Tin, Tungsten",other,2026-11-30,2026-12-09,1
-ardmore-qld-fertiliser-elements-p-k,Ardmore,QLD,-21.6916,139.28646,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-09,1
-ashton-nsw-coal,Ashton,NSW,-32.4667,151.079,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-atlas-campaspe-nsw-heavy-mineral-sands-ti-zr,Atlas-Campaspe,NSW,-33.9022,143.3728,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-atlas-wa-heavy-mineral-sands-ti-zr,Atlas,WA,-30.538165,115.248896,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-avoca-tank-nsw-base-metals-cu-zn-pb-mo-ag-au,Avoca Tank,NSW,-31.2219,146.8468,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-baby-hope-wa-iron-ore,Baby Hope,WA,-23.0165922,119.0589169,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-ballarat-vic-precious-metals-au-ag,Ballarat,VIC,-37.5897,143.8597,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-baralaba-north-qld-coal,Baralaba North,QLD,-24.164856,149.803238,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-bauxite-hills-qld-bauxite,Bauxite Hills,QLD,-11.7984,142.0968306,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-09,1
-beebyn-w11-wa-iron-ore,Beebyn-W11,WA,-26.8585,117.8717,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-bellevue-wa-precious-metals-au-ag,Bellevue,WA,-27.638941,120.557701,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-ben-hur-wa-precious-metals-au-ag,Ben Hur,WA,-28.1647,122.3673,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-bengalla-nsw-coal,Bengalla,NSW,-32.2716,150.8234,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-beta-hunt-wa-precious-metals-au-ag,Beta Hunt,WA,-31.24026,121.693915,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-big-bell-wa-precious-metals-au-ag,Big Bell,WA,-27.3209,117.6542,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-blackjack-qld-precious-metals-au-ag,Blackjack,QLD,-20.147037,146.22125,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-blackwater-qld-coal,Blackwater,QLD,-23.685585,148.807361,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-blackwater-tas-high-purity-elements-al-si,Blackwater,TAS,-41.1101,144.9469,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-09,1
-blair-athol-qld-coal,Blair Athol,QLD,-22.6905,147.527,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-bloomfield-nsw-coal,Bloomfield,NSW,-32.8073,151.5614,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-bluebird-south-junction-wa-precious-metals-au-ag,Bluebird-South Junction,WA,-26.7162,118.4251,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-boddington-wa-base-metals-cu-zn-pb-mo-ag-au,Boddington,WA,-32.7509,116.3581,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-boggabri-nsw-coal,Boggabri,NSW,-30.6001,150.162,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-boorara-wa-precious-metals-au-ag,Boorara,WA,-30.8057,121.6402,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-boundary-hill-qld-coal,Boundary Hill,QLD,-24.1994,150.4941,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-broadlea-qld-coal,Broadlea,QLD,-21.9,148.1643553,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-broadmedow-qld-coal,Broadmedow,QLD,-21.8214,148.1583692,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-brockman-2-wa-iron-ore,Brockman 2,WA,-22.4411,117.369301,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-brockman-4-wa-iron-ore,Brockman 4,WA,-22.598301,117.220398,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-broken-hill-nsw-base-metals-zn-pb-cu-ag,Broken Hill,NSW,-31.9863,141.4458,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-bronzewing-wa-precious-metals-au-ag,Bronzewing,WA,-27.419227,120.939005,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-bulga-nsw-coal,Bulga,NSW,-32.68684,151.109984,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-burton-complex-qld-coal,Burton Complex,QLD,-21.5886,148.1726,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-buzzard-sa-iron-ore,Buzzard,SA,-29.995743,135.152727,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-byerwen-qld-coal,Byerwen,QLD,-21.35,147.81,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-cadia-east-nsw-base-metals-cu-zn-pb-mo-ag-au,Cadia East,NSW,-33.465,149.0123,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-callide-qld-coal,Callide,QLD,-24.310921,150.622173,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-cameby-downs-qld-coal,Cameby Downs,QLD,-26.6248,150.3570924,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-cannington-qld-base-metals-zn-pb-cu-ag,Cannington,QLD,-21.8658,140.9199,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-cape-flattery-qld-high-purity-elements-al-si,Cape Flattery,QLD,-14.985,145.2722,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-09,1
-carborough-downs-qld-coal,Carborough Downs,QLD,-21.9502,148.2094,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-carina-wa-iron-ore,Carina,WA,-30.45635,119.998703,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-carmichael-qld-coal,Carmichael,QLD,-22.0369,146.3694763,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-carosue-dam-wa-precious-metals-au-ag,Carosue Dam,WA,-30.1594,122.359741,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-carrapateena-sa-base-metals-cu-zn-pb-mo-ag-au,Carrapateena,SA,-31.2484,137.487,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-castle-hill-wa-precious-metals-au-ag,Castle Hill,WA,-30.638232,121.033696,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-cataby-wa-heavy-mineral-sands-ti-zr,Cataby,WA,-30.7351,115.5387,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-catford-s-cut-sa-fertiliser-elements-p-k,Catford's Cut,SA,-32.9588,138.56246,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-09,1
-caval-ridge-qld-coal,Caval Ridge,QLD,-22.221466,148.17199,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-centurion-qld-coal,Centurion,QLD,-21.64755,147.976615,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-century-qld-base-metals-zn-pb-cu-ag,Century,QLD,-18.7253,138.6018278,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-chain-valley-nsw-coal,Chain Valley,NSW,-33.163056,151.550004,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-channar-wa-iron-ore,Channar,WA,-23.29938,117.788592,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-christmas-creek-wa-iron-ore,Christmas Creek,WA,-22.376169,119.758987,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-christmas-island-iot-fertiliser-elements-p-k,Christmas Island,IOT,-10.492,105.65,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-09,1
-clarence-nsw-coal,Clarence,NSW,-33.4637,150.2467,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-clermont-qld-coal,Clermont,QLD,-22.7257,147.6383411,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-cloudbreak-wa-iron-ore,Cloudbreak,WA,-22.3338,119.387644,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-cobar-nsw-base-metals-cu-zn-pb-mo-ag-au,Cobar,NSW,-31.40802,145.798597,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-collie-ewington-wa-coal,Collie-Ewington,WA,-33.3624,116.25,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-collinsville-qld-coal,Collinsville,QLD,-20.5394,147.7848765,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-commodore-qld-coal,Commodore,QLD,-27.930269,151.279051,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-cooljarloo-wa-heavy-mineral-sands-ti-zr,Cooljarloo,WA,-30.593306,115.360681,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-coppabella-qld-coal,Coppabella,QLD,-21.844554,148.427187,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-corinna-tas-high-purity-elements-al-si,Corinna,TAS,-41.6224,145.112,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-09,1
-cornwall-tas-coal,Cornwall,TAS,-41.55,148.133333,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-costerfield-vic-precious-metals-au-ag,Costerfield,VIC,-36.887,144.7915,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-cowal-nsw-precious-metals-au-ag,Cowal,NSW,-33.6369,147.4067,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-cracow-qld-precious-metals-au-ag,Cracow,QLD,-25.28928,150.2703,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-cue-wa-precious-metals-au-ag,Cue,WA,-27.6973,117.8318,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-cullenswood-tas-coal,Cullenswood,TAS,-41.6145,148.1342,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-curragh-qld-coal,Curragh,QLD,-23.466218,148.854144,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-daisy-complex-wa-precious-metals-au-ag,Daisy Complex,WA,-31.0133,121.9224,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-darlot-wa-precious-metals-au-ag,Darlot,WA,-27.8875,121.2689,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-daunia-qld-coal,Daunia,QLD,-22.043993,148.288546,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-dawson-qld-coal,Dawson,QLD,-24.616826,150.059238,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-deflector-wa-base-metals-cu-zn-pb-mo-ag-au,Deflector,WA,-28.6691,116.3796,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-dendrobium-nsw-coal,Dendrobium,NSW,-34.4321,150.8091,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-devon-wa-precious-metals-au-ag,Devon,WA,-29.2847,122.4482,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-dhupuma-nt-bauxite,Dhupuma,NT,-12.38,136.82,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-09,1
-dolphin-tas-tin-tungsten,Dolphin,TAS,-40.05334,144.05868,Operating mine,"Tin, Tungsten",other,2026-11-30,2026-12-09,1
-drake-qld-coal,Drake,QLD,-20.708,147.816,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-dugald-river-qld-base-metals-zn-pb-cu-ag,Dugald River,QLD,-20.2545,140.1558,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-east-weipa-qld-bauxite,East Weipa,QLD,-12.6637,141.8732,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-09,1
-eastern-range-wa-iron-ore,Eastern Range,WA,-23.253071,117.682198,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-edjudina-wa-precious-metals-au-ag,Edjudina,WA,-29.764968,122.476896,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-eliwana-wa-iron-ore,Eliwana,WA,-22.4937,116.830554,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-eloise-qld-base-metals-zn-pb-cu-ag,Eloise,QLD,-20.9533,140.9805694,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-endeavor-nsw-base-metals-zn-pb-cu-ag,Endeavor,NSW,-31.162921,145.653796,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-ensham-qld-coal,Ensham,QLD,-23.454464,148.497455,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-enterprise-wa-precious-metals-au-ag,Enterprise,WA,-30.3719,121.089,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-ernest-henry-qld-base-metals-cu-zn-pb-mo-ag-au,Ernest Henry,QLD,-20.439829,140.70281,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-federation-nsw-base-metals-cu-zn-pb-mo-ag-au,Federation,NSW,-32.2018,146.303,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-fender-wa-precious-metals-au-ag,Fender,WA,-27.3442,117.63454,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-fingals-wa-precious-metals-au-ag,Fingals,WA,-30.9684,121.8956,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-firetail-wa-iron-ore,Firetail,WA,-22.1177,117.925752,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-fish-wa-precious-metals-au-ag,Fish,WA,-29.0995,123.117,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-fosterville-vic-precious-metals-au-ag,Fosterville,VIC,-36.7163,144.5036,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-four-mile-sa-uranium,Four Mile,SA,-30.1516,139.4956072,Operating mine,Uranium,other,2026-11-30,2026-12-09,1
-foxleigh-qld-coal,Foxleigh,QLD,-22.947467,148.759,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-garden-well-wa-precious-metals-au-ag,Garden Well,WA,-27.9064,122.356,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-geko-wa-precious-metals-au-ag,Geko,WA,-30.8641,120.9,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-george-fisher-qld-base-metals-zn-pb-cu-ag,George Fisher,QLD,-20.5711,139.472,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-glendell-nsw-coal,Glendell,NSW,-32.451192,151.077551,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-gloster-wa-precious-metals-au-ag,Gloster,WA,-27.5645,122.0749,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-golden-cities-wa-precious-metals-au-ag,Golden Cities,WA,-30.407235,121.396748,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-golden-grove-wa-base-metals-cu-zn-pb-mo-ag-au,Golden Grove,WA,-28.7446,116.945103,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-goonyella-qld-coal,Goonyella,QLD,-21.792321,147.962045,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-gove-nt-bauxite,Gove,NT,-12.261117,136.837017,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-09,1
-granny-smith-wa-precious-metals-au-ag,Granny Smith,WA,-28.8112,122.4149,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-great-cobar-nsw-base-metals-cu-zn-pb-mo-ag-au,Great Cobar,NSW,-31.5001031,145.8422023,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-great-fingall-wa-precious-metals-au-ag,Great Fingall,WA,-27.4606,117.8582,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-greenbushes-wa-battery-alloy-metals-li-ta,Greenbushes,WA,-33.855846,116.06683,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-09,1
-gregory-crinum-qld-coal,Gregory Crinum,QLD,-23.172246,148.356348,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-groote-eylandt-nt-manganese,Groote Eylandt,NT,-13.992158,136.445547,Operating mine,Manganese,other,2026-11-30,2026-12-09,1
-gruyere-wa-precious-metals-au-ag,Gruyere,WA,-27.98443,123.845213,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-gudai-darri-wa-iron-ore,Gudai-Darri,WA,-22.5338,119.038123,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-gwalia-wa-precious-metals-au-ag,Gwalia,WA,-28.9185,121.334,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-hail-creek-qld-coal,Hail Creek,QLD,-21.505383,148.406805,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-hamlet-north-wa-precious-metals-au-ag,Hamlet North,WA,-31.4001,121.8122,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-hawkes-creek-tas-high-purity-elements-al-si,Hawkes Creek,TAS,-41.096,144.8844,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-09,1
-hbj-wa-precious-metals-au-ag,HBJ,WA,-31.0276,121.6031,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-henty-tas-precious-metals-au-ag,Henty,TAS,-41.8664,145.5574,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-honeymoon-sa-uranium,Honeymoon,SA,-31.74095,140.662365,Operating mine,Uranium,other,2026-11-30,2026-12-09,1
-hope-downs-1-wa-iron-ore,Hope Downs 1,WA,-22.94691,119.122931,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-hope-downs-4-wa-iron-ore,Hope Downs 4,WA,-23.1459,119.5788,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-hub-wa-precious-metals-au-ag,Hub,WA,-28.4628687,121.563415,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-hunter-valley-operations-nsw-coal,Hunter Valley Operations,NSW,-32.526,150.9988,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-huntly-wa-bauxite,Huntly,WA,-32.555795,116.166496,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-09,1
-invincible-nsw-coal,Invincible,NSW,-33.326854,150.030003,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-iron-baron-sa-iron-ore,Iron Baron,SA,-32.998,137.156,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-iron-bridge-wa-iron-ore,Iron Bridge,WA,-21.25194,119.05583,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-iron-knob-sa-iron-ore,Iron Knob,SA,-32.7345743,137.1434666,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-iron-ridge-wa-iron-ore,Iron Ridge,WA,-26.9455,117.6818,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-iron-valley-wa-iron-ore,Iron Valley,WA,-22.7201,119.3171,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-ironbark-no-1-qld-coal,Ironbark No 1,QLD,-21.7367,148.1599172,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-isaac-plains-complex-qld-coal,Isaac Plains Complex,QLD,-21.9565,148.1088,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-jacinth-ambrosia-sa-heavy-mineral-sands-ti-zr,Jacinth-Ambrosia,SA,-30.9035,132.216,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-janet-ivy-wa-precious-metals-au-ag,Janet Ivy,WA,-30.7745,121.3834,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-jax-qld-coal,Jax,QLD,-20.7048,147.8669934,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-jellinbah-east-qld-coal,Jellinbah East,QLD,-23.406874,148.950644,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-jimblebar-wa-iron-ore,Jimblebar,WA,-23.379259,120.139061,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-jundee-wa-precious-metals-au-ag,Jundee,WA,-26.3725,120.6041,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-jupiter-wa-precious-metals-au-ag,Jupiter,WA,-28.8072,122.2192,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-jwd-wa-iron-ore,JWD,WA,-26.791821,119.954639,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-kalgoorlie-super-pit-wa-precious-metals-au-ag,Kalgoorlie (Super Pit),WA,-30.7781,121.505,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-kanmantoo-sa-base-metals-cu-zn-pb-mo-ag-au,Kanmantoo,SA,-35.0919,139.0054,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-kanowna-belle-wa-precious-metals-au-ag,Kanowna Belle,WA,-30.6101,121.5761,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-kara-tas-iron-ore,Kara,TAS,-41.309996,145.772011,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-karara-wa-iron-ore,Karara,WA,-29.187544,116.774427,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-karlawinda-wa-precious-metals-au-ag,Karlawinda,WA,-23.7646,120.0997,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-kathleen-valley-wa-battery-alloy-metals-li-ta,Kathleen Valley,WA,-27.4694,120.5581,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-09,1
-kestrel-qld-coal,Kestrel,QLD,-23.241972,148.370306,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-keysbrook-wa-heavy-mineral-sands-ti-zr,Keysbrook,WA,-32.46423,115.938797,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-king-of-creation-wa-precious-metals-au-ag,King of Creation,WA,-28.1541896,122.3949877,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-king-of-the-hills-wa-precious-metals-au-ag,King of the Hills,WA,-28.6715,121.163,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-kings-valley-wa-iron-ore,Kings Valley,WA,-22.1595,117.869826,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-kogan-creek-qld-coal,Kogan Creek,QLD,-26.939,150.7906406,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-koolan-island-wa-iron-ore,Koolan Island,WA,-16.127535,123.740184,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-koolyanobbing-wa-iron-ore,Koolyanobbing,WA,-30.8336,119.538,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-kundana-wa-precious-metals-au-ag,Kundana,WA,-30.711143,121.231141,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-kunwarara-qld-magnesium,Kunwarara,QLD,-22.8814,150.1869,Operating mine,Magnesium,other,2026-11-30,2026-12-09,1
-lady-loretta-qld-base-metals-zn-pb-cu-ag,Lady Loretta,QLD,-19.768589,139.070193,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-lake-cowan-wa-precious-metals-au-ag,Lake Cowan,WA,-31.6683,121.8973,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-lake-vermont-qld-coal,Lake Vermont,QLD,-22.4457,148.4289845,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-loy-yang-vic-coal,Loy Yang,VIC,-38.2347,146.564,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-lucky-bay-wa-heavy-mineral-sands-ti-zr,Lucky Bay,WA,-28.02938,114.183055,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-macpherson-s-reward-wa-precious-metals-au-ag,MacPherson's Reward,WA,-30.996009,121.198518,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-maddingley-vic-coal,Maddingley,VIC,-37.704289,144.440161,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-majestic-wa-precious-metals-au-ag,Majestic,WA,-30.896376,121.939017,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-mandalong-nsw-coal,Mandalong,NSW,-33.1177,151.4622,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-mangoola-nsw-coal,Mangoola,NSW,-32.296844,150.669987,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-maralla-road-wa-high-purity-elements-al-si,Maralla Road,WA,-31.7388,115.9704,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-09,1
-marandoo-wa-iron-ore,Marandoo,WA,-22.638099,118.138562,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-marvel-loch-jaccoletti-wa-precious-metals-au-ag,Marvel Loch-Jaccoletti,WA,-31.464569,119.492599,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-maules-creek-nsw-coal,Maules Creek,NSW,-30.5643,150.1319,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-maxwell-nsw-coal,Maxwell,NSW,-32.3414,150.9274,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-mcarthur-river-nt-base-metals-zn-pb-cu-ag,McArthur River,NT,-16.436,136.0985,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-meandu-qld-coal,Meandu,QLD,-26.813543,151.911523,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-metropolitan-nsw-coal,Metropolitan,NSW,-34.1877,150.9924,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-middlemount-qld-coal,Middlemount,QLD,-22.8449,148.650226,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-mindarie-sa-heavy-mineral-sands-ti-zr,Mindarie,SA,-34.7984,140.2225,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-mindijup-wa-high-purity-elements-al-si,Mindijup,WA,-34.7689,118.0768,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-09,1
-mineral-hill-nsw-base-metals-cu-zn-pb-mo-ag-au,Mineral Hill,NSW,-32.5755,146.9871,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-mining-area-c-wa-iron-ore,Mining Area C,WA,-22.92817,118.96431,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-miralga-creek-wa-iron-ore,Miralga Creek,WA,-20.9725,119.4314,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-moolarben-nsw-coal,Moolarben,NSW,-32.3051,149.791,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-moora-wa-high-purity-elements-al-si,Moora,WA,-30.515323,116.03445,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-09,1
-moorvale-qld-coal,Moorvale,QLD,-21.9735,148.3678048,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-moranbah-north-qld-coal,Moranbah North,QLD,-21.871331,147.956742,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-mount-arthur-nsw-coal,Mount Arthur,NSW,-32.3432,150.8599,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-mount-carbine-qld-tin-tungsten,Mount Carbine,QLD,-16.5213,145.1319,Operating mine,"Tin, Tungsten",other,2026-11-30,2026-12-09,1
-mount-holland-wa-battery-alloy-metals-li-ta,Mount Holland,WA,-32.087573,119.74847,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-09,1
-mount-ida-wa-precious-metals-au-ag,Mount Ida,WA,-29.1881,120.4591,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-mount-isa-qld-base-metals-zn-pb-cu-ag,Mount Isa,QLD,-20.7247,139.4780222,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-mount-magnet-wa-precious-metals-au-ag,Mount Magnet,WA,-28.0602,117.7834,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-mount-marion-wa-battery-alloy-metals-li-ta,Mount Marion,WA,-31.0738,121.4611,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-09,1
-mount-owen-nsw-coal,Mount Owen,NSW,-32.38684,151.099981,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-mount-pleasant-nsw-coal,Mount Pleasant,NSW,-32.2465,150.8509,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-mount-rawdon-qld-precious-metals-au-ag,Mount Rawdon,QLD,-25.2713,151.7641,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-mount-thorley-nsw-coal,Mount Thorley,NSW,-32.6463,151.0619,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-mount-tom-price-wa-iron-ore,Mount Tom Price,WA,-22.76352,117.771357,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-mount-webber-wa-iron-ore,Mount Webber,WA,-21.537,119.289,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-mount-weld-wa-rare-earth-elements,Mount Weld,WA,-28.859949,122.547523,Operating mine,Rare earth elements,other,2026-11-30,2026-12-09,1
-mourilyan-qld-high-purity-elements-al-si,Mourilyan,QLD,-17.727639,146.077237,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-09,1
-munda-wa-precious-metals-au-ag,Munda,WA,-31.5029,121.5309,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-murrawombie-nsw-base-metals-cu-zn-pb-mo-ag-au,Murrawombie,NSW,-31.2586,146.8719,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-murrin-murrin-wa-battery-alloy-metals-ni-co-cu-pge-sc,Murrin Murrin,WA,-28.7668,121.893,Operating mine,"Battery/alloy metals - Ni (Co, Cu, PGE, Sc)",other,2026-11-30,2026-12-09,1
-myhree-boundary-wa-precious-metals-au-ag,Myhree-Boundary,WA,-30.729,121.7753,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-myrtle-springs-sa-magnesium,Myrtle Springs,SA,-30.4168,138.2258,Operating mine,Magnesium,other,2026-11-30,2026-12-09,1
-myuna-nsw-coal,Myuna,NSW,-33.0635,151.5674,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-nammuldi-wa-iron-ore,Nammuldi,WA,-22.4211,117.413002,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-naracoopa-tas-heavy-mineral-sands-ti-zr-ree,Naracoopa,TAS,-39.907344,144.105895,Operating mine,"Heavy mineral sands - Ti, Zr, REE",other,2026-11-30,2026-12-09,1
-narrabri-nsw-coal,Narrabri,NSW,-30.5169,149.8949,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-new-acland-qld-coal,New Acland,QLD,-27.274,151.700932,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-newman-east-wa-iron-ore,Newman East,WA,-23.3283,119.787,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-newman-west-wa-iron-ore,Newman West,WA,-23.355737,119.677787,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-nobles-nob-nt-precious-metals-au-ag,Nobles Nob,NT,-19.711476,134.290138,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-northparkes-nsw-base-metals-cu-zn-pb-mo-ag-au,Northparkes,NSW,-32.9135,148.0498,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-nova-bollinger-wa-battery-alloy-metals-ni-co-cu-pge-sc,Nova-Bollinger,WA,-31.819886,123.192413,Operating mine,"Battery/alloy metals - Ni (Co, Cu, PGE, Sc)",other,2026-11-30,2026-12-09,1
-oaky-creek-qld-coal,Oaky Creek,QLD,-23.0686,148.4884472,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-ok-wa-precious-metals-au-ag,OK,WA,-32.2186,121.7849,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-olive-downs-qld-coal,Olive Downs,QLD,-22.2091,148.369,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-olympic-dam-sa-base-metals-cu-au-u-ag,Olympic Dam,SA,-30.437444,136.889293,Operating mine,"Base metals - Cu, Au, U, Ag",other,2026-11-30,2026-12-09,1
-onslow-wa-iron-ore,Onslow,WA,-22.0759995,116.2218082,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-orion-downs-qld-coal,Orion Downs,QLD,-24.4251,148.3608482,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-otto-bore-wa-precious-metals-au-ag,Otto Bore,WA,-28.111005,121.015082,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-pajingo-qld-precious-metals-au-ag,Pajingo,QLD,-20.548,146.4634,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-pakastani-vintage-corp-wa-precious-metals-au-ag,Pakastani-Vintage Corp,WA,-31.55298,119.571999,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-paraburdoo-wa-iron-ore,Paraburdoo,WA,-23.2292,117.579,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-paradigm-wa-precious-metals-au-ag,Paradigm,WA,-30.4749,120.9383,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-paradise-south-qld-fertiliser-elements-p-k,Paradise South,QLD,-19.757052,139.112015,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-09,1
-parker-range-wa-iron-ore,Parker Range,WA,-31.6261,119.551693,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-paulsens-wa-precious-metals-au-ag,Paulsens,WA,-22.5794,116.2426,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-peak-downs-qld-coal,Peak Downs,QLD,-22.219914,148.173066,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-peak-mines-nsw-base-metals-cu-zn-pb-mo-ag-au,Peak Mines,NSW,-31.553942,145.869127,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-peculiar-knob-sa-iron-ore,Peculiar Knob,SA,-29.586813,135.382648,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-penny-wa-precious-metals-au-ag,Penny,WA,-28.852443,118.80643,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-philips-find-wa-precious-metals-au-ag,Philips Find,WA,-30.6129,120.966,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-phosphate-hill-qld-fertiliser-elements-p-k,Phosphate Hill,QLD,-21.874555,139.968205,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-09,1
-pilgangoora-wa-battery-alloy-metals-li-ta,Pilgangoora,WA,-21.0723,118.8953,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-09,1
-plutonic-wa-precious-metals-au-ag,Plutonic,WA,-25.3171,119.4437,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-poitrel-qld-coal,Poitrel,QLD,-22.041216,148.234381,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-porphyry-wa-precious-metals-au-ag,Porphyry,WA,-29.7809,122.285,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-premier-wa-coal,Premier,WA,-33.4052,116.308515,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-princess-royal-wa-precious-metals-au-ag,Princess Royal,WA,-32.1326,121.8087,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-prominent-hill-sa-base-metals-cu-zn-pb-mo-ag-au,Prominent Hill,SA,-29.72004,135.5749,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-queens-valley-wa-iron-ore,Queens Valley,WA,-22.128667,117.769485,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-ramone-wa-precious-metals-au-ag,Ramone,WA,-26.559088,120.846986,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-rasp-mine-nsw-base-metals-zn-pb-cu-ag,Rasp Mine,NSW,-31.9661,141.4562,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-ravenswood-qld-precious-metals-au-ag,Ravenswood,QLD,-20.1051,146.887475,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-ravensworth-east-nsw-coal,Ravensworth East,NSW,-32.4136,151.1153,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-ravensworth-nsw-coal,Ravensworth,NSW,-32.44,150.997,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-renison-bell-tas-tin-tungsten,Renison Bell,TAS,-41.7955,145.4415,Operating mine,"Tin, Tungsten",other,2026-11-30,2026-12-09,1
-rhp-wa-precious-metals-au-ag,RHP,WA,-30.7436,121.2602,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-ridges-wa-iron-ore,Ridges,WA,-16.6242,128.259361,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-riverina-wa-precious-metals-au-ag,Riverina,WA,-29.7445,120.5645,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-rix-s-creek-north-nsw-coal,Rix's Creek North,NSW,-32.468839,151.134981,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-rix-s-creek-nsw-coal,Rix's Creek,NSW,-32.52684,151.129982,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-robe-river-mesa-a-wa-iron-ore,Robe River-Mesa A,WA,-21.66316,115.830597,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-robe-river-mesa-j-wa-iron-ore,Robe River-Mesa J,WA,-21.747484,116.242201,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-rolleston-qld-coal,Rolleston,QLD,-24.4896,148.4149435,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-roper-bar-nt-iron-ore,Roper Bar,NT,-15.1487,135.0907087,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-roper-river-nt-heavy-mineral-sands-ti-zr,Roper River,NT,-14.93715489,134.035746,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-rosebery-tas-base-metals-zn-pb-cu-ag,Rosebery,TAS,-41.7723,145.5431,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-rosemont-wa-precious-metals-au-ag,Rosemont,WA,-27.8397,122.2753,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-rothsay-wa-precious-metals-au-ag,Rothsay,WA,-29.2821,116.8659,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-roy-hill-wa-iron-ore,Roy Hill,WA,-22.562194,120.057771,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-russell-vale-nsw-coal,Russell Vale,NSW,-34.3595,150.8894,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-sand-king-wa-precious-metals-au-ag,Sand King,WA,-30.2111,120.9624,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-sanjiv-ridge-wa-iron-ore,Sanjiv Ridge,WA,-21.473998,119.664944,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-santa-complex-wa-precious-metals-au-ag,Santa Complex,WA,-31.0406,122.209736,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-saraji-qld-coal,Saraji,QLD,-22.369379,148.291051,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-savage-river-tas-iron-ore,Savage River,TAS,-41.487982,145.204429,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-scotia-wa-precious-metals-au-ag,Scotia,WA,-32.4679,121.7923,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-second-fortune-wa-precious-metals-au-ag,Second Fortune,WA,-29.3761,122.4358,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-shine-wa-iron-ore,Shine,WA,-28.8484,116.9358,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-silvergrass-wa-iron-ore,Silvergrass,WA,-22.3178,117.3035,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-sino-iron-wa-iron-ore,Sino Iron,WA,-21.079589,116.147352,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-sonoma-qld-coal,Sonoma,QLD,-20.62,147.86,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-south-flank-wa-iron-ore,South Flank,WA,-22.998671,118.923302,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-south-middleback-ranges-sa-iron-ore,South Middleback Ranges,SA,-33.2778123,137.1164116,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-south-walker-creek-qld-coal,South Walker Creek,QLD,-21.770942,148.442713,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-springvale-nsw-coal,Springvale,NSW,-33.4035,150.1066,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-st-anne-s-wa-precious-metals-au-ag,St Anne's,WA,-26.35806,118.77903,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-st-ives-wa-precious-metals-au-ag,St Ives,WA,-31.2951,121.6761,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-starlight-fortnum-wa-precious-metals-au-ag,Starlight-Fortnum,WA,-25.33,118.36,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-stawell-vic-precious-metals-au-ag,Stawell,VIC,-37.0589,142.8002,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-stratford-duralie-nsw-coal,Stratford Duralie,NSW,-32.11766,151.973597,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-sunrise-dam-wa-precious-metals-au-ag,Sunrise Dam,WA,-29.0775,122.4245,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-tahmoor-nsw-coal,Tahmoor,NSW,-34.2508,150.5795,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-tanami-nt-precious-metals-au-ag,Tanami,NT,-20.5256,129.9336,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-tarrawonga-nsw-coal,Tarrawonga,NSW,-30.6384,150.169,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-telfer-wa-base-metals-cu-zn-pb-mo-ag-au,Telfer,WA,-21.7224,122.2109,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-thuddungra-nsw-magnesium,Thuddungra,NSW,-34.173315,148.049644,Operating mine,Magnesium,other,2026-11-30,2026-12-09,1
-thunderbird-wa-heavy-mineral-sands-ti-zr,Thunderbird,WA,-17.431715,122.967879,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-thunderbox-wa-precious-metals-au-ag,Thunderbox,WA,-28.192,121.0054,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-tom-s-sa-fertiliser-elements-p-k,Tom's,SA,-34.36004,138.98696,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-09,1
-tomingley-nsw-precious-metals-au-ag,Tomingley,NSW,-32.5848,148.2067,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-trident-wa-precious-metals-au-ag,Trident,WA,-25.1691,119.6363,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-tritton-nsw-base-metals-cu-zn-pb-mo-ag-au,Tritton,NSW,-31.3956,146.7216,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-09,1
-tropicana-wa-precious-metals-au-ag,Tropicana,WA,-29.26,124.55,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-turnberry-wa-precious-metals-au-ag,Turnberry,WA,-26.32551,118.78575,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-two-boys-wa-precious-metals-au-ag,Two Boys,WA,-31.7404,121.725,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-ulan-nsw-coal,Ulan,NSW,-32.246863,149.749983,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-ulysses-wa-precious-metals-au-ag,Ulysses,WA,-29.1838,121.3236,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-united-wambo-nsw-coal,United-Wambo,NSW,-32.558422,151.008851,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-vickery-nsw-coal,Vickery,NSW,-30.7784,150.1916,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-vulcan-qld-coal,Vulcan,QLD,-22.287,148.188,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-wambo-nsw-coal,Wambo,NSW,-32.566,150.9608,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-warkworth-nsw-coal,Warkworth,NSW,-32.6127,151.0512,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-west-angelas-wa-iron-ore,West Angelas,WA,-23.18855,118.78829,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-western-cell-wa-precious-metals-au-ag,Western Cell,WA,-26.64,120.25,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-western-range-wa-iron-ore,Western Range,WA,-23.225,117.561,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-western-turner-syncline-wa-iron-ore,Western Turner Syncline,WA,-22.66221,117.586304,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-white-dam-sa-precious-metals-au-ag,White Dam,SA,-32.0955,140.5793,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-09,1
-willowdale-wa-bauxite,Willowdale,WA,-32.845099,116.061824,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-09,1
-wilpinjong-nsw-coal,Wilpinjong,NSW,-32.332,149.885,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-wilton-fairhill-qld-coal,Wilton-Fairhill,QLD,-23.323,148.551,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-wiluna-west-c4-wa-iron-ore,Wiluna West-C4,WA,-26.68036,119.9373,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-windarling-wa-iron-ore,Windarling,WA,-30.0122,119.2645,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-wodgina-wa-battery-alloy-metals-li-ta,Wodgina,WA,-21.174613,118.676381,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-09,1
-wonmunna-wa-iron-ore,Wonmunna,WA,-23.12290261,119.04973019,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-wonnerup-wa-heavy-mineral-sands-ti-zr,Wonnerup,WA,-33.651,115.434848,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-woodie-woodie-wa-manganese,Woodie Woodie,WA,-21.638771,121.235468,Operating mine,Manganese,other,2026-11-30,2026-12-09,1
-woodlawn-nsw-base-metals-zn-pb-cu-ag,Woodlawn,NSW,-35.061317,149.571681,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-09,1
-worsley-wa-bauxite,Worsley,WA,-32.929208,116.455911,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-09,1
-yaamba-qld-magnesium,Yaamba,QLD,-23.0844,150.3122,Operating mine,Magnesium,other,2026-11-30,2026-12-09,1
-yallourn-vic-coal,Yallourn,VIC,-38.1863,146.3832,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
-yalyalup-wa-heavy-mineral-sands-ti-zr,Yalyalup,WA,-33.689709,115.472298,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-09,1
-yandi-wa-iron-ore,Yandi,WA,-22.7326,119.023697,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-yandicoogina-wa-iron-ore,Yandicoogina,WA,-22.762345,119.211129,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-09,1
-yarrabee-qld-coal,Yarrabee,QLD,-23.317678,149.026371,Operating mine,Coal,coal,2026-11-30,2026-12-09,1
+abra-wa-base-metals-cu-zn-pb-mo-ag-au,Abra,WA,-24.643101,118.587279,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+achilles-wa-precious-metals-au-ag,Achilles,WA,-31.3009,119.3908,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+admiral-wa-precious-metals-au-ag,Admiral,WA,-29.2001,121.367,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+agate-creek-qld-precious-metals-au-ag,Agate Creek,QLD,-18.9942,143.5486,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+agnew-wa-precious-metals-au-ag,Agnew,WA,-28.00071,120.5081,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+agricola-sa-magnesium,Agricola,SA,-36.1867,139.6796,Operating mine,Magnesium,other,2026-11-30,2026-12-10,1
+airly-nsw-coal,Airly,NSW,-33.112,150.0144,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+amrun-qld-bauxite,Amrun,QLD,-12.9472,141.6805667,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-10,1
+andoom-qld-bauxite,Andoom,QLD,-12.538352,141.832296,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-10,1
+andy-well-wa-precious-metals-au-ag,Andy Well,WA,-26.2278,118.6766,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+anthill-qld-base-metals-cu-zn-pb-mo-ag-au,Anthill,QLD,-20.2505,139.1151,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+appin-nsw-coal,Appin,NSW,-34.2113,150.7932,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+aquila-capcoal-qld-coal,Aquila-Capcoal,QLD,-22.9285,148.5555458,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+ardlethan-nsw-tin-tungsten,Ardlethan,NSW,-34.3314,146.8515,Operating mine,"Tin, Tungsten",other,2026-11-30,2026-12-10,1
+ardmore-qld-fertiliser-elements-p-k,Ardmore,QLD,-21.6916,139.28646,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-10,1
+ashton-nsw-coal,Ashton,NSW,-32.4667,151.079,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+atlas-campaspe-nsw-heavy-mineral-sands-ti-zr,Atlas-Campaspe,NSW,-33.9022,143.3728,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+atlas-wa-heavy-mineral-sands-ti-zr,Atlas,WA,-30.538165,115.248896,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+avoca-tank-nsw-base-metals-cu-zn-pb-mo-ag-au,Avoca Tank,NSW,-31.2219,146.8468,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+baby-hope-wa-iron-ore,Baby Hope,WA,-23.0165922,119.0589169,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+ballarat-vic-precious-metals-au-ag,Ballarat,VIC,-37.5897,143.8597,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+baralaba-north-qld-coal,Baralaba North,QLD,-24.164856,149.803238,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+bauxite-hills-qld-bauxite,Bauxite Hills,QLD,-11.7984,142.0968306,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-10,1
+beebyn-w11-wa-iron-ore,Beebyn-W11,WA,-26.8585,117.8717,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+bellevue-wa-precious-metals-au-ag,Bellevue,WA,-27.638941,120.557701,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+ben-hur-wa-precious-metals-au-ag,Ben Hur,WA,-28.1647,122.3673,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+bengalla-nsw-coal,Bengalla,NSW,-32.2716,150.8234,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+beta-hunt-wa-precious-metals-au-ag,Beta Hunt,WA,-31.24026,121.693915,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+big-bell-wa-precious-metals-au-ag,Big Bell,WA,-27.3209,117.6542,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+blackjack-qld-precious-metals-au-ag,Blackjack,QLD,-20.147037,146.22125,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+blackwater-qld-coal,Blackwater,QLD,-23.685585,148.807361,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+blackwater-tas-high-purity-elements-al-si,Blackwater,TAS,-41.1101,144.9469,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-10,1
+blair-athol-qld-coal,Blair Athol,QLD,-22.6905,147.527,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+bloomfield-nsw-coal,Bloomfield,NSW,-32.8073,151.5614,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+bluebird-south-junction-wa-precious-metals-au-ag,Bluebird-South Junction,WA,-26.7162,118.4251,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+boddington-wa-base-metals-cu-zn-pb-mo-ag-au,Boddington,WA,-32.7509,116.3581,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+boggabri-nsw-coal,Boggabri,NSW,-30.6001,150.162,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+boorara-wa-precious-metals-au-ag,Boorara,WA,-30.8057,121.6402,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+boundary-hill-qld-coal,Boundary Hill,QLD,-24.1994,150.4941,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+broadlea-qld-coal,Broadlea,QLD,-21.9,148.1643553,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+broadmedow-qld-coal,Broadmedow,QLD,-21.8214,148.1583692,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+brockman-2-wa-iron-ore,Brockman 2,WA,-22.4411,117.369301,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+brockman-4-wa-iron-ore,Brockman 4,WA,-22.598301,117.220398,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+broken-hill-nsw-base-metals-zn-pb-cu-ag,Broken Hill,NSW,-31.9863,141.4458,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+bronzewing-wa-precious-metals-au-ag,Bronzewing,WA,-27.419227,120.939005,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+bulga-nsw-coal,Bulga,NSW,-32.68684,151.109984,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+burton-complex-qld-coal,Burton Complex,QLD,-21.5886,148.1726,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+buzzard-sa-iron-ore,Buzzard,SA,-29.995743,135.152727,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+byerwen-qld-coal,Byerwen,QLD,-21.35,147.81,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+cadia-east-nsw-base-metals-cu-zn-pb-mo-ag-au,Cadia East,NSW,-33.465,149.0123,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+callide-qld-coal,Callide,QLD,-24.310921,150.622173,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+cameby-downs-qld-coal,Cameby Downs,QLD,-26.6248,150.3570924,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+cannington-qld-base-metals-zn-pb-cu-ag,Cannington,QLD,-21.8658,140.9199,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+cape-flattery-qld-high-purity-elements-al-si,Cape Flattery,QLD,-14.985,145.2722,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-10,1
+carborough-downs-qld-coal,Carborough Downs,QLD,-21.9502,148.2094,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+carina-wa-iron-ore,Carina,WA,-30.45635,119.998703,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+carmichael-qld-coal,Carmichael,QLD,-22.0369,146.3694763,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+carosue-dam-wa-precious-metals-au-ag,Carosue Dam,WA,-30.1594,122.359741,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+carrapateena-sa-base-metals-cu-zn-pb-mo-ag-au,Carrapateena,SA,-31.2484,137.487,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+castle-hill-wa-precious-metals-au-ag,Castle Hill,WA,-30.638232,121.033696,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+cataby-wa-heavy-mineral-sands-ti-zr,Cataby,WA,-30.7351,115.5387,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+catford-s-cut-sa-fertiliser-elements-p-k,Catford's Cut,SA,-32.9588,138.56246,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-10,1
+caval-ridge-qld-coal,Caval Ridge,QLD,-22.221466,148.17199,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+centurion-qld-coal,Centurion,QLD,-21.64755,147.976615,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+century-qld-base-metals-zn-pb-cu-ag,Century,QLD,-18.7253,138.6018278,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+chain-valley-nsw-coal,Chain Valley,NSW,-33.163056,151.550004,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+channar-wa-iron-ore,Channar,WA,-23.29938,117.788592,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+christmas-creek-wa-iron-ore,Christmas Creek,WA,-22.376169,119.758987,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+christmas-island-iot-fertiliser-elements-p-k,Christmas Island,IOT,-10.492,105.65,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-10,1
+clarence-nsw-coal,Clarence,NSW,-33.4637,150.2467,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+clermont-qld-coal,Clermont,QLD,-22.7257,147.6383411,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+cloudbreak-wa-iron-ore,Cloudbreak,WA,-22.3338,119.387644,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+cobar-nsw-base-metals-cu-zn-pb-mo-ag-au,Cobar,NSW,-31.40802,145.798597,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+collie-ewington-wa-coal,Collie-Ewington,WA,-33.3624,116.25,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+collinsville-qld-coal,Collinsville,QLD,-20.5394,147.7848765,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+commodore-qld-coal,Commodore,QLD,-27.930269,151.279051,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+cooljarloo-wa-heavy-mineral-sands-ti-zr,Cooljarloo,WA,-30.593306,115.360681,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+coppabella-qld-coal,Coppabella,QLD,-21.844554,148.427187,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+corinna-tas-high-purity-elements-al-si,Corinna,TAS,-41.6224,145.112,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-10,1
+cornwall-tas-coal,Cornwall,TAS,-41.55,148.133333,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+costerfield-vic-precious-metals-au-ag,Costerfield,VIC,-36.887,144.7915,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+cowal-nsw-precious-metals-au-ag,Cowal,NSW,-33.6369,147.4067,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+cracow-qld-precious-metals-au-ag,Cracow,QLD,-25.28928,150.2703,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+cue-wa-precious-metals-au-ag,Cue,WA,-27.6973,117.8318,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+cullenswood-tas-coal,Cullenswood,TAS,-41.6145,148.1342,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+curragh-qld-coal,Curragh,QLD,-23.466218,148.854144,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+daisy-complex-wa-precious-metals-au-ag,Daisy Complex,WA,-31.0133,121.9224,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+darlot-wa-precious-metals-au-ag,Darlot,WA,-27.8875,121.2689,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+daunia-qld-coal,Daunia,QLD,-22.043993,148.288546,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+dawson-qld-coal,Dawson,QLD,-24.616826,150.059238,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+deflector-wa-base-metals-cu-zn-pb-mo-ag-au,Deflector,WA,-28.6691,116.3796,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+dendrobium-nsw-coal,Dendrobium,NSW,-34.4321,150.8091,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+devon-wa-precious-metals-au-ag,Devon,WA,-29.2847,122.4482,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+dhupuma-nt-bauxite,Dhupuma,NT,-12.38,136.82,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-10,1
+dolphin-tas-tin-tungsten,Dolphin,TAS,-40.05334,144.05868,Operating mine,"Tin, Tungsten",other,2026-11-30,2026-12-10,1
+drake-qld-coal,Drake,QLD,-20.708,147.816,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+dugald-river-qld-base-metals-zn-pb-cu-ag,Dugald River,QLD,-20.2545,140.1558,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+east-weipa-qld-bauxite,East Weipa,QLD,-12.6637,141.8732,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-10,1
+eastern-range-wa-iron-ore,Eastern Range,WA,-23.253071,117.682198,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+edjudina-wa-precious-metals-au-ag,Edjudina,WA,-29.764968,122.476896,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+eliwana-wa-iron-ore,Eliwana,WA,-22.4937,116.830554,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+eloise-qld-base-metals-zn-pb-cu-ag,Eloise,QLD,-20.9533,140.9805694,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+endeavor-nsw-base-metals-zn-pb-cu-ag,Endeavor,NSW,-31.162921,145.653796,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+ensham-qld-coal,Ensham,QLD,-23.454464,148.497455,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+enterprise-wa-precious-metals-au-ag,Enterprise,WA,-30.3719,121.089,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+ernest-henry-qld-base-metals-cu-zn-pb-mo-ag-au,Ernest Henry,QLD,-20.439829,140.70281,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+federation-nsw-base-metals-cu-zn-pb-mo-ag-au,Federation,NSW,-32.2018,146.303,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+fender-wa-precious-metals-au-ag,Fender,WA,-27.3442,117.63454,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+fingals-wa-precious-metals-au-ag,Fingals,WA,-30.9684,121.8956,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+firetail-wa-iron-ore,Firetail,WA,-22.1177,117.925752,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+fish-wa-precious-metals-au-ag,Fish,WA,-29.0995,123.117,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+fosterville-vic-precious-metals-au-ag,Fosterville,VIC,-36.7163,144.5036,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+four-mile-sa-uranium,Four Mile,SA,-30.1516,139.4956072,Operating mine,Uranium,other,2026-11-30,2026-12-10,1
+foxleigh-qld-coal,Foxleigh,QLD,-22.947467,148.759,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+garden-well-wa-precious-metals-au-ag,Garden Well,WA,-27.9064,122.356,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+geko-wa-precious-metals-au-ag,Geko,WA,-30.8641,120.9,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+george-fisher-qld-base-metals-zn-pb-cu-ag,George Fisher,QLD,-20.5711,139.472,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+glendell-nsw-coal,Glendell,NSW,-32.451192,151.077551,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+gloster-wa-precious-metals-au-ag,Gloster,WA,-27.5645,122.0749,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+golden-cities-wa-precious-metals-au-ag,Golden Cities,WA,-30.407235,121.396748,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+golden-grove-wa-base-metals-cu-zn-pb-mo-ag-au,Golden Grove,WA,-28.7446,116.945103,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+goonyella-qld-coal,Goonyella,QLD,-21.792321,147.962045,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+gove-nt-bauxite,Gove,NT,-12.261117,136.837017,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-10,1
+granny-smith-wa-precious-metals-au-ag,Granny Smith,WA,-28.8112,122.4149,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+great-cobar-nsw-base-metals-cu-zn-pb-mo-ag-au,Great Cobar,NSW,-31.5001031,145.8422023,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+great-fingall-wa-precious-metals-au-ag,Great Fingall,WA,-27.4606,117.8582,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+greenbushes-wa-battery-alloy-metals-li-ta,Greenbushes,WA,-33.855846,116.06683,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-10,1
+gregory-crinum-qld-coal,Gregory Crinum,QLD,-23.172246,148.356348,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+groote-eylandt-nt-manganese,Groote Eylandt,NT,-13.992158,136.445547,Operating mine,Manganese,other,2026-11-30,2026-12-10,1
+gruyere-wa-precious-metals-au-ag,Gruyere,WA,-27.98443,123.845213,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+gudai-darri-wa-iron-ore,Gudai-Darri,WA,-22.5338,119.038123,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+gwalia-wa-precious-metals-au-ag,Gwalia,WA,-28.9185,121.334,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+hail-creek-qld-coal,Hail Creek,QLD,-21.505383,148.406805,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+hamlet-north-wa-precious-metals-au-ag,Hamlet North,WA,-31.4001,121.8122,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+hawkes-creek-tas-high-purity-elements-al-si,Hawkes Creek,TAS,-41.096,144.8844,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-10,1
+hbj-wa-precious-metals-au-ag,HBJ,WA,-31.0276,121.6031,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+henty-tas-precious-metals-au-ag,Henty,TAS,-41.8664,145.5574,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+honeymoon-sa-uranium,Honeymoon,SA,-31.74095,140.662365,Operating mine,Uranium,other,2026-11-30,2026-12-10,1
+hope-downs-1-wa-iron-ore,Hope Downs 1,WA,-22.94691,119.122931,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+hope-downs-4-wa-iron-ore,Hope Downs 4,WA,-23.1459,119.5788,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+hub-wa-precious-metals-au-ag,Hub,WA,-28.4628687,121.563415,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+hunter-valley-operations-nsw-coal,Hunter Valley Operations,NSW,-32.526,150.9988,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+huntly-wa-bauxite,Huntly,WA,-32.555795,116.166496,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-10,1
+invincible-nsw-coal,Invincible,NSW,-33.326854,150.030003,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+iron-baron-sa-iron-ore,Iron Baron,SA,-32.998,137.156,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+iron-bridge-wa-iron-ore,Iron Bridge,WA,-21.25194,119.05583,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+iron-knob-sa-iron-ore,Iron Knob,SA,-32.7345743,137.1434666,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+iron-ridge-wa-iron-ore,Iron Ridge,WA,-26.9455,117.6818,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+iron-valley-wa-iron-ore,Iron Valley,WA,-22.7201,119.3171,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+ironbark-no-1-qld-coal,Ironbark No 1,QLD,-21.7367,148.1599172,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+isaac-plains-complex-qld-coal,Isaac Plains Complex,QLD,-21.9565,148.1088,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+jacinth-ambrosia-sa-heavy-mineral-sands-ti-zr,Jacinth-Ambrosia,SA,-30.9035,132.216,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+janet-ivy-wa-precious-metals-au-ag,Janet Ivy,WA,-30.7745,121.3834,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+jax-qld-coal,Jax,QLD,-20.7048,147.8669934,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+jellinbah-east-qld-coal,Jellinbah East,QLD,-23.406874,148.950644,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+jimblebar-wa-iron-ore,Jimblebar,WA,-23.379259,120.139061,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+jundee-wa-precious-metals-au-ag,Jundee,WA,-26.3725,120.6041,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+jupiter-wa-precious-metals-au-ag,Jupiter,WA,-28.8072,122.2192,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+jwd-wa-iron-ore,JWD,WA,-26.791821,119.954639,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+kalgoorlie-super-pit-wa-precious-metals-au-ag,Kalgoorlie (Super Pit),WA,-30.7781,121.505,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+kanmantoo-sa-base-metals-cu-zn-pb-mo-ag-au,Kanmantoo,SA,-35.0919,139.0054,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+kanowna-belle-wa-precious-metals-au-ag,Kanowna Belle,WA,-30.6101,121.5761,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+kara-tas-iron-ore,Kara,TAS,-41.309996,145.772011,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+karara-wa-iron-ore,Karara,WA,-29.187544,116.774427,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+karlawinda-wa-precious-metals-au-ag,Karlawinda,WA,-23.7646,120.0997,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+kathleen-valley-wa-battery-alloy-metals-li-ta,Kathleen Valley,WA,-27.4694,120.5581,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-10,1
+kestrel-qld-coal,Kestrel,QLD,-23.241972,148.370306,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+keysbrook-wa-heavy-mineral-sands-ti-zr,Keysbrook,WA,-32.46423,115.938797,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+king-of-creation-wa-precious-metals-au-ag,King of Creation,WA,-28.1541896,122.3949877,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+king-of-the-hills-wa-precious-metals-au-ag,King of the Hills,WA,-28.6715,121.163,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+kings-valley-wa-iron-ore,Kings Valley,WA,-22.1595,117.869826,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+kogan-creek-qld-coal,Kogan Creek,QLD,-26.939,150.7906406,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+koolan-island-wa-iron-ore,Koolan Island,WA,-16.127535,123.740184,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+koolyanobbing-wa-iron-ore,Koolyanobbing,WA,-30.8336,119.538,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+kundana-wa-precious-metals-au-ag,Kundana,WA,-30.711143,121.231141,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+kunwarara-qld-magnesium,Kunwarara,QLD,-22.8814,150.1869,Operating mine,Magnesium,other,2026-11-30,2026-12-10,1
+lady-loretta-qld-base-metals-zn-pb-cu-ag,Lady Loretta,QLD,-19.768589,139.070193,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+lake-cowan-wa-precious-metals-au-ag,Lake Cowan,WA,-31.6683,121.8973,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+lake-vermont-qld-coal,Lake Vermont,QLD,-22.4457,148.4289845,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+loy-yang-vic-coal,Loy Yang,VIC,-38.2347,146.564,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+lucky-bay-wa-heavy-mineral-sands-ti-zr,Lucky Bay,WA,-28.02938,114.183055,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+macpherson-s-reward-wa-precious-metals-au-ag,MacPherson's Reward,WA,-30.996009,121.198518,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+maddingley-vic-coal,Maddingley,VIC,-37.704289,144.440161,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+majestic-wa-precious-metals-au-ag,Majestic,WA,-30.896376,121.939017,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+mandalong-nsw-coal,Mandalong,NSW,-33.1177,151.4622,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+mangoola-nsw-coal,Mangoola,NSW,-32.296844,150.669987,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+maralla-road-wa-high-purity-elements-al-si,Maralla Road,WA,-31.7388,115.9704,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-10,1
+marandoo-wa-iron-ore,Marandoo,WA,-22.638099,118.138562,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+marvel-loch-jaccoletti-wa-precious-metals-au-ag,Marvel Loch-Jaccoletti,WA,-31.464569,119.492599,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+maules-creek-nsw-coal,Maules Creek,NSW,-30.5643,150.1319,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+maxwell-nsw-coal,Maxwell,NSW,-32.3414,150.9274,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+mcarthur-river-nt-base-metals-zn-pb-cu-ag,McArthur River,NT,-16.436,136.0985,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+meandu-qld-coal,Meandu,QLD,-26.813543,151.911523,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+metropolitan-nsw-coal,Metropolitan,NSW,-34.1877,150.9924,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+middlemount-qld-coal,Middlemount,QLD,-22.8449,148.650226,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+mindarie-sa-heavy-mineral-sands-ti-zr,Mindarie,SA,-34.7984,140.2225,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+mindijup-wa-high-purity-elements-al-si,Mindijup,WA,-34.7689,118.0768,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-10,1
+mineral-hill-nsw-base-metals-cu-zn-pb-mo-ag-au,Mineral Hill,NSW,-32.5755,146.9871,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+mining-area-c-wa-iron-ore,Mining Area C,WA,-22.92817,118.96431,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+miralga-creek-wa-iron-ore,Miralga Creek,WA,-20.9725,119.4314,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+moolarben-nsw-coal,Moolarben,NSW,-32.3051,149.791,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+moora-wa-high-purity-elements-al-si,Moora,WA,-30.515323,116.03445,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-10,1
+moorvale-qld-coal,Moorvale,QLD,-21.9735,148.3678048,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+moranbah-north-qld-coal,Moranbah North,QLD,-21.871331,147.956742,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+mount-arthur-nsw-coal,Mount Arthur,NSW,-32.3432,150.8599,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+mount-carbine-qld-tin-tungsten,Mount Carbine,QLD,-16.5213,145.1319,Operating mine,"Tin, Tungsten",other,2026-11-30,2026-12-10,1
+mount-holland-wa-battery-alloy-metals-li-ta,Mount Holland,WA,-32.087573,119.74847,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-10,1
+mount-ida-wa-precious-metals-au-ag,Mount Ida,WA,-29.1881,120.4591,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+mount-isa-qld-base-metals-zn-pb-cu-ag,Mount Isa,QLD,-20.7247,139.4780222,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+mount-magnet-wa-precious-metals-au-ag,Mount Magnet,WA,-28.0602,117.7834,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+mount-marion-wa-battery-alloy-metals-li-ta,Mount Marion,WA,-31.0738,121.4611,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-10,1
+mount-owen-nsw-coal,Mount Owen,NSW,-32.38684,151.099981,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+mount-pleasant-nsw-coal,Mount Pleasant,NSW,-32.2465,150.8509,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+mount-rawdon-qld-precious-metals-au-ag,Mount Rawdon,QLD,-25.2713,151.7641,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+mount-thorley-nsw-coal,Mount Thorley,NSW,-32.6463,151.0619,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+mount-tom-price-wa-iron-ore,Mount Tom Price,WA,-22.76352,117.771357,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+mount-webber-wa-iron-ore,Mount Webber,WA,-21.537,119.289,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+mount-weld-wa-rare-earth-elements,Mount Weld,WA,-28.859949,122.547523,Operating mine,Rare earth elements,other,2026-11-30,2026-12-10,1
+mourilyan-qld-high-purity-elements-al-si,Mourilyan,QLD,-17.727639,146.077237,Operating mine,"High-purity elements - Al, Si",other,2026-11-30,2026-12-10,1
+munda-wa-precious-metals-au-ag,Munda,WA,-31.5029,121.5309,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+murrawombie-nsw-base-metals-cu-zn-pb-mo-ag-au,Murrawombie,NSW,-31.2586,146.8719,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+murrin-murrin-wa-battery-alloy-metals-ni-co-cu-pge-sc,Murrin Murrin,WA,-28.7668,121.893,Operating mine,"Battery/alloy metals - Ni (Co, Cu, PGE, Sc)",other,2026-11-30,2026-12-10,1
+myhree-boundary-wa-precious-metals-au-ag,Myhree-Boundary,WA,-30.729,121.7753,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+myrtle-springs-sa-magnesium,Myrtle Springs,SA,-30.4168,138.2258,Operating mine,Magnesium,other,2026-11-30,2026-12-10,1
+myuna-nsw-coal,Myuna,NSW,-33.0635,151.5674,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+nammuldi-wa-iron-ore,Nammuldi,WA,-22.4211,117.413002,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+naracoopa-tas-heavy-mineral-sands-ti-zr-ree,Naracoopa,TAS,-39.907344,144.105895,Operating mine,"Heavy mineral sands - Ti, Zr, REE",other,2026-11-30,2026-12-10,1
+narrabri-nsw-coal,Narrabri,NSW,-30.5169,149.8949,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+new-acland-qld-coal,New Acland,QLD,-27.274,151.700932,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+newman-east-wa-iron-ore,Newman East,WA,-23.3283,119.787,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+newman-west-wa-iron-ore,Newman West,WA,-23.355737,119.677787,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+nobles-nob-nt-precious-metals-au-ag,Nobles Nob,NT,-19.711476,134.290138,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+northparkes-nsw-base-metals-cu-zn-pb-mo-ag-au,Northparkes,NSW,-32.9135,148.0498,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+nova-bollinger-wa-battery-alloy-metals-ni-co-cu-pge-sc,Nova-Bollinger,WA,-31.819886,123.192413,Operating mine,"Battery/alloy metals - Ni (Co, Cu, PGE, Sc)",other,2026-11-30,2026-12-10,1
+oaky-creek-qld-coal,Oaky Creek,QLD,-23.0686,148.4884472,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+ok-wa-precious-metals-au-ag,OK,WA,-32.2186,121.7849,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+olive-downs-qld-coal,Olive Downs,QLD,-22.2091,148.369,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+olympic-dam-sa-base-metals-cu-au-u-ag,Olympic Dam,SA,-30.437444,136.889293,Operating mine,"Base metals - Cu, Au, U, Ag",other,2026-11-30,2026-12-10,1
+onslow-wa-iron-ore,Onslow,WA,-22.0759995,116.2218082,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+orion-downs-qld-coal,Orion Downs,QLD,-24.4251,148.3608482,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+otto-bore-wa-precious-metals-au-ag,Otto Bore,WA,-28.111005,121.015082,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+pajingo-qld-precious-metals-au-ag,Pajingo,QLD,-20.548,146.4634,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+pakastani-vintage-corp-wa-precious-metals-au-ag,Pakastani-Vintage Corp,WA,-31.55298,119.571999,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+paraburdoo-wa-iron-ore,Paraburdoo,WA,-23.2292,117.579,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+paradigm-wa-precious-metals-au-ag,Paradigm,WA,-30.4749,120.9383,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+paradise-south-qld-fertiliser-elements-p-k,Paradise South,QLD,-19.757052,139.112015,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-10,1
+parker-range-wa-iron-ore,Parker Range,WA,-31.6261,119.551693,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+paulsens-wa-precious-metals-au-ag,Paulsens,WA,-22.5794,116.2426,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+peak-downs-qld-coal,Peak Downs,QLD,-22.219914,148.173066,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+peak-mines-nsw-base-metals-cu-zn-pb-mo-ag-au,Peak Mines,NSW,-31.553942,145.869127,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+peculiar-knob-sa-iron-ore,Peculiar Knob,SA,-29.586813,135.382648,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+penny-wa-precious-metals-au-ag,Penny,WA,-28.852443,118.80643,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+philips-find-wa-precious-metals-au-ag,Philips Find,WA,-30.6129,120.966,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+phosphate-hill-qld-fertiliser-elements-p-k,Phosphate Hill,QLD,-21.874555,139.968205,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-10,1
+pilgangoora-wa-battery-alloy-metals-li-ta,Pilgangoora,WA,-21.0723,118.8953,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-10,1
+plutonic-wa-precious-metals-au-ag,Plutonic,WA,-25.3171,119.4437,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+poitrel-qld-coal,Poitrel,QLD,-22.041216,148.234381,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+porphyry-wa-precious-metals-au-ag,Porphyry,WA,-29.7809,122.285,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+premier-wa-coal,Premier,WA,-33.4052,116.308515,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+princess-royal-wa-precious-metals-au-ag,Princess Royal,WA,-32.1326,121.8087,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+prominent-hill-sa-base-metals-cu-zn-pb-mo-ag-au,Prominent Hill,SA,-29.72004,135.5749,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+queens-valley-wa-iron-ore,Queens Valley,WA,-22.128667,117.769485,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+ramone-wa-precious-metals-au-ag,Ramone,WA,-26.559088,120.846986,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+rasp-mine-nsw-base-metals-zn-pb-cu-ag,Rasp Mine,NSW,-31.9661,141.4562,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+ravenswood-qld-precious-metals-au-ag,Ravenswood,QLD,-20.1051,146.887475,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+ravensworth-east-nsw-coal,Ravensworth East,NSW,-32.4136,151.1153,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+ravensworth-nsw-coal,Ravensworth,NSW,-32.44,150.997,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+renison-bell-tas-tin-tungsten,Renison Bell,TAS,-41.7955,145.4415,Operating mine,"Tin, Tungsten",other,2026-11-30,2026-12-10,1
+rhp-wa-precious-metals-au-ag,RHP,WA,-30.7436,121.2602,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+ridges-wa-iron-ore,Ridges,WA,-16.6242,128.259361,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+riverina-wa-precious-metals-au-ag,Riverina,WA,-29.7445,120.5645,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+rix-s-creek-north-nsw-coal,Rix's Creek North,NSW,-32.468839,151.134981,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+rix-s-creek-nsw-coal,Rix's Creek,NSW,-32.52684,151.129982,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+robe-river-mesa-a-wa-iron-ore,Robe River-Mesa A,WA,-21.66316,115.830597,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+robe-river-mesa-j-wa-iron-ore,Robe River-Mesa J,WA,-21.747484,116.242201,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+rolleston-qld-coal,Rolleston,QLD,-24.4896,148.4149435,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+roper-bar-nt-iron-ore,Roper Bar,NT,-15.1487,135.0907087,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+roper-river-nt-heavy-mineral-sands-ti-zr,Roper River,NT,-14.93715489,134.035746,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+rosebery-tas-base-metals-zn-pb-cu-ag,Rosebery,TAS,-41.7723,145.5431,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+rosemont-wa-precious-metals-au-ag,Rosemont,WA,-27.8397,122.2753,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+rothsay-wa-precious-metals-au-ag,Rothsay,WA,-29.2821,116.8659,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+roy-hill-wa-iron-ore,Roy Hill,WA,-22.562194,120.057771,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+russell-vale-nsw-coal,Russell Vale,NSW,-34.3595,150.8894,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+sand-king-wa-precious-metals-au-ag,Sand King,WA,-30.2111,120.9624,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+sanjiv-ridge-wa-iron-ore,Sanjiv Ridge,WA,-21.473998,119.664944,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+santa-complex-wa-precious-metals-au-ag,Santa Complex,WA,-31.0406,122.209736,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+saraji-qld-coal,Saraji,QLD,-22.369379,148.291051,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+savage-river-tas-iron-ore,Savage River,TAS,-41.487982,145.204429,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+scotia-wa-precious-metals-au-ag,Scotia,WA,-32.4679,121.7923,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+second-fortune-wa-precious-metals-au-ag,Second Fortune,WA,-29.3761,122.4358,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+shine-wa-iron-ore,Shine,WA,-28.8484,116.9358,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+silvergrass-wa-iron-ore,Silvergrass,WA,-22.3178,117.3035,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+sino-iron-wa-iron-ore,Sino Iron,WA,-21.079589,116.147352,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+sonoma-qld-coal,Sonoma,QLD,-20.62,147.86,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+south-flank-wa-iron-ore,South Flank,WA,-22.998671,118.923302,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+south-middleback-ranges-sa-iron-ore,South Middleback Ranges,SA,-33.2778123,137.1164116,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+south-walker-creek-qld-coal,South Walker Creek,QLD,-21.770942,148.442713,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+springvale-nsw-coal,Springvale,NSW,-33.4035,150.1066,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+st-anne-s-wa-precious-metals-au-ag,St Anne's,WA,-26.35806,118.77903,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+st-ives-wa-precious-metals-au-ag,St Ives,WA,-31.2951,121.6761,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+starlight-fortnum-wa-precious-metals-au-ag,Starlight-Fortnum,WA,-25.33,118.36,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+stawell-vic-precious-metals-au-ag,Stawell,VIC,-37.0589,142.8002,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+stratford-duralie-nsw-coal,Stratford Duralie,NSW,-32.11766,151.973597,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+sunrise-dam-wa-precious-metals-au-ag,Sunrise Dam,WA,-29.0775,122.4245,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+tahmoor-nsw-coal,Tahmoor,NSW,-34.2508,150.5795,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+tanami-nt-precious-metals-au-ag,Tanami,NT,-20.5256,129.9336,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+tarrawonga-nsw-coal,Tarrawonga,NSW,-30.6384,150.169,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+telfer-wa-base-metals-cu-zn-pb-mo-ag-au,Telfer,WA,-21.7224,122.2109,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+thuddungra-nsw-magnesium,Thuddungra,NSW,-34.173315,148.049644,Operating mine,Magnesium,other,2026-11-30,2026-12-10,1
+thunderbird-wa-heavy-mineral-sands-ti-zr,Thunderbird,WA,-17.431715,122.967879,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+thunderbox-wa-precious-metals-au-ag,Thunderbox,WA,-28.192,121.0054,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+tom-s-sa-fertiliser-elements-p-k,Tom's,SA,-34.36004,138.98696,Operating mine,"Fertiliser elements - P,K",other,2026-11-30,2026-12-10,1
+tomingley-nsw-precious-metals-au-ag,Tomingley,NSW,-32.5848,148.2067,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+trident-wa-precious-metals-au-ag,Trident,WA,-25.1691,119.6363,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+tritton-nsw-base-metals-cu-zn-pb-mo-ag-au,Tritton,NSW,-31.3956,146.7216,Operating mine,"Base metals - Cu (Zn, Pb, Mo, Ag, Au)",other,2026-11-30,2026-12-10,1
+tropicana-wa-precious-metals-au-ag,Tropicana,WA,-29.26,124.55,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+turnberry-wa-precious-metals-au-ag,Turnberry,WA,-26.32551,118.78575,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+two-boys-wa-precious-metals-au-ag,Two Boys,WA,-31.7404,121.725,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+ulan-nsw-coal,Ulan,NSW,-32.246863,149.749983,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+ulysses-wa-precious-metals-au-ag,Ulysses,WA,-29.1838,121.3236,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+united-wambo-nsw-coal,United-Wambo,NSW,-32.558422,151.008851,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+vickery-nsw-coal,Vickery,NSW,-30.7784,150.1916,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+vulcan-qld-coal,Vulcan,QLD,-22.287,148.188,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+wambo-nsw-coal,Wambo,NSW,-32.566,150.9608,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+warkworth-nsw-coal,Warkworth,NSW,-32.6127,151.0512,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+west-angelas-wa-iron-ore,West Angelas,WA,-23.18855,118.78829,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+western-cell-wa-precious-metals-au-ag,Western Cell,WA,-26.64,120.25,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+western-range-wa-iron-ore,Western Range,WA,-23.225,117.561,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+western-turner-syncline-wa-iron-ore,Western Turner Syncline,WA,-22.66221,117.586304,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+white-dam-sa-precious-metals-au-ag,White Dam,SA,-32.0955,140.5793,Operating mine,"Precious metals - Au, Ag",other,2026-11-30,2026-12-10,1
+willowdale-wa-bauxite,Willowdale,WA,-32.845099,116.061824,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-10,1
+wilpinjong-nsw-coal,Wilpinjong,NSW,-32.332,149.885,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+wilton-fairhill-qld-coal,Wilton-Fairhill,QLD,-23.323,148.551,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+wiluna-west-c4-wa-iron-ore,Wiluna West-C4,WA,-26.68036,119.9373,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+windarling-wa-iron-ore,Windarling,WA,-30.0122,119.2645,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+wodgina-wa-battery-alloy-metals-li-ta,Wodgina,WA,-21.174613,118.676381,Operating mine,"Battery/alloy metals - Li, Ta",other,2026-11-30,2026-12-10,1
+wonmunna-wa-iron-ore,Wonmunna,WA,-23.12290261,119.04973019,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+wonnerup-wa-heavy-mineral-sands-ti-zr,Wonnerup,WA,-33.651,115.434848,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+woodie-woodie-wa-manganese,Woodie Woodie,WA,-21.638771,121.235468,Operating mine,Manganese,other,2026-11-30,2026-12-10,1
+woodlawn-nsw-base-metals-zn-pb-cu-ag,Woodlawn,NSW,-35.061317,149.571681,Operating mine,"Base metals - Zn, Pb (Cu, Ag)",other,2026-11-30,2026-12-10,1
+worsley-wa-bauxite,Worsley,WA,-32.929208,116.455911,Operating mine,Bauxite,bauxite_alumina,2026-11-30,2026-12-10,1
+yaamba-qld-magnesium,Yaamba,QLD,-23.0844,150.3122,Operating mine,Magnesium,other,2026-11-30,2026-12-10,1
+yallourn-vic-coal,Yallourn,VIC,-38.1863,146.3832,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
+yalyalup-wa-heavy-mineral-sands-ti-zr,Yalyalup,WA,-33.689709,115.472298,Operating mine,"Heavy mineral sands - Ti, Zr",other,2026-11-30,2026-12-10,1
+yandi-wa-iron-ore,Yandi,WA,-22.7326,119.023697,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+yandicoogina-wa-iron-ore,Yandicoogina,WA,-22.762345,119.211129,Operating mine,Iron ore,iron_ore,2026-11-30,2026-12-10,1
+yarrabee-qld-coal,Yarrabee,QLD,-23.317678,149.026371,Operating mine,Coal,coal,2026-11-30,2026-12-10,1
